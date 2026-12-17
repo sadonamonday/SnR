@@ -35,7 +35,7 @@ struct A1Swing
    bool high;
    int index;
    datetime extreme_open,confirmed;
-   double price,threshold;
+   double price,threshold,afterExtreme;
 };
 class CA1Swings
 {
@@ -45,7 +45,7 @@ private:
    void Seed(bool high,int i,datetime stamp,double price,double threshold)
    {
       candidate.high=high; candidate.index=i; candidate.extreme_open=stamp;
-      candidate.price=price; candidate.threshold=threshold; candidate.confirmed=0;
+      candidate.afterExtreme=price; candidate.price=price; candidate.threshold=threshold; candidate.confirmed=0;
    }
 public:
    CA1Swings()
@@ -64,6 +64,9 @@ public:
       }
       if(candidate.high && b.high>candidate.price) Seed(true,i,b.time,b.high,threshold);
       else if(!candidate.high && b.low<candidate.price) Seed(false,i,b.time,b.low,threshold);
+      if(i>candidate.index)
+         candidate.afterExtreme=candidate.high ? MathMin(candidate.afterExtreme,b.low) :
+                                                MathMax(candidate.afterExtreme,b.high);
       if(candidate.high ? b.close>candidate.price-candidate.threshold :
                           b.close<candidate.price+candidate.threshold) return false;
       event=candidate; event.confirmed=end;

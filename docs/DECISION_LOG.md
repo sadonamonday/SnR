@@ -123,3 +123,6 @@ Owner authorizes integration, six controlled presets and a short isolated tester
 ## 2026-12-17 · A1 tester infrastructure
 
 Owner requests independent tester state, explicit restart, scheduled warmup, capital and research evidence, exit-inclusive excursions and fixed experiments 00–04. New A1 checkpoints use Common Files after observed agent storage loss. Retain the 251-bar admission gate and original 2023 schedule. No capital reset, strategy or A0 policy change.
+
+## 2026-12-17 A1 0.10 audit authorization (Master 3, 5-7, 10-11)
+Owner requests five scoped fixes and one exploratory 2023-24 A1-00 pass, forward off, fresh ID, tester-only peak observation enabled. Preserve A0, costs, parameters, other controls and holdout. No normal-protection comparison run or latch reset.

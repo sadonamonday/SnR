@@ -112,3 +112,5 @@ Ready for the [first manual development test](A1/tester-guide.md). A1 and tempor
 ## 2026-12-17 · A1 controlled experiments
 
 [Isolation, history and journal corrections](A1/implementation-progress.md) installed with presets 00–04. Clean compile, 34 native and 10 offline checks, two short final-build starts and duplicate rejection verified. Original DEV-001 agent state unavailable after MT5 update. No full-period run.
+
+A1 0.10 audit on a1-audit-fixes from tag A1-0.9. SetupRunner covers the post-B confirmation low.

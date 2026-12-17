@@ -120,6 +120,7 @@ void Continuations5(int d)
       bool ok=engine.Advance(f,empty,p);
       f=Frame(1,105,106,104,104,d); f.m15.confirmed=true; f.m15.event.high=d>0;
       f.m15.event.index=300; f.m15.event.price=d>0 ? 106 : 114;
+      f.m15.event.afterExtreme=f.m15.event.price;
       f.m15.atr=scenario==4 ? 5.01 : 5;
       f.m15.event.confirmed=f.m15.closed; f.m15.event.extreme_open=f.bar.time;
       ok=ok && engine.Advance(f,empty,p);
@@ -141,6 +142,28 @@ void Continuations5(int d)
             "C impulse at two ATR, prior contact, two-bar trigger, observed extreme");
       else Check(ok && engine.chosen<0,"C A-breach, missing contact, duration, size or expiry "+IntegerToString(scenario));
    }
+}
+void ConfirmationLow()
+{
+   CA1Setups engine;
+   A1Config cfg=SetupConfig(); cfg.trend_continuation=true; engine.Init(cfg,.5);
+   A1Pattern p[]; A1Level z[1]; z[0]=Zone5(1);
+   z[0].lower=1.0016; z[0].upper=1.0018; z[0].centre=1.0017;
+   A1SetupFrame f=Frame(0,1.0001,1.0015,1,1.0014);
+   f.m15.atr=.001; f.m15.confirmed=true; f.m15.event.index=299;
+   f.m15.event.price=1; f.m15.event.confirmed=f.m15.closed; f.m15.event.extreme_open=f.bar.time;
+   bool ok=engine.Advance(f,z,p);
+   CA1Swings swings;
+   f=Frame(1,1.0023,1.003,1.0001,1.0029); f.m15.atr=.001;
+   ok=ok && !swings.Advance(300,f.bar,f.m15.closed,.001,f.m15.event) && engine.Advance(f,z,p);
+   f=Frame(2,1.0028,1.0029,1.001,1.002); f.m15.atr=.001;
+   f.m15.confirmed=swings.Advance(301,f.bar,f.m15.closed,.001,f.m15.event);
+   ok=ok && f.m15.confirmed && f.m15.event.afterExtreme==1.001 && engine.Advance(f,z,p);
+   f=Frame(3,1.002,1.0022,1.0017,1.0019); f.m15.atr=.001;
+   ok=ok && engine.Advance(f,z,p);
+   f=Frame(4,1.0018,1.0027,1.0017,1.0026); f.m15.atr=.001;
+   f.previous.high=1.0022; f.h1.regime=REG_BULLISH_TREND;
+   Check(ok && engine.Advance(f,z,p) && !ArraySize(engine.candidates),"C rejects 67 percent confirmation retrace despite later 1.0017");
 }
 A1Candidate Sample5(int i,int d=1)
 {
@@ -308,6 +331,7 @@ void LastRetest5()
 }
 int OnStart()
 {
+   ConfirmationLow();
    for(int d=-1;d<=1;d+=2)
    {
       Reversals5(d); Retests5(d); Continuations5(d); Entry5(d);

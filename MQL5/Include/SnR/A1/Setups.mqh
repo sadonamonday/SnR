@@ -285,7 +285,7 @@ private:
          if(ArrayResize(pulls,n+1,8)!=n+1) return false;
          ZeroMemory(pulls[n]);
          pulls[n].a=last; pulls[n].b=b; pulls[n].direction=d; pulls[n].start=f.m15.bars;
-         pulls[n].atr=f.m15.atr; pulls[n].extreme=b.price;
+         pulls[n].atr=f.m15.atr; pulls[n].extreme=b.afterExtreme;
       }
       last=b;
       return true;

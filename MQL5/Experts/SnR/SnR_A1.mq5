@@ -52,7 +52,7 @@ bool journalOpen=false;
 void SnapshotInputs()
 {
    research.Meta("run",research.run);
-   research.Meta("ea","SnR_A1-0.9");
+   research.Meta("ea","SnR_A1-0.10");
    research.Meta("spec","A1-Part8");
    research.Meta("start_server",JI(TimeCurrent()));
    research.Meta("deposit",JN(initialBalance));
