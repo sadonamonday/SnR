@@ -1,0 +1,613 @@
+{
+  "overall": {
+    "n": 157,
+    "net": 6153.28,
+    "pf": 1.194,
+    "win_pct": 48.41,
+    "expectancy": 39.19,
+    "mean_R": 0.0792,
+    "mean_remaining_h": 7.8,
+    "eod": 82
+  },
+  "exit_counts": {
+    "SL": 55,
+    "EOD": 82,
+    "TP": 20
+  },
+  "sessions": {
+    "London-only": {
+      "n": 50,
+      "net": 3242.46,
+      "pf": 1.244,
+      "win_pct": 44.0,
+      "expectancy": 64.85,
+      "mean_R": 0.1327,
+      "mean_remaining_h": 11.38,
+      "eod": 12
+    },
+    "NY-only": {
+      "n": 22,
+      "net": -213.72,
+      "pf": 0.911,
+      "win_pct": 50.0,
+      "expectancy": -9.71,
+      "mean_R": -0.0163,
+      "mean_remaining_h": 3.15,
+      "eod": 20
+    },
+    "Overlap": {
+      "n": 85,
+      "net": 3124.54,
+      "pf": 1.195,
+      "win_pct": 50.59,
+      "expectancy": 36.76,
+      "mean_R": 0.0724,
+      "mean_remaining_h": 6.89,
+      "eod": 50
+    }
+  },
+  "hours_NY": {
+    "10": {
+      "n": 33,
+      "net": 3617.99,
+      "pf": 1.715,
+      "win_pct": 60.61,
+      "expectancy": 109.64,
+      "mean_R": 0.2164,
+      "mean_remaining_h": 6.35,
+      "eod": 22
+    },
+    "11": {
+      "n": 11,
+      "net": -194.93,
+      "pf": 0.892,
+      "win_pct": 36.36,
+      "expectancy": -17.72,
+      "mean_R": -0.0331,
+      "mean_remaining_h": 5.52,
+      "eod": 8
+    },
+    "12": {
+      "n": 8,
+      "net": 948.51,
+      "pf": 3.674,
+      "win_pct": 62.5,
+      "expectancy": 118.56,
+      "mean_R": 0.2442,
+      "mean_remaining_h": 4.28,
+      "eod": 8
+    },
+    "13": {
+      "n": 6,
+      "net": -354.47,
+      "pf": 0.438,
+      "win_pct": 50.0,
+      "expectancy": -59.08,
+      "mean_R": -0.117,
+      "mean_remaining_h": 3.21,
+      "eod": 6
+    },
+    "14": {
+      "n": 8,
+      "net": -536.93,
+      "pf": 0.603,
+      "win_pct": 50.0,
+      "expectancy": -67.12,
+      "mean_R": -0.132,
+      "mean_remaining_h": 2.34,
+      "eod": 6
+    },
+    "15": {
+      "n": 1,
+      "net": -69.52,
+      "pf": 0.0,
+      "win_pct": 0.0,
+      "expectancy": -69.52,
+      "mean_R": -0.1318,
+      "mean_remaining_h": 1.5,
+      "eod": 1
+    },
+    "3": {
+      "n": 16,
+      "net": 2136.02,
+      "pf": 1.47,
+      "win_pct": 43.75,
+      "expectancy": 133.5,
+      "mean_R": 0.2721,
+      "mean_remaining_h": 13.3,
+      "eod": 1
+    },
+    "4": {
+      "n": 6,
+      "net": 11.64,
+      "pf": 1.009,
+      "win_pct": 33.33,
+      "expectancy": 1.94,
+      "mean_R": 0.0271,
+      "mean_remaining_h": 12.5,
+      "eod": 3
+    },
+    "5": {
+      "n": 6,
+      "net": -4.91,
+      "pf": 0.998,
+      "win_pct": 33.33,
+      "expectancy": -0.82,
+      "mean_R": 0.001,
+      "mean_remaining_h": 11.42,
+      "eod": 0
+    },
+    "6": {
+      "n": 11,
+      "net": -1645.28,
+      "pf": 0.555,
+      "win_pct": 36.36,
+      "expectancy": -149.57,
+      "mean_R": -0.3119,
+      "mean_remaining_h": 10.14,
+      "eod": 3
+    },
+    "7": {
+      "n": 11,
+      "net": 2744.99,
+      "pf": 2.541,
+      "win_pct": 63.64,
+      "expectancy": 249.54,
+      "mean_R": 0.504,
+      "mean_remaining_h": 9.23,
+      "eod": 5
+    },
+    "8": {
+      "n": 19,
+      "net": 33.77,
+      "pf": 1.008,
+      "win_pct": 42.11,
+      "expectancy": 1.78,
+      "mean_R": 0.0025,
+      "mean_remaining_h": 8.22,
+      "eod": 8
+    },
+    "9": {
+      "n": 21,
+      "net": -533.6,
+      "pf": 0.887,
+      "win_pct": 47.62,
+      "expectancy": -25.41,
+      "mean_R": -0.0522,
+      "mean_remaining_h": 7.38,
+      "eod": 11
+    }
+  },
+  "hours_London": {
+    "10": {
+      "n": 7,
+      "net": -536.46,
+      "pf": 0.791,
+      "win_pct": 28.57,
+      "expectancy": -76.64,
+      "mean_R": -0.1483,
+      "mean_remaining_h": 11.21,
+      "eod": 0
+    },
+    "11": {
+      "n": 11,
+      "net": -1629.13,
+      "pf": 0.557,
+      "win_pct": 36.36,
+      "expectancy": -148.1,
+      "mean_R": -0.3084,
+      "mean_remaining_h": 10.11,
+      "eod": 3
+    },
+    "12": {
+      "n": 11,
+      "net": 2779.85,
+      "pf": 2.592,
+      "win_pct": 63.64,
+      "expectancy": 252.71,
+      "mean_R": 0.5047,
+      "mean_remaining_h": 9.14,
+      "eod": 5
+    },
+    "13": {
+      "n": 18,
+      "net": 514.31,
+      "pf": 1.13,
+      "win_pct": 44.44,
+      "expectancy": 28.57,
+      "mean_R": 0.0581,
+      "mean_remaining_h": 8.19,
+      "eod": 8
+    },
+    "14": {
+      "n": 25,
+      "net": -2024.57,
+      "pf": 0.675,
+      "win_pct": 44.0,
+      "expectancy": -80.98,
+      "mean_R": -0.1651,
+      "mean_remaining_h": 7.2,
+      "eod": 12
+    },
+    "15": {
+      "n": 30,
+      "net": 5039.5,
+      "pf": 2.39,
+      "win_pct": 63.33,
+      "expectancy": 167.98,
+      "mean_R": 0.3345,
+      "mean_remaining_h": 6.33,
+      "eod": 22
+    },
+    "16": {
+      "n": 11,
+      "net": 75.84,
+      "pf": 1.044,
+      "win_pct": 45.45,
+      "expectancy": 6.89,
+      "mean_R": 0.018,
+      "mean_remaining_h": 5.43,
+      "eod": 8
+    },
+    "17": {
+      "n": 7,
+      "net": 747.2,
+      "pf": 3.107,
+      "win_pct": 57.14,
+      "expectancy": 106.74,
+      "mean_R": 0.2188,
+      "mean_remaining_h": 4.25,
+      "eod": 7
+    },
+    "18": {
+      "n": 7,
+      "net": -289.61,
+      "pf": 0.541,
+      "win_pct": 57.14,
+      "expectancy": -41.37,
+      "mean_R": -0.0818,
+      "mean_remaining_h": 3.07,
+      "eod": 7
+    },
+    "19": {
+      "n": 7,
+      "net": -601.79,
+      "pf": 0.555,
+      "win_pct": 42.86,
+      "expectancy": -85.97,
+      "mean_R": -0.1694,
+      "mean_remaining_h": 2.36,
+      "eod": 5
+    },
+    "20": {
+      "n": 1,
+      "net": -69.52,
+      "pf": 0.0,
+      "win_pct": 0.0,
+      "expectancy": -69.52,
+      "mean_R": -0.1318,
+      "mean_remaining_h": 1.5,
+      "eod": 1
+    },
+    "8": {
+      "n": 17,
+      "net": 1629.7,
+      "pf": 1.323,
+      "win_pct": 41.18,
+      "expectancy": 95.86,
+      "mean_R": 0.1971,
+      "mean_remaining_h": 13.26,
+      "eod": 1
+    },
+    "9": {
+      "n": 5,
+      "net": 517.96,
+      "pf": 1.704,
+      "win_pct": 40.0,
+      "expectancy": 103.59,
+      "mean_R": 0.2331,
+      "mean_remaining_h": 12.45,
+      "eod": 3
+    }
+  },
+  "pair_sessions": {
+    "AUDUSD / London-only": {
+      "n": 3,
+      "net": -1041.89,
+      "pf": 0.0,
+      "win_pct": 0.0,
+      "expectancy": -347.3,
+      "mean_R": -0.6871,
+      "mean_remaining_h": 11.25,
+      "eod": 1
+    },
+    "AUDUSD / NY-only": {
+      "n": 2,
+      "net": -8.18,
+      "pf": 0.93,
+      "win_pct": 50.0,
+      "expectancy": -4.09,
+      "mean_R": -0.0005,
+      "mean_remaining_h": 3.75,
+      "eod": 2
+    },
+    "AUDUSD / Overlap": {
+      "n": 7,
+      "net": 124.88,
+      "pf": 1.122,
+      "win_pct": 71.43,
+      "expectancy": 17.84,
+      "mean_R": 0.0395,
+      "mean_remaining_h": 7.04,
+      "eod": 5
+    },
+    "EURUSD / London-only": {
+      "n": 13,
+      "net": 1514.33,
+      "pf": 1.453,
+      "win_pct": 46.15,
+      "expectancy": 116.49,
+      "mean_R": 0.2396,
+      "mean_remaining_h": 11.73,
+      "eod": 3
+    },
+    "EURUSD / NY-only": {
+      "n": 5,
+      "net": 382.57,
+      "pf": 1.666,
+      "win_pct": 60.0,
+      "expectancy": 76.51,
+      "mean_R": 0.1566,
+      "mean_remaining_h": 2.6,
+      "eod": 4
+    },
+    "EURUSD / Overlap": {
+      "n": 22,
+      "net": -575.49,
+      "pf": 0.898,
+      "win_pct": 45.45,
+      "expectancy": -26.16,
+      "mean_R": -0.0558,
+      "mean_remaining_h": 6.9,
+      "eod": 9
+    },
+    "GBPUSD / London-only": {
+      "n": 18,
+      "net": 908.99,
+      "pf": 1.2,
+      "win_pct": 50.0,
+      "expectancy": 50.5,
+      "mean_R": 0.1051,
+      "mean_remaining_h": 11.68,
+      "eod": 5
+    },
+    "GBPUSD / NY-only": {
+      "n": 1,
+      "net": 523.13,
+      "pf": null,
+      "win_pct": 100.0,
+      "expectancy": 523.13,
+      "mean_R": 1.0586,
+      "mean_remaining_h": 4.25,
+      "eod": 1
+    },
+    "GBPUSD / Overlap": {
+      "n": 14,
+      "net": 677.29,
+      "pf": 1.304,
+      "win_pct": 50.0,
+      "expectancy": 48.38,
+      "mean_R": 0.0919,
+      "mean_remaining_h": 6.73,
+      "eod": 10
+    },
+    "NZDUSD / London-only": {
+      "n": 1,
+      "net": -179.55,
+      "pf": 0.0,
+      "win_pct": 0.0,
+      "expectancy": -179.55,
+      "mean_R": -0.3562,
+      "mean_remaining_h": 12.5,
+      "eod": 1
+    },
+    "NZDUSD / NY-only": {
+      "n": 1,
+      "net": -169.86,
+      "pf": 0.0,
+      "win_pct": 0.0,
+      "expectancy": -169.86,
+      "mean_R": -0.3485,
+      "mean_remaining_h": 4.0,
+      "eod": 1
+    },
+    "NZDUSD / Overlap": {
+      "n": 3,
+      "net": 435.27,
+      "pf": 5.643,
+      "win_pct": 66.67,
+      "expectancy": 145.09,
+      "mean_R": 0.2893,
+      "mean_remaining_h": 7.25,
+      "eod": 3
+    },
+    "USDCAD / London-only": {
+      "n": 2,
+      "net": 457.24,
+      "pf": 1.86,
+      "win_pct": 50.0,
+      "expectancy": 228.62,
+      "mean_R": 0.4736,
+      "mean_remaining_h": 9.62,
+      "eod": 0
+    },
+    "USDCAD / NY-only": {
+      "n": 3,
+      "net": -418.23,
+      "pf": 0.281,
+      "win_pct": 33.33,
+      "expectancy": -139.41,
+      "mean_R": -0.2766,
+      "mean_remaining_h": 3.33,
+      "eod": 3
+    },
+    "USDCAD / Overlap": {
+      "n": 11,
+      "net": -614.23,
+      "pf": 0.706,
+      "win_pct": 45.45,
+      "expectancy": -55.84,
+      "mean_R": -0.1171,
+      "mean_remaining_h": 7.11,
+      "eod": 7
+    },
+    "USDCHF / London-only": {
+      "n": 4,
+      "net": 625.15,
+      "pf": 1.638,
+      "win_pct": 50.0,
+      "expectancy": 156.29,
+      "mean_R": 0.3286,
+      "mean_remaining_h": 11.06,
+      "eod": 1
+    },
+    "USDCHF / NY-only": {
+      "n": 3,
+      "net": -337.73,
+      "pf": 0.388,
+      "win_pct": 33.33,
+      "expectancy": -112.58,
+      "mean_R": -0.2302,
+      "mean_remaining_h": 2.42,
+      "eod": 2
+    },
+    "USDCHF / Overlap": {
+      "n": 9,
+      "net": -536.66,
+      "pf": 0.763,
+      "win_pct": 33.33,
+      "expectancy": -59.63,
+      "mean_R": -0.1353,
+      "mean_remaining_h": 6.81,
+      "eod": 5
+    },
+    "USDJPY / London-only": {
+      "n": 9,
+      "net": 958.19,
+      "pf": 1.359,
+      "win_pct": 44.44,
+      "expectancy": 106.47,
+      "mean_R": 0.1985,
+      "mean_remaining_h": 10.75,
+      "eod": 1
+    },
+    "USDJPY / NY-only": {
+      "n": 7,
+      "net": -185.42,
+      "pf": 0.551,
+      "win_pct": 57.14,
+      "expectancy": -26.49,
+      "mean_R": -0.0471,
+      "mean_remaining_h": 3.32,
+      "eod": 7
+    },
+    "USDJPY / Overlap": {
+      "n": 19,
+      "net": 3613.48,
+      "pf": 2.352,
+      "win_pct": 57.89,
+      "expectancy": 190.18,
+      "mean_R": 0.3924,
+      "mean_remaining_h": 6.82,
+      "eod": 11
+    }
+  },
+  "remaining": {
+    "1\u20132h": {
+      "n": 1,
+      "net": -69.52,
+      "pf": 0.0,
+      "win_pct": 0.0,
+      "expectancy": -69.52,
+      "mean_R": -0.1318,
+      "mean_remaining_h": 1.5,
+      "eod": 1
+    },
+    "2\u20134h": {
+      "n": 15,
+      "net": -958.89,
+      "pf": 0.533,
+      "win_pct": 46.67,
+      "expectancy": -63.93,
+      "mean_R": -0.1259,
+      "mean_remaining_h": 2.78,
+      "eod": 13
+    },
+    "4\u20136h": {
+      "n": 19,
+      "net": 719.77,
+      "pf": 1.328,
+      "win_pct": 47.37,
+      "expectancy": 37.88,
+      "mean_R": 0.0795,
+      "mean_remaining_h": 5.12,
+      "eod": 16
+    },
+    "6h+": {
+      "n": 122,
+      "net": 6461.92,
+      "pf": 1.236,
+      "win_pct": 49.18,
+      "expectancy": 52.97,
+      "mean_R": 0.1061,
+      "mean_remaining_h": 8.89,
+      "eod": 52
+    }
+  },
+  "rejections": {
+    "London-only": {
+      "eligible_decisions": 398,
+      "decision_reasons": {
+        "OBSERVATION_ACCEPTED": 246,
+        "QUOTE_ORDER_UNKNOWN": 150,
+        "OWNERSHIP_OR_PERMISSION": 2
+      },
+      "spread_rejections": 194,
+      "quote_order_rate_pct": 37.69,
+      "spread_rate_pct": 48.74,
+      "spread_per_accepted_pct": 78.86
+    },
+    "Overlap": {
+      "eligible_decisions": 440,
+      "decision_reasons": {
+        "QUOTE_ORDER_UNKNOWN": 183,
+        "OBSERVATION_ACCEPTED": 249,
+        "OWNERSHIP_OR_PERMISSION": 8
+      },
+      "spread_rejections": 161,
+      "quote_order_rate_pct": 41.59,
+      "spread_rate_pct": 36.59,
+      "spread_per_accepted_pct": 64.66
+    },
+    "NY-only": {
+      "eligible_decisions": 157,
+      "decision_reasons": {
+        "QUOTE_ORDER_UNKNOWN": 57,
+        "OBSERVATION_ACCEPTED": 95,
+        "OWNERSHIP_OR_PERMISSION": 5
+      },
+      "spread_rejections": 73,
+      "quote_order_rate_pct": 36.31,
+      "spread_rate_pct": 46.5,
+      "spread_per_accepted_pct": 76.84
+    },
+    "Outside": {
+      "eligible_decisions": 0,
+      "decision_reasons": {},
+      "spread_rejections": 0,
+      "quote_order_rate_pct": null,
+      "spread_rate_pct": null,
+      "spread_per_accepted_pct": null
+    }
+  }
+}

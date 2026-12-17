@@ -1,0 +1,12 @@
+{
+  "native_candidates_checked": 1067,
+  "sha256": {
+    "AUDUSD-matches.csv.gz": "979789024888e8d71b7337a43ce571aadddc87a283d8ecba59bbc7c6cf340820",
+    "EURUSD-matches.csv.gz": "3a136352804617ba473fad55e3f6b9b901ae477f719a50f3519226b409863c76",
+    "GBPUSD-matches.csv.gz": "9b742cd8f652ec81dc80b7aa0f4bded384a4b5c7734b427856ce83cb9d57cd06",
+    "NZDUSD-matches.csv.gz": "d1a77dc0df1aac14f3feeaa812f95281e93d4c02d66912f80cce1932ccde45ff",
+    "USDCAD-matches.csv.gz": "2c3629d117a4e1e22e07b4a1d5ed285ecdbf3b3490506a76351f8b738338bfd1",
+    "USDCHF-matches.csv.gz": "9652626248e2bc9387424bd4df728ec5e2cc7ce8567ead755a5c06710d3e73e9",
+    "USDJPY-matches.csv.gz": "1ac155b3b43baee5da4e323737cb8f4cd65209f3066653b847b7404763beae82"
+  }
+}

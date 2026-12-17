@@ -1,0 +1,6 @@
+{
+  "contacts_verified": 109095,
+  "matches_verified": 16576,
+  "phase1_hashes_verified": 27,
+  "barrier_fixtures": "both orientations, timestamp boundaries, incomplete and stale paths"
+}

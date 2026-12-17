@@ -1,0 +1,20 @@
+{
+  "native\\MQL5\\Include\\SnR\\Admission.mqh": "5feb54e054dc0fc381ebd2e5a0e70a362726cea6cfeebd421da23eda07b81ad3",
+  "native\\MQL5\\Include\\SnR\\Analytics.mqh": "f0fe11d0a1ee350bfafc031ac0722195b2d343887043e9d8b3526f17e1ee8acd",
+  "native\\MQL5\\Include\\SnR\\Clock.mqh": "b4693a336ab0c17acc8862a3694214ba6804592de76bd5d1d0bab7d10295267a",
+  "native\\MQL5\\Include\\SnR\\Config.mqh": "4407d1569aad14e1b067ff45cd483d737a7f22de857b02007ca7b63800a5c277",
+  "native\\MQL5\\Include\\SnR\\Execution.mqh": "e8a461b871e216318a3e3d9f1784e21d48e3ee3262195d354a828064d17af23e",
+  "native\\MQL5\\Include\\SnR\\Exploratory.mqh": "a51ce0a4404080e1bc7fe78e6b53bd4fd9e28af19daeb6fff8b8a8cbd1ff7721",
+  "native\\MQL5\\Include\\SnR\\Journal.mqh": "851e58524254b306733ef51e39385c7e612168911f10d5c23e0c33986ceda318",
+  "native\\MQL5\\Include\\SnR\\MarketData.mqh": "e52884f5ec692ed64c701a31775d92ae7db0118300c6b980d97443af6ced6076",
+  "native\\MQL5\\Include\\SnR\\Portfolio.mqh": "9272cd5abbc64b9170fd7052fa7ad87d601a38160eef35c1905265cf3666f11d",
+  "native\\MQL5\\Include\\SnR\\ReplayPortfolio.mqh": "5af2278adbe4ce5de3cae9b4f8884509894d14f720bc1130e18061b72861c6ae",
+  "native\\MQL5\\Include\\SnR\\Risk.mqh": "f9b01742e1c0598f89d9d262391d212fe482295251486ca17a37ccc79bb70a8e",
+  "native\\MQL5\\Include\\SnR\\Sessions.mqh": "48f625c84daf5e5258b6066bbc0009bed6de88d900a65d8bfc075874217991f5",
+  "native\\MQL5\\Include\\SnR\\SignalA0.mqh": "c8dcc68f298f0ad0b15798c5d942d651ffb1995080a2354e600bf9b517ca7ddd",
+  "native\\MQL5\\Include\\SnR\\Sizing.mqh": "49b95fabf6e67caaf98cab0354e30564539fdacd496d0bc411b96fb7f581529b",
+  "native\\MQL5\\Include\\SnR\\Structure.mqh": "cf5fd8513969af2ab637fc6e00b6142f598b9cfb3b8c40b9e0bf5e4e7db21fc6",
+  "native\\MQL5\\Include\\SnR\\TesterFeed.mqh": "7c28efe405a751a48e14a46d80720cd0fc8a19fad3034e77a2a6cb72a4138377",
+  "native\\MQL5\\Include\\SnR\\Types.mqh": "b6000c908335924e56af67e28a6dcd842c005a49c91974db644980139ce655e4",
+  "native\\MQL5\\Include\\SnR\\Zones.mqh": "f0191a35299a668d0e10e252590a29eb5ca2e807daa04f641edfc20934abbcae"
+}

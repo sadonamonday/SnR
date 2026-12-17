@@ -1,0 +1,12 @@
+key,value
+run,fixture1-1797282556-89134
+deposit,10000
+currency,ZAR
+synthetic,true
+limitations,"Synthetic, no actual orders"
+balance_change,21
+reconciliation,TOTAL_MATCH
+candidates,3
+admitted,2
+trades,2
+valid,true

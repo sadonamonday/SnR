@@ -1,0 +1,17 @@
+{
+  "all": {
+    "OK": 26445,
+    "NO_FRESH_PRE_CONFIRMATION_QUOTE": 1595
+  },
+  "SR": {
+    "OK": 1020,
+    "NO_FRESH_PRE_CONFIRMATION_QUOTE": 47
+  },
+  "spread_SR": {
+    "FAIL": 710,
+    "PASS": 357
+  },
+  "zone_side_failures": 6,
+  "rounding_uncertain_stops": 0,
+  "fixtures": "passed long/short outward stop and inclusive spread checks"
+}

@@ -1,0 +1,11 @@
+{
+  "prefix_cut_utc": 1704067200,
+  "prefix_pairs": 7,
+  "prefix_frames": 14,
+  "native_aligned": 28040,
+  "eligible": 152656,
+  "protocol_sha256": "8b05fae4ad10bec2c3ad42ef42841c38e15d654a39a9e7956c8718cc8f3cb203",
+  "native_priced_comparisons": 89935,
+  "availability_differences": 0,
+  "max_exec_atr_difference": 4.022448152340985e-08
+}

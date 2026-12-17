@@ -1,0 +1,2968 @@
+{
+  "SR_vs_trend": {
+    "matched_before_outcomes": 944,
+    "horizons": {
+      "1h": {
+        "n": 867,
+        "treatment_gross_mean": 0.027256471538486433,
+        "control_gross_mean": -0.14575011839811058,
+        "treatment_net_mean": -0.30621887057225894,
+        "control_net_mean": -0.48088906064846587,
+        "gross_difference": 0.17300658993659704,
+        "net_difference": 0.17467019007620685,
+        "coverage": {
+          "treatment_STALE_EXIT_QUOTE": 38,
+          "treatment_only_missing": 37,
+          "control_STALE_EXIT_QUOTE": 31,
+          "control_only_missing": 34,
+          "both_missing": 6,
+          "treatment_HORIZON_EXCEEDS_TRADING_DAY": 5,
+          "control_HORIZON_EXCEEDS_TRADING_DAY": 9,
+          "both_valid": 867
+        },
+        "day_bootstrap": {
+          "blocks": 274,
+          "replicates": 20000,
+          "gross_95CI": [
+            0.08694175411211902,
+            0.2622186018279517
+          ],
+          "net_95CI": [
+            0.08851829795687037,
+            0.2640078106114042
+          ],
+          "net_family4_98_75CI": [
+            0.06533060642135227,
+            0.2896717781552261
+          ]
+        },
+        "week_bootstrap": {
+          "blocks": 92,
+          "replicates": 20000,
+          "gross_95CI": [
+            0.08980132491233556,
+            0.25250792164572045
+          ],
+          "net_95CI": [
+            0.091610578612743,
+            0.25432824971738144
+          ],
+          "net_family4_98_75CI": [
+            0.0698309929348191,
+            0.27499150180286414
+          ]
+        },
+        "annual": {
+          "2023": {
+            "n": 450,
+            "treatment_gross_mean": -0.032327146890716155,
+            "control_gross_mean": -0.17514502227897608,
+            "treatment_net_mean": -0.3083177836320456,
+            "control_net_mean": -0.4537988244254363,
+            "gross_difference": 0.14281787538825996,
+            "net_difference": 0.14548104079339055
+          },
+          "2024": {
+            "n": 417,
+            "treatment_gross_mean": 0.09155534034697843,
+            "control_gross_mean": -0.11402899910221254,
+            "treatment_net_mean": -0.30395385647896395,
+            "control_net_mean": -0.5101231285150445,
+            "gross_difference": 0.205584339449191,
+            "net_difference": 0.20616927203608054
+          }
+        },
+        "pairs": {
+          "EURUSD": {
+            "n": 127,
+            "treatment_gross_mean": -0.054866948711433765,
+            "control_gross_mean": -0.3015441539627712,
+            "treatment_net_mean": -0.34664623471668626,
+            "control_net_mean": -0.6018824589977074,
+            "gross_difference": 0.2466772052513373,
+            "net_difference": 0.2552362242810213
+          },
+          "GBPUSD": {
+            "n": 134,
+            "treatment_gross_mean": 0.11308082989293909,
+            "control_gross_mean": 0.00802418260401115,
+            "treatment_net_mean": -0.1527709517148982,
+            "control_net_mean": -0.2588458645429031,
+            "gross_difference": 0.10505664728892777,
+            "net_difference": 0.1060749128280049
+          },
+          "USDJPY": {
+            "n": 118,
+            "treatment_gross_mean": 0.2911189283645736,
+            "control_gross_mean": 0.19700395488130412,
+            "treatment_net_mean": 0.08894604822289438,
+            "control_net_mean": -0.00209308054470528,
+            "gross_difference": 0.09411497348326954,
+            "net_difference": 0.0910391287675996
+          },
+          "USDCHF": {
+            "n": 131,
+            "treatment_gross_mean": -0.007951489770715376,
+            "control_gross_mean": -0.2898705968225827,
+            "treatment_net_mean": -0.3943358205570032,
+            "control_net_mean": -0.6696668579966482,
+            "gross_difference": 0.2819191070518673,
+            "net_difference": 0.275331037439645
+          },
+          "USDCAD": {
+            "n": 137,
+            "treatment_gross_mean": -0.19308947638199303,
+            "control_gross_mean": -0.17995549262133903,
+            "treatment_net_mean": -0.5493664057488155,
+            "control_net_mean": -0.5390486233303766,
+            "gross_difference": -0.013133983760654085,
+            "net_difference": -0.0103177824184388
+          },
+          "AUDUSD": {
+            "n": 107,
+            "treatment_gross_mean": -0.0036257098738535993,
+            "control_gross_mean": -0.1553736102352335,
+            "treatment_net_mean": -0.3772747236161497,
+            "control_net_mean": -0.5284058547919116,
+            "gross_difference": 0.15174790036137994,
+            "net_difference": 0.15113113117576185
+          },
+          "NZDUSD": {
+            "n": 113,
+            "treatment_gross_mean": 0.07944648618004796,
+            "control_gross_mean": -0.29326571039619087,
+            "treatment_net_mean": -0.3911719436296583,
+            "control_net_mean": -0.7738404219462809,
+            "gross_difference": 0.37271219657623883,
+            "net_difference": 0.3826684783166225
+          }
+        },
+        "nonoverlap_sensitivity": {
+          "n": 559,
+          "treatment_gross_mean": -0.02206503380963015,
+          "control_gross_mean": -0.22266598952320146,
+          "treatment_net_mean": -0.3639613564421517,
+          "control_net_mean": -0.5674130700393506,
+          "gross_difference": 0.20060095571357134,
+          "net_difference": 0.20345171359719888,
+          "selected_before_outcomes": 609,
+          "coverage": {
+            "treatment_STALE_EXIT_QUOTE": 23,
+            "treatment_only_missing": 24,
+            "control_STALE_EXIT_QUOTE": 22,
+            "control_only_missing": 24,
+            "treatment_HORIZON_EXCEEDS_TRADING_DAY": 3,
+            "control_HORIZON_EXCEEDS_TRADING_DAY": 4,
+            "both_missing": 2,
+            "both_valid": 559
+          },
+          "day_bootstrap": {
+            "blocks": 271,
+            "replicates": 20000,
+            "gross_95CI": [
+              0.104171415545895,
+              0.2997931068933726
+            ],
+            "net_95CI": [
+              0.1068515915925392,
+              0.30249321625835535
+            ],
+            "net_family4_98_75CI": [
+              0.07918054852616772,
+              0.3280062005819078
+            ]
+          },
+          "week_bootstrap": {
+            "blocks": 92,
+            "replicates": 20000,
+            "gross_95CI": [
+              0.10567095203190734,
+              0.28956114065912736
+            ],
+            "net_95CI": [
+              0.10917442639614881,
+              0.2923359679459081
+            ],
+            "net_family4_98_75CI": [
+              0.08077580226592962,
+              0.3200445629729605
+            ]
+          }
+        }
+      },
+      "2h": {
+        "n": 798,
+        "treatment_gross_mean": 0.06693933296694489,
+        "control_gross_mean": -0.07808739810064794,
+        "treatment_net_mean": -0.27112188281717164,
+        "control_net_mean": -0.4127698434981982,
+        "gross_difference": 0.14502673106759284,
+        "net_difference": 0.1416479606810265,
+        "coverage": {
+          "control_HORIZON_EXCEEDS_TRADING_DAY": 42,
+          "control_only_missing": 53,
+          "treatment_HORIZON_EXCEEDS_TRADING_DAY": 43,
+          "both_missing": 43,
+          "control_STALE_EXIT_QUOTE": 54,
+          "treatment_STALE_EXIT_QUOTE": 50,
+          "treatment_only_missing": 50,
+          "both_valid": 798
+        },
+        "day_bootstrap": {
+          "blocks": 264,
+          "replicates": 20000,
+          "gross_95CI": [
+            0.052282193733029544,
+            0.23642794735626305
+          ],
+          "net_95CI": [
+            0.04887049669708789,
+            0.2334270163682034
+          ],
+          "net_family4_98_75CI": [
+            0.01990640648043263,
+            0.2555769140410426
+          ]
+        },
+        "week_bootstrap": {
+          "blocks": 91,
+          "replicates": 20000,
+          "gross_95CI": [
+            0.059438997484043805,
+            0.22869840110988876
+          ],
+          "net_95CI": [
+            0.05627095072479706,
+            0.2253667142959106
+          ],
+          "net_family4_98_75CI": [
+            0.032851473684238686,
+            0.24615153990986857
+          ]
+        },
+        "annual": {
+          "2023": {
+            "n": 405,
+            "treatment_gross_mean": -0.10278389270655021,
+            "control_gross_mean": -0.21561693940898197,
+            "treatment_net_mean": -0.3772560032025542,
+            "control_net_mean": -0.488377889896337,
+            "gross_difference": 0.11283304670243172,
+            "net_difference": 0.11112188669378274
+          },
+          "2024": {
+            "n": 393,
+            "treatment_gross_mean": 0.24184494721062308,
+            "control_gross_mean": 0.06364151851481077,
+            "treatment_net_mean": -0.16174702593147197,
+            "control_net_mean": -0.3348531544619482,
+            "gross_difference": 0.17820342869581227,
+            "net_difference": 0.17310612853047616
+          }
+        },
+        "pairs": {
+          "EURUSD": {
+            "n": 116,
+            "treatment_gross_mean": -0.3766313640968289,
+            "control_gross_mean": -0.33203210768566455,
+            "treatment_net_mean": -0.6747796344690319,
+            "control_net_mean": -0.6248818773078556,
+            "gross_difference": -0.04459925641116444,
+            "net_difference": -0.049897757161176115
+          },
+          "GBPUSD": {
+            "n": 132,
+            "treatment_gross_mean": 0.2981895723048099,
+            "control_gross_mean": 0.2466832035907668,
+            "treatment_net_mean": 0.03240257940682549,
+            "control_net_mean": -0.013556845561447872,
+            "gross_difference": 0.051506368714043356,
+            "net_difference": 0.04595942496827343
+          },
+          "USDJPY": {
+            "n": 107,
+            "treatment_gross_mean": 0.7451837758415659,
+            "control_gross_mean": 0.5275888503461251,
+            "treatment_net_mean": 0.5422484974237409,
+            "control_net_mean": 0.3264994698741284,
+            "gross_difference": 0.21759492549544054,
+            "net_difference": 0.2157490275496124
+          },
+          "USDCHF": {
+            "n": 121,
+            "treatment_gross_mean": 0.09256975145304018,
+            "control_gross_mean": -0.24391742155257123,
+            "treatment_net_mean": -0.2984534695072258,
+            "control_net_mean": -0.6367545909275428,
+            "gross_difference": 0.3364871730056113,
+            "net_difference": 0.33830112142031704
+          },
+          "USDCAD": {
+            "n": 135,
+            "treatment_gross_mean": -0.37123707983904175,
+            "control_gross_mean": -0.44499403638676227,
+            "treatment_net_mean": -0.7491032761548481,
+            "control_net_mean": -0.8143135330462651,
+            "gross_difference": 0.07375695654772049,
+            "net_difference": 0.06521025689141713
+          },
+          "AUDUSD": {
+            "n": 89,
+            "treatment_gross_mean": 0.0677733348673778,
+            "control_gross_mean": -0.03851426982681195,
+            "treatment_net_mean": -0.30301389104651616,
+            "control_net_mean": -0.40525914732963747,
+            "gross_difference": 0.10628760469418981,
+            "net_difference": 0.10224525628312124
+          },
+          "NZDUSD": {
+            "n": 98,
+            "treatment_gross_mean": 0.11117732074314163,
+            "control_gross_mean": -0.20200240937894157,
+            "treatment_net_mean": -0.36906638980936485,
+            "control_net_mean": -0.683696739086278,
+            "gross_difference": 0.31317973012208317,
+            "net_difference": 0.31463034927691325
+          }
+        },
+        "nonoverlap_sensitivity": {
+          "n": 469,
+          "treatment_gross_mean": -0.11385206841552224,
+          "control_gross_mean": -0.20389224598201927,
+          "treatment_net_mean": -0.4636500716036089,
+          "control_net_mean": -0.5532514594222313,
+          "gross_difference": 0.090040177566497,
+          "net_difference": 0.08960138781862256,
+          "selected_before_outcomes": 548,
+          "coverage": {
+            "control_STALE_EXIT_QUOTE": 31,
+            "control_only_missing": 31,
+            "treatment_HORIZON_EXCEEDS_TRADING_DAY": 18,
+            "control_HORIZON_EXCEEDS_TRADING_DAY": 16,
+            "both_missing": 16,
+            "treatment_STALE_EXIT_QUOTE": 30,
+            "treatment_only_missing": 32,
+            "both_valid": 469
+          },
+          "day_bootstrap": {
+            "blocks": 259,
+            "replicates": 20000,
+            "gross_95CI": [
+              -0.028033969795846436,
+              0.20506807678592376
+            ],
+            "net_95CI": [
+              -0.02832007254667888,
+              0.20478199678002337
+            ],
+            "net_family4_98_75CI": [
+              -0.06049277491995697,
+              0.23736806663909038
+            ]
+          },
+          "week_bootstrap": {
+            "blocks": 91,
+            "replicates": 20000,
+            "gross_95CI": [
+              -0.036609880503836165,
+              0.21294654419634168
+            ],
+            "net_95CI": [
+              -0.036466465734156434,
+              0.2126271548638409
+            ],
+            "net_family4_98_75CI": [
+              -0.0732911222095365,
+              0.24930997893148535
+            ]
+          }
+        }
+      },
+      "4h": {
+        "n": 726,
+        "treatment_gross_mean": 0.18764902554513835,
+        "control_gross_mean": 0.07147651301865886,
+        "treatment_net_mean": -0.15938158599023708,
+        "control_net_mean": -0.2705801253966058,
+        "gross_difference": 0.11617251252647945,
+        "net_difference": 0.11119853940636869,
+        "coverage": {
+          "treatment_HORIZON_EXCEEDS_TRADING_DAY": 125,
+          "control_HORIZON_EXCEEDS_TRADING_DAY": 131,
+          "both_missing": 129,
+          "control_STALE_EXIT_QUOTE": 51,
+          "control_only_missing": 53,
+          "treatment_STALE_EXIT_QUOTE": 40,
+          "treatment_only_missing": 36,
+          "both_valid": 726
+        },
+        "day_bootstrap": {
+          "blocks": 255,
+          "replicates": 20000,
+          "gross_95CI": [
+            -0.015104965879567703,
+            0.24816505026556082
+          ],
+          "net_95CI": [
+            -0.022231277235505963,
+            0.2445395789193779
+          ],
+          "net_family4_98_75CI": [
+            -0.0667033943763626,
+            0.280330744633258
+          ]
+        },
+        "week_bootstrap": {
+          "blocks": 92,
+          "replicates": 20000,
+          "gross_95CI": [
+            -0.01957433303114916,
+            0.24492152282009078
+          ],
+          "net_95CI": [
+            -0.026879069988878193,
+            0.24087295450165241
+          ],
+          "net_family4_98_75CI": [
+            -0.06516655344228804,
+            0.27847631885068125
+          ]
+        },
+        "annual": {
+          "2023": {
+            "n": 366,
+            "treatment_gross_mean": -0.23338717913161794,
+            "control_gross_mean": -0.33906289506584186,
+            "treatment_net_mean": -0.5217448314356542,
+            "control_net_mean": -0.6227041160115389,
+            "gross_difference": 0.10567571593422395,
+            "net_difference": 0.10095928457588463
+          },
+          "2024": {
+            "n": 360,
+            "treatment_gross_mean": 0.6157025002998405,
+            "control_gross_mean": 0.4888582445712346,
+            "treatment_net_mean": 0.20902104687927026,
+            "control_net_mean": 0.08741259839524275,
+            "gross_difference": 0.12684425572860594,
+            "net_difference": 0.12160844848402746
+          }
+        },
+        "pairs": {
+          "EURUSD": {
+            "n": 104,
+            "treatment_gross_mean": 0.07019426025932114,
+            "control_gross_mean": 0.055456327167159196,
+            "treatment_net_mean": -0.23227806876220244,
+            "control_net_mean": -0.24380636691408564,
+            "gross_difference": 0.014737933092161896,
+            "net_difference": 0.01152829815188313
+          },
+          "GBPUSD": {
+            "n": 119,
+            "treatment_gross_mean": 0.12075155979710613,
+            "control_gross_mean": 0.12586342421728547,
+            "treatment_net_mean": -0.15298813855597124,
+            "control_net_mean": -0.14362524694672998,
+            "gross_difference": -0.0051118644201793035,
+            "net_difference": -0.009362891609241166
+          },
+          "USDJPY": {
+            "n": 88,
+            "treatment_gross_mean": 0.9655177378614503,
+            "control_gross_mean": 0.449081304387933,
+            "treatment_net_mean": 0.752065219723458,
+            "control_net_mean": 0.23971649875177492,
+            "gross_difference": 0.5164364334735171,
+            "net_difference": 0.512348720971683
+          },
+          "USDCHF": {
+            "n": 105,
+            "treatment_gross_mean": 0.22046479020816936,
+            "control_gross_mean": 0.17809580170631467,
+            "treatment_net_mean": -0.18026877384216095,
+            "control_net_mean": -0.21206187629824558,
+            "gross_difference": 0.04236898850185457,
+            "net_difference": 0.031793102456084535
+          },
+          "USDCAD": {
+            "n": 129,
+            "treatment_gross_mean": -0.36158078434761726,
+            "control_gross_mean": -0.31760149126064263,
+            "treatment_net_mean": -0.7386108997162631,
+            "control_net_mean": -0.6882841785685019,
+            "gross_difference": -0.04397929308697463,
+            "net_difference": -0.050326721147761246
+          },
+          "AUDUSD": {
+            "n": 91,
+            "treatment_gross_mean": 0.5275876755245806,
+            "control_gross_mean": 0.21133501909088348,
+            "treatment_net_mean": 0.15309357430299195,
+            "control_net_mean": -0.17280761159129093,
+            "gross_difference": 0.31625265643369715,
+            "net_difference": 0.32590118589428296
+          },
+          "NZDUSD": {
+            "n": 90,
+            "treatment_gross_mean": 0.056473696304286475,
+            "control_gross_mean": -0.05925961539604294,
+            "treatment_net_mean": -0.4361416785543802,
+            "control_net_mean": -0.5367589742322911,
+            "gross_difference": 0.11573331170032938,
+            "net_difference": 0.1006172956779111
+          }
+        },
+        "nonoverlap_sensitivity": {
+          "n": 388,
+          "treatment_gross_mean": 0.08613318831724144,
+          "control_gross_mean": -0.024042961713658266,
+          "treatment_net_mean": -0.280822011937067,
+          "control_net_mean": -0.38903839559819076,
+          "gross_difference": 0.11017615003089967,
+          "net_difference": 0.10821638366112382,
+          "selected_before_outcomes": 491,
+          "coverage": {
+            "treatment_HORIZON_EXCEEDS_TRADING_DAY": 56,
+            "control_HORIZON_EXCEEDS_TRADING_DAY": 57,
+            "both_missing": 55,
+            "control_STALE_EXIT_QUOTE": 25,
+            "control_only_missing": 27,
+            "treatment_STALE_EXIT_QUOTE": 20,
+            "treatment_only_missing": 21,
+            "both_valid": 388
+          },
+          "day_bootstrap": {
+            "blocks": 248,
+            "replicates": 20000,
+            "gross_95CI": [
+              -0.02973890672197473,
+              0.24684637347372893
+            ],
+            "net_95CI": [
+              -0.03248601082222488,
+              0.24551601367464188
+            ],
+            "net_family4_98_75CI": [
+              -0.07208201821759927,
+              0.28088588871340364
+            ]
+          },
+          "week_bootstrap": {
+            "blocks": 92,
+            "replicates": 20000,
+            "gross_95CI": [
+              -0.03802463286516869,
+              0.2564791543490529
+            ],
+            "net_95CI": [
+              -0.04046812693168083,
+              0.25494232248401566
+            ],
+            "net_family4_98_75CI": [
+              -0.07853090996329724,
+              0.2951305087506109
+            ]
+          }
+        }
+      },
+      "EOD": {
+        "n": 684,
+        "treatment_gross_mean": 0.5343508573999798,
+        "control_gross_mean": 0.3726646559788893,
+        "treatment_net_mean": 0.194595332895249,
+        "control_net_mean": 0.033629757872988116,
+        "gross_difference": 0.16168620142109047,
+        "net_difference": 0.1609655750222608,
+        "coverage": {
+          "treatment_STALE_EXIT_QUOTE": 260,
+          "control_STALE_EXIT_QUOTE": 260,
+          "both_missing": 260,
+          "both_valid": 684
+        },
+        "day_bootstrap": {
+          "blocks": 225,
+          "replicates": 20000,
+          "gross_95CI": [
+            0.08885650807397807,
+            0.2334000614493622
+          ],
+          "net_95CI": [
+            0.08785117907247486,
+            0.23271764486942093
+          ],
+          "net_family4_98_75CI": [
+            0.06768504749362525,
+            0.2514014091806454
+          ]
+        },
+        "week_bootstrap": {
+          "blocks": 91,
+          "replicates": 20000,
+          "gross_95CI": [
+            0.08366490886195141,
+            0.23712658955312604
+          ],
+          "net_95CI": [
+            0.0828269805660956,
+            0.23680661640766987
+          ],
+          "net_family4_98_75CI": [
+            0.06076029482156584,
+            0.2585168101009505
+          ]
+        },
+        "annual": {
+          "2023": {
+            "n": 342,
+            "treatment_gross_mean": 0.554857286324552,
+            "control_gross_mean": 0.3868565928057381,
+            "treatment_net_mean": 0.27432833595727685,
+            "control_net_mean": 0.10768702660595078,
+            "gross_difference": 0.16800069351881375,
+            "net_difference": 0.16664130935132604
+          },
+          "2024": {
+            "n": 342,
+            "treatment_gross_mean": 0.5138444284754079,
+            "control_gross_mean": 0.35847271915204054,
+            "treatment_net_mean": 0.11486232983322107,
+            "control_net_mean": -0.040427510859974515,
+            "gross_difference": 0.15537170932336716,
+            "net_difference": 0.1552898406931956
+          }
+        },
+        "pairs": {
+          "EURUSD": {
+            "n": 91,
+            "treatment_gross_mean": -0.020833099389626346,
+            "control_gross_mean": 0.04616277622450629,
+            "treatment_net_mean": -0.31719670567143426,
+            "control_net_mean": -0.24870031696813125,
+            "gross_difference": -0.06699587561413273,
+            "net_difference": -0.06849638870330305
+          },
+          "GBPUSD": {
+            "n": 107,
+            "treatment_gross_mean": 0.5518228334772244,
+            "control_gross_mean": 0.4977512107892334,
+            "treatment_net_mean": 0.27467016622990964,
+            "control_net_mean": 0.2240522164912602,
+            "gross_difference": 0.054071622687990935,
+            "net_difference": 0.0506179497386495
+          },
+          "USDJPY": {
+            "n": 110,
+            "treatment_gross_mean": 0.6152741604620227,
+            "control_gross_mean": 0.326292259231513,
+            "treatment_net_mean": 0.3994726240789594,
+            "control_net_mean": 0.10934262486796859,
+            "gross_difference": 0.28898190123050965,
+            "net_difference": 0.2901299992109908
+          },
+          "USDCHF": {
+            "n": 116,
+            "treatment_gross_mean": 1.6122863608108868,
+            "control_gross_mean": 1.4188237083181459,
+            "treatment_net_mean": 1.2225601914803768,
+            "control_net_mean": 1.031408239817902,
+            "gross_difference": 0.19346265249274092,
+            "net_difference": 0.19115195166247487
+          },
+          "USDCAD": {
+            "n": 106,
+            "treatment_gross_mean": 0.48452736107723354,
+            "control_gross_mean": 0.4267959820668845,
+            "treatment_net_mean": 0.10232643078285213,
+            "control_net_mean": 0.04706100079311621,
+            "gross_difference": 0.057731379010348784,
+            "net_difference": 0.05526542998973595
+          },
+          "AUDUSD": {
+            "n": 73,
+            "treatment_gross_mean": -0.16126977471924486,
+            "control_gross_mean": -0.43182971980311075,
+            "treatment_net_mean": -0.5458912170106616,
+            "control_net_mean": -0.8152238573992802,
+            "gross_difference": 0.2705599450838659,
+            "net_difference": 0.2693326403886185
+          },
+          "NZDUSD": {
+            "n": 81,
+            "treatment_gross_mean": 0.17350830986928376,
+            "control_gross_mean": -0.20679099673026854,
+            "treatment_net_mean": -0.2984828833550967,
+            "control_net_mean": -0.6850280615261367,
+            "gross_difference": 0.3802993065995523,
+            "net_difference": 0.38654517817104
+          }
+        },
+        "nonoverlap_sensitivity": {
+          "n": 325,
+          "treatment_gross_mean": 0.27088721903052304,
+          "control_gross_mean": 0.1351034293697589,
+          "treatment_net_mean": -0.09214389543688037,
+          "control_net_mean": -0.22721402239393085,
+          "gross_difference": 0.13578378966076415,
+          "net_difference": 0.13507012695705053,
+          "selected_before_outcomes": 461,
+          "coverage": {
+            "treatment_STALE_EXIT_QUOTE": 136,
+            "control_STALE_EXIT_QUOTE": 136,
+            "both_missing": 136,
+            "both_valid": 325
+          },
+          "day_bootstrap": {
+            "blocks": 225,
+            "replicates": 20000,
+            "gross_95CI": [
+              0.04083462266510519,
+              0.22824999962875175
+            ],
+            "net_95CI": [
+              0.03974519451548359,
+              0.22759655762949554
+            ],
+            "net_family4_98_75CI": [
+              0.01361225013300874,
+              0.252483373915663
+            ]
+          },
+          "week_bootstrap": {
+            "blocks": 91,
+            "replicates": 20000,
+            "gross_95CI": [
+              0.039973139159763145,
+              0.2288388667846203
+            ],
+            "net_95CI": [
+              0.03879078081195208,
+              0.2288578956232184
+            ],
+            "net_family4_98_75CI": [
+              0.010013664433529046,
+              0.25317405900344936
+            ]
+          }
+        }
+      }
+    }
+  },
+  "SR_vs_random_direction": {
+    "matched_before_outcomes": 1067,
+    "horizons": {
+      "1h": {
+        "n": 1015,
+        "treatment_gross_mean": -0.04541325515579728,
+        "control_gross_mean": 0.0,
+        "treatment_net_mean": -0.39420547300646713,
+        "control_net_mean": -0.34879221785066983,
+        "gross_difference": -0.04541325515579728,
+        "net_difference": -0.04541325515579728,
+        "coverage": {
+          "treatment_STALE_EXIT_QUOTE": 47,
+          "control_STALE_EXIT_QUOTE": 47,
+          "both_missing": 52,
+          "treatment_HORIZON_EXCEEDS_TRADING_DAY": 5,
+          "control_HORIZON_EXCEEDS_TRADING_DAY": 5,
+          "both_valid": 1015
+        },
+        "day_bootstrap": {
+          "blocks": 282,
+          "replicates": 20000,
+          "gross_95CI": [
+            -0.20861689629076918,
+            0.11529234791648897
+          ],
+          "net_95CI": [
+            -0.20861689629076918,
+            0.11529234791648897
+          ],
+          "net_family4_98_75CI": [
+            -0.26028304058136065,
+            0.15686098367209908
+          ]
+        },
+        "week_bootstrap": {
+          "blocks": 92,
+          "replicates": 20000,
+          "gross_95CI": [
+            -0.20792884052361504,
+            0.110406075954039
+          ],
+          "net_95CI": [
+            -0.20792884052361504,
+            0.11040607595403898
+          ],
+          "net_family4_98_75CI": [
+            -0.2546473070919675,
+            0.1499043004157578
+          ]
+        },
+        "annual": {
+          "2023": {
+            "n": 518,
+            "treatment_gross_mean": -0.1401733355307942,
+            "control_gross_mean": 0.0,
+            "treatment_net_mean": -0.42866615562794846,
+            "control_net_mean": -0.28849282009715416,
+            "gross_difference": -0.1401733355307942,
+            "net_difference": -0.1401733355307942
+          },
+          "2024": {
+            "n": 497,
+            "treatment_gross_mean": 0.05335077227729813,
+            "control_gross_mean": 0.0,
+            "treatment_net_mean": -0.35828870520379646,
+            "control_net_mean": -0.41163947748109464,
+            "gross_difference": 0.05335077227729813,
+            "net_difference": 0.05335077227729813
+          }
+        },
+        "pairs": {
+          "EURUSD": {
+            "n": 149,
+            "treatment_gross_mean": -0.07516153418171384,
+            "control_gross_mean": 0.0,
+            "treatment_net_mean": -0.3722075371079461,
+            "control_net_mean": -0.29704600292623223,
+            "gross_difference": -0.07516153418171384,
+            "net_difference": -0.07516153418171384
+          },
+          "GBPUSD": {
+            "n": 149,
+            "treatment_gross_mean": 0.14248709089126488,
+            "control_gross_mean": 0.0,
+            "treatment_net_mean": -0.12611565373200123,
+            "control_net_mean": -0.26860274462326605,
+            "gross_difference": 0.14248709089126488,
+            "net_difference": 0.14248709089126488
+          },
+          "USDJPY": {
+            "n": 132,
+            "treatment_gross_mean": 0.18538849526211457,
+            "control_gross_mean": 0.0,
+            "treatment_net_mean": -0.025030026754282095,
+            "control_net_mean": -0.21041852201639666,
+            "gross_difference": 0.18538849526211457,
+            "net_difference": 0.18538849526211457
+          },
+          "USDCHF": {
+            "n": 155,
+            "treatment_gross_mean": -0.11298446841533455,
+            "control_gross_mean": 0.0,
+            "treatment_net_mean": -0.5153584456116513,
+            "control_net_mean": -0.4023739771963168,
+            "gross_difference": -0.11298446841533455,
+            "net_difference": -0.11298446841533455
+          },
+          "USDCAD": {
+            "n": 158,
+            "treatment_gross_mean": -0.2444744492901552,
+            "control_gross_mean": 0.0,
+            "treatment_net_mean": -0.6260279454254791,
+            "control_net_mean": -0.3815534961353239,
+            "gross_difference": -0.2444744492901552,
+            "net_difference": -0.2444744492901552
+          },
+          "AUDUSD": {
+            "n": 131,
+            "treatment_gross_mean": -0.1644267294667712,
+            "control_gross_mean": 0.0,
+            "treatment_net_mean": -0.5580576331444107,
+            "control_net_mean": -0.3936309036776394,
+            "gross_difference": -0.1644267294667712,
+            "net_difference": -0.16442672946677114
+          },
+          "NZDUSD": {
+            "n": 141,
+            "treatment_gross_mean": -0.02069351883041182,
+            "control_gross_mean": 0.0,
+            "treatment_net_mean": -0.5011766790489169,
+            "control_net_mean": -0.4804831602185051,
+            "gross_difference": -0.02069351883041182,
+            "net_difference": -0.02069351883041182
+          }
+        },
+        "nonoverlap_sensitivity": {
+          "n": 644,
+          "treatment_gross_mean": -0.04253222145731858,
+          "control_gross_mean": 0.0,
+          "treatment_net_mean": -0.3957994888811562,
+          "control_net_mean": -0.35326726742383757,
+          "gross_difference": -0.04253222145731858,
+          "net_difference": -0.04253222145731858,
+          "selected_before_outcomes": 677,
+          "coverage": {
+            "treatment_STALE_EXIT_QUOTE": 30,
+            "control_STALE_EXIT_QUOTE": 30,
+            "both_missing": 33,
+            "treatment_HORIZON_EXCEEDS_TRADING_DAY": 3,
+            "control_HORIZON_EXCEEDS_TRADING_DAY": 3,
+            "both_valid": 644
+          },
+          "day_bootstrap": {
+            "blocks": 281,
+            "replicates": 20000,
+            "gross_95CI": [
+              -0.19798818891483427,
+              0.10592478078718551
+            ],
+            "net_95CI": [
+              -0.19798818891483427,
+              0.10592478078718551
+            ],
+            "net_family4_98_75CI": [
+              -0.2421650907596425,
+              0.1469572824885346
+            ]
+          },
+          "week_bootstrap": {
+            "blocks": 92,
+            "replicates": 20000,
+            "gross_95CI": [
+              -0.1891833969931972,
+              0.09945615925721038
+            ],
+            "net_95CI": [
+              -0.1891833969931972,
+              0.09945615925721038
+            ],
+            "net_family4_98_75CI": [
+              -0.23199659394573205,
+              0.13768072457447522
+            ]
+          }
+        }
+      },
+      "2h": {
+        "n": 962,
+        "treatment_gross_mean": -0.012654819211537311,
+        "control_gross_mean": 0.0,
+        "treatment_net_mean": -0.36478383265701064,
+        "control_net_mean": -0.3521290134454733,
+        "gross_difference": -0.012654819211537311,
+        "net_difference": -0.012654819211537311,
+        "coverage": {
+          "treatment_HORIZON_EXCEEDS_TRADING_DAY": 48,
+          "control_HORIZON_EXCEEDS_TRADING_DAY": 48,
+          "both_missing": 105,
+          "treatment_STALE_EXIT_QUOTE": 57,
+          "control_STALE_EXIT_QUOTE": 57,
+          "both_valid": 962
+        },
+        "day_bootstrap": {
+          "blocks": 277,
+          "replicates": 20000,
+          "gross_95CI": [
+            -0.25549455157443063,
+            0.22157653971102587
+          ],
+          "net_95CI": [
+            -0.25549455157443063,
+            0.22157653971102587
+          ],
+          "net_family4_98_75CI": [
+            -0.31934366720611446,
+            0.2903277436905587
+          ]
+        },
+        "week_bootstrap": {
+          "blocks": 91,
+          "replicates": 20000,
+          "gross_95CI": [
+            -0.2390666498979099,
+            0.19958719784327972
+          ],
+          "net_95CI": [
+            -0.2390666498979099,
+            0.19958719784327972
+          ],
+          "net_family4_98_75CI": [
+            -0.30770331680105667,
+            0.256196659917252
+          ]
+        },
+        "annual": {
+          "2023": {
+            "n": 492,
+            "treatment_gross_mean": -0.23587655588160042,
+            "control_gross_mean": 0.0,
+            "treatment_net_mean": -0.526884496423151,
+            "control_net_mean": -0.2910079405415506,
+            "gross_difference": -0.23587655588160042,
+            "net_difference": -0.23587655588160042
+          },
+          "2024": {
+            "n": 470,
+            "treatment_gross_mean": 0.22101559449414573,
+            "control_gross_mean": 0.0,
+            "treatment_net_mean": -0.19509547824649767,
+            "control_net_mean": -0.41611107274064346,
+            "gross_difference": 0.22101559449414573,
+            "net_difference": 0.22101559449414573
+          }
+        },
+        "pairs": {
+          "EURUSD": {
+            "n": 139,
+            "treatment_gross_mean": -0.2788745452627483,
+            "control_gross_mean": 0.0,
+            "treatment_net_mean": -0.5791615481131326,
+            "control_net_mean": -0.3002870028503843,
+            "gross_difference": -0.2788745452627483,
+            "net_difference": -0.2788745452627483
+          },
+          "GBPUSD": {
+            "n": 146,
+            "treatment_gross_mean": 0.25637242892296686,
+            "control_gross_mean": 0.0,
+            "treatment_net_mean": -0.009837616257223404,
+            "control_net_mean": -0.26621004518019026,
+            "gross_difference": 0.25637242892296686,
+            "net_difference": 0.25637242892296686
+          },
+          "USDJPY": {
+            "n": 120,
+            "treatment_gross_mean": 0.5821475760834455,
+            "control_gross_mean": 0.0,
+            "treatment_net_mean": 0.3688498013058634,
+            "control_net_mean": -0.21329777477758205,
+            "gross_difference": 0.5821475760834455,
+            "net_difference": 0.5821475760834455
+          },
+          "USDCHF": {
+            "n": 146,
+            "treatment_gross_mean": -0.0692542424084116,
+            "control_gross_mean": 0.0,
+            "treatment_net_mean": -0.47066771052349843,
+            "control_net_mean": -0.40141346811508694,
+            "gross_difference": -0.0692542424084116,
+            "net_difference": -0.06925424240841163
+          },
+          "USDCAD": {
+            "n": 162,
+            "treatment_gross_mean": -0.46135081842690034,
+            "control_gross_mean": 0.0,
+            "treatment_net_mean": -0.854792296087856,
+            "control_net_mean": -0.3934414776609556,
+            "gross_difference": -0.46135081842690034,
+            "net_difference": -0.4613508184269004
+          },
+          "AUDUSD": {
+            "n": 113,
+            "treatment_gross_mean": -0.02926931610722625,
+            "control_gross_mean": 0.0,
+            "treatment_net_mean": -0.41918577059457107,
+            "control_net_mean": -0.3899164544873448,
+            "gross_difference": -0.02926931610722625,
+            "net_difference": -0.029269316107226245
+          },
+          "NZDUSD": {
+            "n": 136,
+            "treatment_gross_mean": 0.05484504892763963,
+            "control_gross_mean": 0.0,
+            "treatment_net_mean": -0.4314885752324841,
+            "control_net_mean": -0.48633362416012377,
+            "gross_difference": 0.05484504892763963,
+            "net_difference": 0.05484504892763962
+          }
+        },
+        "nonoverlap_sensitivity": {
+          "n": 543,
+          "treatment_gross_mean": -0.07061820030687403,
+          "control_gross_mean": 0.0,
+          "treatment_net_mean": -0.43224567724345425,
+          "control_net_mean": -0.3616274769365802,
+          "gross_difference": -0.07061820030687403,
+          "net_difference": -0.07061820030687403,
+          "selected_before_outcomes": 598,
+          "coverage": {
+            "treatment_HORIZON_EXCEEDS_TRADING_DAY": 23,
+            "control_HORIZON_EXCEEDS_TRADING_DAY": 23,
+            "both_missing": 55,
+            "treatment_STALE_EXIT_QUOTE": 32,
+            "control_STALE_EXIT_QUOTE": 32,
+            "both_valid": 543
+          },
+          "day_bootstrap": {
+            "blocks": 274,
+            "replicates": 20000,
+            "gross_95CI": [
+              -0.30459181134168173,
+              0.1561524054089182
+            ],
+            "net_95CI": [
+              -0.30459181134168173,
+              0.1561524054089182
+            ],
+            "net_family4_98_75CI": [
+              -0.36916488576934675,
+              0.2204197311912456
+            ]
+          },
+          "week_bootstrap": {
+            "blocks": 91,
+            "replicates": 20000,
+            "gross_95CI": [
+              -0.2930871597972514,
+              0.14188408755580728
+            ],
+            "net_95CI": [
+              -0.2930871597972514,
+              0.14188408755580728
+            ],
+            "net_family4_98_75CI": [
+              -0.3643255353958889,
+              0.19368636987968357
+            ]
+          }
+        }
+      },
+      "4h": {
+        "n": 873,
+        "treatment_gross_mean": 0.05600419882851396,
+        "control_gross_mean": 0.0,
+        "treatment_net_mean": -0.30125403697907793,
+        "control_net_mean": -0.3572582358075919,
+        "gross_difference": 0.05600419882851396,
+        "net_difference": 0.05600419882851396,
+        "coverage": {
+          "treatment_HORIZON_EXCEEDS_TRADING_DAY": 149,
+          "control_HORIZON_EXCEEDS_TRADING_DAY": 149,
+          "both_missing": 194,
+          "treatment_STALE_EXIT_QUOTE": 45,
+          "control_STALE_EXIT_QUOTE": 45,
+          "both_valid": 873
+        },
+        "day_bootstrap": {
+          "blocks": 264,
+          "replicates": 20000,
+          "gross_95CI": [
+            -0.27965577678190223,
+            0.3805334466033696
+          ],
+          "net_95CI": [
+            -0.27965577678190223,
+            0.3805334466033696
+          ],
+          "net_family4_98_75CI": [
+            -0.3767539272298179,
+            0.4681474364066041
+          ]
+        },
+        "week_bootstrap": {
+          "blocks": 92,
+          "replicates": 20000,
+          "gross_95CI": [
+            -0.2806755269373493,
+            0.3879800163918737
+          ],
+          "net_95CI": [
+            -0.2806755269373493,
+            0.3879800163918737
+          ],
+          "net_family4_98_75CI": [
+            -0.3682049863540744,
+            0.4730518199221625
+          ]
+        },
+        "annual": {
+          "2023": {
+            "n": 446,
+            "treatment_gross_mean": -0.4431512364455698,
+            "control_gross_mean": 0.0,
+            "treatment_net_mean": -0.743110546273289,
+            "control_net_mean": -0.2999593098277193,
+            "gross_difference": -0.4431512364455698,
+            "net_difference": -0.4431512364455698
+          },
+          "2024": {
+            "n": 427,
+            "treatment_gross_mean": 0.5773702974988685,
+            "control_gross_mean": 0.0,
+            "treatment_net_mean": 0.16026353478958286,
+            "control_net_mean": -0.41710676270928554,
+            "gross_difference": 0.5773702974988685,
+            "net_difference": 0.5773702974988685
+          }
+        },
+        "pairs": {
+          "EURUSD": {
+            "n": 125,
+            "treatment_gross_mean": -0.05135051600161051,
+            "control_gross_mean": 0.0,
+            "treatment_net_mean": -0.35860401059804853,
+            "control_net_mean": -0.30725349459643797,
+            "gross_difference": -0.05135051600161051,
+            "net_difference": -0.05135051600161054
+          },
+          "GBPUSD": {
+            "n": 134,
+            "treatment_gross_mean": 0.024846707956903382,
+            "control_gross_mean": 0.0,
+            "treatment_net_mean": -0.251273840563709,
+            "control_net_mean": -0.27612054852061224,
+            "gross_difference": 0.024846707956903382,
+            "net_difference": 0.024846707956903382
+          },
+          "USDJPY": {
+            "n": 102,
+            "treatment_gross_mean": 0.8051382727918367,
+            "control_gross_mean": 0.0,
+            "treatment_net_mean": 0.5836884567695909,
+            "control_net_mean": -0.2214498160222462,
+            "gross_difference": 0.8051382727918367,
+            "net_difference": 0.8051382727918367
+          },
+          "USDCHF": {
+            "n": 130,
+            "treatment_gross_mean": 0.14624928043412846,
+            "control_gross_mean": 0.0,
+            "treatment_net_mean": -0.2561571350068517,
+            "control_net_mean": -0.40240641544098016,
+            "gross_difference": 0.14624928043412846,
+            "net_difference": 0.14624928043412846
+          },
+          "USDCAD": {
+            "n": 151,
+            "treatment_gross_mean": -0.37964009406110977,
+            "control_gross_mean": 0.0,
+            "treatment_net_mean": -0.7680151141196035,
+            "control_net_mean": -0.3883750200584938,
+            "gross_difference": -0.37964009406110977,
+            "net_difference": -0.37964009406110977
+          },
+          "AUDUSD": {
+            "n": 110,
+            "treatment_gross_mean": 0.19869421326830017,
+            "control_gross_mean": 0.0,
+            "treatment_net_mean": -0.19477956487786802,
+            "control_net_mean": -0.3934737781461683,
+            "gross_difference": 0.19869421326830017,
+            "net_difference": 0.19869421326830017
+          },
+          "NZDUSD": {
+            "n": 121,
+            "treatment_gross_mean": -0.1131090770762027,
+            "control_gross_mean": 0.0,
+            "treatment_net_mean": -0.6061019751522634,
+            "control_net_mean": -0.4929928980760608,
+            "gross_difference": -0.1131090770762027,
+            "net_difference": -0.1131090770762027
+          }
+        },
+        "nonoverlap_sensitivity": {
+          "n": 434,
+          "treatment_gross_mean": -0.02406139124643537,
+          "control_gross_mean": 0.0,
+          "treatment_net_mean": -0.39473057398924855,
+          "control_net_mean": -0.37066918274281313,
+          "gross_difference": -0.02406139124643537,
+          "net_difference": -0.02406139124643537,
+          "selected_before_outcomes": 521,
+          "coverage": {
+            "treatment_HORIZON_EXCEEDS_TRADING_DAY": 66,
+            "control_HORIZON_EXCEEDS_TRADING_DAY": 66,
+            "both_missing": 87,
+            "treatment_STALE_EXIT_QUOTE": 21,
+            "control_STALE_EXIT_QUOTE": 21,
+            "both_valid": 434
+          },
+          "day_bootstrap": {
+            "blocks": 263,
+            "replicates": 20000,
+            "gross_95CI": [
+              -0.3749789625692718,
+              0.3138295995539345
+            ],
+            "net_95CI": [
+              -0.3749789625692718,
+              0.3138295995539345
+            ],
+            "net_family4_98_75CI": [
+              -0.46955389581386026,
+              0.41386687287714125
+            ]
+          },
+          "week_bootstrap": {
+            "blocks": 92,
+            "replicates": 20000,
+            "gross_95CI": [
+              -0.38643932289218813,
+              0.3356781818897337
+            ],
+            "net_95CI": [
+              -0.38643932289218813,
+              0.3356781818897337
+            ],
+            "net_family4_98_75CI": [
+              -0.4861794835002148,
+              0.4298970350469045
+            ]
+          }
+        }
+      },
+      "EOD": {
+        "n": 772,
+        "treatment_gross_mean": 0.4865814983409076,
+        "control_gross_mean": 0.0,
+        "treatment_net_mean": 0.13491146721556907,
+        "control_net_mean": -0.3516700311253386,
+        "gross_difference": 0.4865814983409076,
+        "net_difference": 0.4865814983409076,
+        "coverage": {
+          "treatment_STALE_EXIT_QUOTE": 295,
+          "control_STALE_EXIT_QUOTE": 295,
+          "both_missing": 295,
+          "both_valid": 772
+        },
+        "day_bootstrap": {
+          "blocks": 231,
+          "replicates": 20000,
+          "gross_95CI": [
+            -0.06650963711544597,
+            1.0323312544706302
+          ],
+          "net_95CI": [
+            -0.06650963711544597,
+            1.0323312544706302
+          ],
+          "net_family4_98_75CI": [
+            -0.21748164697879974,
+            1.1867812850703072
+          ]
+        },
+        "week_bootstrap": {
+          "blocks": 91,
+          "replicates": 20000,
+          "gross_95CI": [
+            0.003743730397221907,
+            0.9744382051164298
+          ],
+          "net_95CI": [
+            0.003743730397221907,
+            0.9744382051164298
+          ],
+          "net_family4_98_75CI": [
+            -0.12350733280397028,
+            1.1109871192616552
+          ]
+        },
+        "annual": {
+          "2023": {
+            "n": 386,
+            "treatment_gross_mean": 0.41762755595339357,
+            "control_gross_mean": 0.0,
+            "treatment_net_mean": 0.12624082192842737,
+            "control_net_mean": -0.29138673402496634,
+            "gross_difference": 0.41762755595339357,
+            "net_difference": 0.41762755595339357
+          },
+          "2024": {
+            "n": 386,
+            "treatment_gross_mean": 0.5555354407284216,
+            "control_gross_mean": 0.0,
+            "treatment_net_mean": 0.14358211250271086,
+            "control_net_mean": -0.4119533282257109,
+            "gross_difference": 0.5555354407284216,
+            "net_difference": 0.5555354407284216
+          }
+        },
+        "pairs": {
+          "EURUSD": {
+            "n": 105,
+            "treatment_gross_mean": 0.05804243665742561,
+            "control_gross_mean": 0.0,
+            "treatment_net_mean": -0.24623798987352813,
+            "control_net_mean": -0.30428042653095355,
+            "gross_difference": 0.05804243665742561,
+            "net_difference": 0.05804243665742561
+          },
+          "GBPUSD": {
+            "n": 113,
+            "treatment_gross_mean": 0.6922849595046802,
+            "control_gross_mean": 0.0,
+            "treatment_net_mean": 0.4126660940842307,
+            "control_net_mean": -0.2796188654204493,
+            "gross_difference": 0.6922849595046802,
+            "net_difference": 0.6922849595046802
+          },
+          "USDJPY": {
+            "n": 120,
+            "treatment_gross_mean": 0.5211961691542422,
+            "control_gross_mean": 0.0,
+            "treatment_net_mean": 0.29646150796121934,
+            "control_net_mean": -0.22473466119302288,
+            "gross_difference": 0.5211961691542422,
+            "net_difference": 0.5211961691542422
+          },
+          "USDCHF": {
+            "n": 130,
+            "treatment_gross_mean": 1.5841778231965449,
+            "control_gross_mean": 0.0,
+            "treatment_net_mean": 1.1862765167277296,
+            "control_net_mean": -0.3979013064688152,
+            "gross_difference": 1.5841778231965449,
+            "net_difference": 1.5841778231965449
+          },
+          "USDCAD": {
+            "n": 123,
+            "treatment_gross_mean": 0.34808763671006754,
+            "control_gross_mean": 0.0,
+            "treatment_net_mean": -0.054051633167744466,
+            "control_net_mean": -0.4021392698778119,
+            "gross_difference": 0.34808763671006754,
+            "net_difference": 0.34808763671006754
+          },
+          "AUDUSD": {
+            "n": 86,
+            "treatment_gross_mean": -0.5020383424272116,
+            "control_gross_mean": 0.0,
+            "treatment_net_mean": -0.8996783274734912,
+            "control_net_mean": -0.39763998504627973,
+            "gross_difference": -0.5020383424272116,
+            "net_difference": -0.5020383424272116
+          },
+          "NZDUSD": {
+            "n": 95,
+            "treatment_gross_mean": 0.2441275922680437,
+            "control_gross_mean": 0.0,
+            "treatment_net_mean": -0.23573966412607048,
+            "control_net_mean": -0.4798672563941143,
+            "gross_difference": 0.2441275922680437,
+            "net_difference": 0.2441275922680437
+          }
+        },
+        "nonoverlap_sensitivity": {
+          "n": 338,
+          "treatment_gross_mean": 0.20527352970755702,
+          "control_gross_mean": 0.0,
+          "treatment_net_mean": -0.16851762982747462,
+          "control_net_mean": -0.3737911595350315,
+          "gross_difference": 0.20527352970755702,
+          "net_difference": 0.20527352970755702,
+          "selected_before_outcomes": 478,
+          "coverage": {
+            "treatment_STALE_EXIT_QUOTE": 140,
+            "control_STALE_EXIT_QUOTE": 140,
+            "both_missing": 140,
+            "both_valid": 338
+          },
+          "day_bootstrap": {
+            "blocks": 231,
+            "replicates": 20000,
+            "gross_95CI": [
+              -0.36092803707336696,
+              0.7523018075999054
+            ],
+            "net_95CI": [
+              -0.360928037073367,
+              0.7523018075999054
+            ],
+            "net_family4_98_75CI": [
+              -0.5105965214100441,
+              0.9077508469725577
+            ]
+          },
+          "week_bootstrap": {
+            "blocks": 91,
+            "replicates": 20000,
+            "gross_95CI": [
+              -0.30737775075128027,
+              0.7247069167263699
+            ],
+            "net_95CI": [
+              -0.30737775075128027,
+              0.7247069167263699
+            ],
+            "net_family4_98_75CI": [
+              -0.45859196604767066,
+              0.8636681531477844
+            ]
+          }
+        }
+      }
+    }
+  },
+  "qualified_SR_vs_trend": {
+    "matched_before_outcomes": 336,
+    "horizons": {
+      "1h": {
+        "n": 316,
+        "treatment_gross_mean": 0.013013500981713805,
+        "control_gross_mean": -0.08279050038381025,
+        "treatment_net_mean": -0.2056962600328832,
+        "control_net_mean": -0.30460699128984586,
+        "gross_difference": 0.0958040013655241,
+        "net_difference": 0.0989107312569627,
+        "coverage": {
+          "treatment_STALE_EXIT_QUOTE": 8,
+          "treatment_only_missing": 8,
+          "control_STALE_EXIT_QUOTE": 10,
+          "control_only_missing": 11,
+          "both_missing": 1,
+          "control_HORIZON_EXCEEDS_TRADING_DAY": 2,
+          "treatment_HORIZON_EXCEEDS_TRADING_DAY": 1,
+          "both_valid": 316
+        },
+        "day_bootstrap": {
+          "blocks": 144,
+          "replicates": 20000,
+          "gross_95CI": [
+            -0.02601551907554581,
+            0.21856315455416403
+          ],
+          "net_95CI": [
+            -0.023711861013228912,
+            0.2217023489808142
+          ],
+          "net_family4_98_75CI": [
+            -0.05829698568730978,
+            0.2572566983395054
+          ]
+        },
+        "week_bootstrap": {
+          "blocks": 74,
+          "replicates": 20000,
+          "gross_95CI": [
+            0.0025923138124778534,
+            0.18956239354023624
+          ],
+          "net_95CI": [
+            0.005528011712893246,
+            0.19359238253194613
+          ],
+          "net_family4_98_75CI": [
+            -0.021014414258147752,
+            0.22296107705268323
+          ]
+        },
+        "annual": {
+          "2023": {
+            "n": 211,
+            "treatment_gross_mean": -0.05558955663442611,
+            "control_gross_mean": -0.18673220177031416,
+            "treatment_net_mean": -0.2629620957877158,
+            "control_net_mean": -0.3970964471956364,
+            "gross_difference": 0.13114264513588803,
+            "net_difference": 0.13413435140792068
+          },
+          "2024": {
+            "n": 105,
+            "treatment_gross_mean": 0.1508729786674807,
+            "control_gross_mean": 0.12608282335478316,
+            "treatment_net_mean": -0.09061919961126709,
+            "control_net_mean": -0.11874722751725714,
+            "gross_difference": 0.02479015531269753,
+            "net_difference": 0.028128027905990047
+          }
+        },
+        "pairs": {
+          "EURUSD": {
+            "n": 55,
+            "treatment_gross_mean": -0.2401396814587338,
+            "control_gross_mean": -0.2557885182984152,
+            "treatment_net_mean": -0.46355603652602423,
+            "control_net_mean": -0.4721496312197024,
+            "gross_difference": 0.015648836839681365,
+            "net_difference": 0.008593594693678108
+          },
+          "GBPUSD": {
+            "n": 71,
+            "treatment_gross_mean": -0.00042261971895712826,
+            "control_gross_mean": -0.09278583053503707,
+            "treatment_net_mean": -0.22192886181675012,
+            "control_net_mean": -0.32314566193428756,
+            "gross_difference": 0.0923632108160799,
+            "net_difference": 0.10121680011753766
+          },
+          "USDJPY": {
+            "n": 97,
+            "treatment_gross_mean": 0.37324918072652613,
+            "control_gross_mean": 0.2728694291408586,
+            "treatment_net_mean": 0.20973543041401602,
+            "control_net_mean": 0.1065600187262133,
+            "gross_difference": 0.1003797515856675,
+            "net_difference": 0.1031754116878027
+          },
+          "USDCHF": {
+            "n": 26,
+            "treatment_gross_mean": -0.3885426303866525,
+            "control_gross_mean": -0.6115984195359624,
+            "treatment_net_mean": -0.6784364955098626,
+            "control_net_mean": -0.9012420676124214,
+            "gross_difference": 0.22305578914930985,
+            "net_difference": 0.2228055721025587
+          },
+          "USDCAD": {
+            "n": 35,
+            "treatment_gross_mean": -0.3731576854268412,
+            "control_gross_mean": -0.44965763783270746,
+            "treatment_net_mean": -0.6310816447135832,
+            "control_net_mean": -0.7172199105333293,
+            "gross_difference": 0.07649995240586616,
+            "net_difference": 0.08613826581974612
+          },
+          "AUDUSD": {
+            "n": 27,
+            "treatment_gross_mean": 0.24253879507933773,
+            "control_gross_mean": 0.008325202265588453,
+            "treatment_net_mean": -0.01440746988529046,
+            "control_net_mean": -0.2509620524627951,
+            "gross_difference": 0.23421359281374918,
+            "net_difference": 0.2365545825775047
+          },
+          "NZDUSD": {
+            "n": 5,
+            "treatment_gross_mean": -0.4482271654249709,
+            "control_gross_mean": -0.11183490052759384,
+            "treatment_net_mean": -0.7951231174990724,
+            "control_net_mean": -0.47391866130619514,
+            "gross_difference": -0.33639226489737695,
+            "net_difference": -0.32120445619287735
+          }
+        },
+        "nonoverlap_sensitivity": {
+          "n": 221,
+          "treatment_gross_mean": -0.0014706248646665023,
+          "control_gross_mean": -0.055920270245700204,
+          "treatment_net_mean": -0.2285183856596771,
+          "control_net_mean": -0.2873839569706164,
+          "gross_difference": 0.0544496453810337,
+          "net_difference": 0.0588655713109394,
+          "selected_before_outcomes": 234,
+          "coverage": {
+            "treatment_STALE_EXIT_QUOTE": 5,
+            "treatment_only_missing": 5,
+            "control_STALE_EXIT_QUOTE": 7,
+            "control_only_missing": 8,
+            "control_HORIZON_EXCEEDS_TRADING_DAY": 1,
+            "both_valid": 221
+          },
+          "day_bootstrap": {
+            "blocks": 143,
+            "replicates": 20000,
+            "gross_95CI": [
+              -0.08342558147061352,
+              0.19417355480197449
+            ],
+            "net_95CI": [
+              -0.0805718746565252,
+              0.19904937987106774
+            ],
+            "net_family4_98_75CI": [
+              -0.11416923894084287,
+              0.24148478315949193
+            ]
+          },
+          "week_bootstrap": {
+            "blocks": 74,
+            "replicates": 20000,
+            "gross_95CI": [
+              -0.05516552323843668,
+              0.1656545142188581
+            ],
+            "net_95CI": [
+              -0.05167508017039392,
+              0.17108901949721186
+            ],
+            "net_family4_98_75CI": [
+              -0.08012250224566828,
+              0.20252443414937094
+            ]
+          }
+        }
+      },
+      "2h": {
+        "n": 287,
+        "treatment_gross_mean": 0.016345976654789637,
+        "control_gross_mean": 0.01241472706184183,
+        "treatment_net_mean": -0.20359451779251647,
+        "control_net_mean": -0.2068040910628499,
+        "gross_difference": 0.003931249592947868,
+        "net_difference": 0.0032095732703333844,
+        "coverage": {
+          "control_HORIZON_EXCEEDS_TRADING_DAY": 18,
+          "control_only_missing": 19,
+          "treatment_HORIZON_EXCEEDS_TRADING_DAY": 15,
+          "both_missing": 15,
+          "control_STALE_EXIT_QUOTE": 16,
+          "treatment_STALE_EXIT_QUOTE": 15,
+          "treatment_only_missing": 15,
+          "both_valid": 287
+        },
+        "day_bootstrap": {
+          "blocks": 139,
+          "replicates": 20000,
+          "gross_95CI": [
+            -0.15142224536679283,
+            0.15497856589504297
+          ],
+          "net_95CI": [
+            -0.1522240817628445,
+            0.15447951927701067
+          ],
+          "net_family4_98_75CI": [
+            -0.19589138063652548,
+            0.1929070132100689
+          ]
+        },
+        "week_bootstrap": {
+          "blocks": 72,
+          "replicates": 20000,
+          "gross_95CI": [
+            -0.13950284458615328,
+            0.14197958935314822
+          ],
+          "net_95CI": [
+            -0.14053356340867088,
+            0.14191256175340655
+          ],
+          "net_family4_98_75CI": [
+            -0.18239080384479814,
+            0.17700217721576422
+          ]
+        },
+        "annual": {
+          "2023": {
+            "n": 192,
+            "treatment_gross_mean": -0.21033952013583676,
+            "control_gross_mean": -0.24518589569242724,
+            "treatment_net_mean": -0.42176431029307043,
+            "control_net_mean": -0.45587642239942,
+            "gross_difference": 0.03484637555659049,
+            "net_difference": 0.034112112106349526
+          },
+          "2024": {
+            "n": 95,
+            "treatment_gross_mean": 0.47448929648426613,
+            "control_gross_mean": 0.5330391435757328,
+            "treatment_net_mean": 0.2373381154717612,
+            "control_net_mean": 0.29658419963842886,
+            "gross_difference": -0.05854984709146673,
+            "net_difference": -0.059246084166667615
+          }
+        },
+        "pairs": {
+          "EURUSD": {
+            "n": 48,
+            "treatment_gross_mean": -0.7309781565555857,
+            "control_gross_mean": -0.22993567950766136,
+            "treatment_net_mean": -0.9529930599845979,
+            "control_net_mean": -0.448511424514671,
+            "gross_difference": -0.5010424770479243,
+            "net_difference": -0.5044816354699271
+          },
+          "GBPUSD": {
+            "n": 72,
+            "treatment_gross_mean": 0.23594733314418115,
+            "control_gross_mean": 0.058207262388641504,
+            "treatment_net_mean": 0.011508479720633699,
+            "control_net_mean": -0.1624039816959816,
+            "gross_difference": 0.17774007075553963,
+            "net_difference": 0.17391246141661534
+          },
+          "USDJPY": {
+            "n": 86,
+            "treatment_gross_mean": 0.776728751695751,
+            "control_gross_mean": 0.6511308237141895,
+            "treatment_net_mean": 0.6049681850271832,
+            "control_net_mean": 0.48674186803384345,
+            "gross_difference": 0.12559792798156147,
+            "net_difference": 0.1182263169933397
+          },
+          "USDCHF": {
+            "n": 22,
+            "treatment_gross_mean": -0.3479726701361517,
+            "control_gross_mean": -0.2876955729977561,
+            "treatment_net_mean": -0.637306013746795,
+            "control_net_mean": -0.6012335713523597,
+            "gross_difference": -0.060277097138395616,
+            "net_difference": -0.036072442394435494
+          },
+          "USDCAD": {
+            "n": 34,
+            "treatment_gross_mean": -1.0529758220096634,
+            "control_gross_mean": -1.035180606712453,
+            "treatment_net_mean": -1.3068652013907798,
+            "control_net_mean": -1.2976330970642938,
+            "gross_difference": -0.017795215297210384,
+            "net_difference": -0.009232104326485871
+          },
+          "AUDUSD": {
+            "n": 21,
+            "treatment_gross_mean": -0.05434719196899197,
+            "control_gross_mean": -0.27247955111640426,
+            "treatment_net_mean": -0.3036750826147917,
+            "control_net_mean": -0.5209388499715609,
+            "gross_difference": 0.21813235914741216,
+            "net_difference": 0.21726376735676922
+          },
+          "NZDUSD": {
+            "n": 4,
+            "treatment_gross_mean": 0.14730847626245913,
+            "control_gross_mean": 0.41481983983309423,
+            "treatment_net_mean": -0.17812707369706954,
+            "control_net_mean": 0.07385999805177826,
+            "gross_difference": -0.2675113635706351,
+            "net_difference": -0.25198707174884777
+          }
+        },
+        "nonoverlap_sensitivity": {
+          "n": 186,
+          "treatment_gross_mean": -0.01729155847694077,
+          "control_gross_mean": 0.06837809303428342,
+          "treatment_net_mean": -0.2467968296091628,
+          "control_net_mean": -0.16516327967141384,
+          "gross_difference": -0.08566965151122424,
+          "net_difference": -0.081633549937749,
+          "selected_before_outcomes": 214,
+          "coverage": {
+            "control_STALE_EXIT_QUOTE": 11,
+            "control_only_missing": 12,
+            "treatment_HORIZON_EXCEEDS_TRADING_DAY": 6,
+            "control_HORIZON_EXCEEDS_TRADING_DAY": 7,
+            "both_missing": 6,
+            "treatment_STALE_EXIT_QUOTE": 10,
+            "treatment_only_missing": 10,
+            "both_valid": 186
+          },
+          "day_bootstrap": {
+            "blocks": 138,
+            "replicates": 20000,
+            "gross_95CI": [
+              -0.25636274609161636,
+              0.07768179155049908
+            ],
+            "net_95CI": [
+              -0.25044836175545954,
+              0.08034955875212352
+            ],
+            "net_family4_98_75CI": [
+              -0.2992797164209307,
+              0.12030888688894584
+            ]
+          },
+          "week_bootstrap": {
+            "blocks": 72,
+            "replicates": 20000,
+            "gross_95CI": [
+              -0.2540381330892913,
+              0.07550264275193984
+            ],
+            "net_95CI": [
+              -0.24892278942696142,
+              0.07843033354834011
+            ],
+            "net_family4_98_75CI": [
+              -0.2960395401010698,
+              0.12254482291432554
+            ]
+          }
+        }
+      },
+      "4h": {
+        "n": 255,
+        "treatment_gross_mean": 0.2575738666217038,
+        "control_gross_mean": 0.22258407383998097,
+        "treatment_net_mean": 0.031370315818108174,
+        "control_net_mean": -0.006417193939686135,
+        "gross_difference": 0.03498979278172283,
+        "net_difference": 0.0377875097577943,
+        "coverage": {
+          "treatment_HORIZON_EXCEEDS_TRADING_DAY": 52,
+          "control_HORIZON_EXCEEDS_TRADING_DAY": 53,
+          "both_missing": 50,
+          "treatment_STALE_EXIT_QUOTE": 12,
+          "treatment_only_missing": 14,
+          "control_STALE_EXIT_QUOTE": 14,
+          "control_only_missing": 17,
+          "both_valid": 255
+        },
+        "day_bootstrap": {
+          "blocks": 126,
+          "replicates": 20000,
+          "gross_95CI": [
+            -0.1159889721206216,
+            0.18437769418161878
+          ],
+          "net_95CI": [
+            -0.11362114641567381,
+            0.18735567974037703
+          ],
+          "net_family4_98_75CI": [
+            -0.15537564050441438,
+            0.2234229784899194
+          ]
+        },
+        "week_bootstrap": {
+          "blocks": 69,
+          "replicates": 20000,
+          "gross_95CI": [
+            -0.11438786681116773,
+            0.1712516437902048
+          ],
+          "net_95CI": [
+            -0.11232185320027752,
+            0.17418809838159907
+          ],
+          "net_family4_98_75CI": [
+            -0.14973185024563473,
+            0.21240786981017998
+          ]
+        },
+        "annual": {
+          "2023": {
+            "n": 168,
+            "treatment_gross_mean": -0.11147950099833588,
+            "control_gross_mean": -0.2191309500495063,
+            "treatment_net_mean": -0.3254418107006322,
+            "control_net_mean": -0.4358505581512497,
+            "gross_difference": 0.10765144905117052,
+            "net_difference": 0.11040874745061742
+          },
+          "2024": {
+            "n": 87,
+            "treatment_gross_mean": 0.9702286454741942,
+            "control_gross_mean": 1.0755510165231292,
+            "treatment_net_mean": 0.7203868359922275,
+            "control_net_mean": 0.8228334403998848,
+            "gross_difference": -0.10532237104893481,
+            "net_difference": -0.10244660440765724
+          }
+        },
+        "pairs": {
+          "EURUSD": {
+            "n": 42,
+            "treatment_gross_mean": -0.38265838056300394,
+            "control_gross_mean": -0.01500399212057896,
+            "treatment_net_mean": -0.6141681958058641,
+            "control_net_mean": -0.24660194923656148,
+            "gross_difference": -0.36765438844242504,
+            "net_difference": -0.36756624656930265
+          },
+          "GBPUSD": {
+            "n": 63,
+            "treatment_gross_mean": 0.2549250432343174,
+            "control_gross_mean": 0.1721826163355819,
+            "treatment_net_mean": 0.03041987206677174,
+            "control_net_mean": -0.054709096598922265,
+            "gross_difference": 0.08274242689873547,
+            "net_difference": 0.08512896866569396
+          },
+          "USDJPY": {
+            "n": 70,
+            "treatment_gross_mean": 1.2030077827481511,
+            "control_gross_mean": 0.9554982167711421,
+            "treatment_net_mean": 1.0264374644848058,
+            "control_net_mean": 0.7825174852168356,
+            "gross_difference": 0.24750956597700946,
+            "net_difference": 0.24391997926797032
+          },
+          "USDCHF": {
+            "n": 21,
+            "treatment_gross_mean": 0.40333288870316536,
+            "control_gross_mean": 0.3821055368873288,
+            "treatment_net_mean": 0.11182511367334069,
+            "control_net_mean": 0.08590314457001752,
+            "gross_difference": 0.0212273518158365,
+            "net_difference": 0.02592196910332317
+          },
+          "USDCAD": {
+            "n": 32,
+            "treatment_gross_mean": -0.9319373998266169,
+            "control_gross_mean": -0.8423225993063035,
+            "treatment_net_mean": -1.1884394567680614,
+            "control_net_mean": -1.0998895947173701,
+            "gross_difference": -0.08961480052031341,
+            "net_difference": -0.08854986205069125
+          },
+          "AUDUSD": {
+            "n": 24,
+            "treatment_gross_mean": 0.037982642399410294,
+            "control_gross_mean": -0.10731266997642024,
+            "treatment_net_mean": -0.21156807822052456,
+            "control_net_mean": -0.38490255322973094,
+            "gross_difference": 0.14529531237583057,
+            "net_difference": 0.1733344750092064
+          },
+          "NZDUSD": {
+            "n": 3,
+            "treatment_gross_mean": 0.6408627233824925,
+            "control_gross_mean": 0.38744582591325716,
+            "treatment_net_mean": 0.2622631366837503,
+            "control_net_mean": 0.007169602122751639,
+            "gross_difference": 0.2534168974692354,
+            "net_difference": 0.25509353456099865
+          }
+        },
+        "nonoverlap_sensitivity": {
+          "n": 154,
+          "treatment_gross_mean": 0.4072792465861429,
+          "control_gross_mean": 0.3817958601831851,
+          "treatment_net_mean": 0.16377984797723738,
+          "control_net_mean": 0.1343082183634405,
+          "gross_difference": 0.02548338640295795,
+          "net_difference": 0.029471629613796863,
+          "selected_before_outcomes": 196,
+          "coverage": {
+            "treatment_HORIZON_EXCEEDS_TRADING_DAY": 24,
+            "control_HORIZON_EXCEEDS_TRADING_DAY": 24,
+            "both_missing": 23,
+            "treatment_STALE_EXIT_QUOTE": 9,
+            "treatment_only_missing": 10,
+            "control_STALE_EXIT_QUOTE": 8,
+            "control_only_missing": 9,
+            "both_valid": 154
+          },
+          "day_bootstrap": {
+            "blocks": 121,
+            "replicates": 20000,
+            "gross_95CI": [
+              -0.15905540177554947,
+              0.20770340471768403
+            ],
+            "net_95CI": [
+              -0.1556087185236801,
+              0.21175664351288223
+            ],
+            "net_family4_98_75CI": [
+              -0.20731972127118453,
+              0.26235651077452854
+            ]
+          },
+          "week_bootstrap": {
+            "blocks": 68,
+            "replicates": 20000,
+            "gross_95CI": [
+              -0.16721027532695168,
+              0.21851906720382755
+            ],
+            "net_95CI": [
+              -0.16351422872019472,
+              0.22264650270658468
+            ],
+            "net_family4_98_75CI": [
+              -0.2217053153807883,
+              0.27264209204773027
+            ]
+          }
+        }
+      },
+      "EOD": {
+        "n": 248,
+        "treatment_gross_mean": 0.4610721499712638,
+        "control_gross_mean": 0.3677207746321175,
+        "treatment_net_mean": 0.23753997292006437,
+        "control_net_mean": 0.145212924415267,
+        "gross_difference": 0.0933513753391463,
+        "net_difference": 0.09232704850479732,
+        "coverage": {
+          "treatment_STALE_EXIT_QUOTE": 88,
+          "control_STALE_EXIT_QUOTE": 88,
+          "both_missing": 88,
+          "both_valid": 248
+        },
+        "day_bootstrap": {
+          "blocks": 115,
+          "replicates": 20000,
+          "gross_95CI": [
+            -0.037494132502611924,
+            0.22360432207783418
+          ],
+          "net_95CI": [
+            -0.03872604795110622,
+            0.22246337933931448
+          ],
+          "net_family4_98_75CI": [
+            -0.07437757883195326,
+            0.2565253037375079
+          ]
+        },
+        "week_bootstrap": {
+          "blocks": 65,
+          "replicates": 20000,
+          "gross_95CI": [
+            -0.029828161807297943,
+            0.21608800008920293
+          ],
+          "net_95CI": [
+            -0.031049115442818326,
+            0.21483344857340939
+          ],
+          "net_family4_98_75CI": [
+            -0.062476331277419854,
+            0.2507303123282415
+          ]
+        },
+        "annual": {
+          "2023": {
+            "n": 162,
+            "treatment_gross_mean": 0.38324106512580147,
+            "control_gross_mean": 0.24445579178149227,
+            "treatment_net_mean": 0.1706892072251275,
+            "control_net_mean": 0.033377601081636975,
+            "gross_difference": 0.13878527334430923,
+            "net_difference": 0.13731160614349058
+          },
+          "2024": {
+            "n": 86,
+            "treatment_gross_mean": 0.6076841935173671,
+            "control_gross_mean": 0.5999176027925978,
+            "treatment_net_mean": 0.36346815946168937,
+            "control_net_mean": 0.35587946371815143,
+            "gross_difference": 0.007766590724769554,
+            "net_difference": 0.007588695743537911
+          }
+        },
+        "pairs": {
+          "EURUSD": {
+            "n": 38,
+            "treatment_gross_mean": -0.7853299530997535,
+            "control_gross_mean": -0.3699101210069302,
+            "treatment_net_mean": -1.0195290168062803,
+            "control_net_mean": -0.6028027900956742,
+            "gross_difference": -0.41541983209282324,
+            "net_difference": -0.416726226710606
+          },
+          "GBPUSD": {
+            "n": 56,
+            "treatment_gross_mean": 0.7364128624943982,
+            "control_gross_mean": 0.6838591888170982,
+            "treatment_net_mean": 0.5074939775286317,
+            "control_net_mean": 0.4568790101967048,
+            "gross_difference": 0.05255367367729991,
+            "net_difference": 0.05061496733192701
+          },
+          "USDJPY": {
+            "n": 89,
+            "treatment_gross_mean": 0.8140485211375456,
+            "control_gross_mean": 0.5968526663650006,
+            "treatment_net_mean": 0.6328399564865825,
+            "control_net_mean": 0.4161296225184197,
+            "gross_difference": 0.217195854772545,
+            "net_difference": 0.21671033396816275
+          },
+          "USDCHF": {
+            "n": 18,
+            "treatment_gross_mean": 1.3365904957905526,
+            "control_gross_mean": 1.1117611526082878,
+            "treatment_net_mean": 1.0259214250751763,
+            "control_net_mean": 0.798587865376988,
+            "gross_difference": 0.22482934318226486,
+            "net_difference": 0.22733355969818808
+          },
+          "USDCAD": {
+            "n": 28,
+            "treatment_gross_mean": 0.4783998030490955,
+            "control_gross_mean": 0.593623623093318,
+            "treatment_net_mean": 0.2161088460768619,
+            "control_net_mean": 0.3325318198609965,
+            "gross_difference": -0.1152238200442225,
+            "net_difference": -0.11642297378413471
+          },
+          "AUDUSD": {
+            "n": 18,
+            "treatment_gross_mean": -0.7146525095735683,
+            "control_gross_mean": -1.5827102248230098,
+            "treatment_net_mean": -0.9502611628747091,
+            "control_net_mean": -1.8144664222716882,
+            "gross_difference": 0.8680577152494415,
+            "net_difference": 0.8642052593969792
+          },
+          "NZDUSD": {
+            "n": 1,
+            "treatment_gross_mean": 5.908914492455831,
+            "control_gross_mean": 5.690956680038049,
+            "treatment_net_mean": 5.49666464414484,
+            "control_net_mean": 5.273473371463711,
+            "gross_difference": 0.21795781241778212,
+            "net_difference": 0.22319127268112826
+          }
+        },
+        "nonoverlap_sensitivity": {
+          "n": 136,
+          "treatment_gross_mean": 0.46813630442870413,
+          "control_gross_mean": 0.44330238547579115,
+          "treatment_net_mean": 0.21949684459216062,
+          "control_net_mean": 0.19443985652486137,
+          "gross_difference": 0.024833918952912915,
+          "net_difference": 0.025056988067299252,
+          "selected_before_outcomes": 186,
+          "coverage": {
+            "treatment_STALE_EXIT_QUOTE": 50,
+            "control_STALE_EXIT_QUOTE": 50,
+            "both_missing": 50,
+            "both_valid": 136
+          },
+          "day_bootstrap": {
+            "blocks": 115,
+            "replicates": 20000,
+            "gross_95CI": [
+              -0.12773167188045606,
+              0.1740517624512568
+            ],
+            "net_95CI": [
+              -0.12795440955289988,
+              0.1738092127077289
+            ],
+            "net_family4_98_75CI": [
+              -0.17071824829454232,
+              0.21656993344165326
+            ]
+          },
+          "week_bootstrap": {
+            "blocks": 65,
+            "replicates": 20000,
+            "gross_95CI": [
+              -0.1174446936169795,
+              0.15985610120276908
+            ],
+            "net_95CI": [
+              -0.11747735657128695,
+              0.15987758065299273
+            ],
+            "net_family4_98_75CI": [
+              -0.15572749354356302,
+              0.19380034459846404
+            ]
+          }
+        }
+      }
+    }
+  },
+  "qualified_vs_rejected_SR": {
+    "matched_before_outcomes": 51,
+    "horizons": {
+      "1h": {
+        "n": 47,
+        "treatment_gross_mean": -0.18390353455935843,
+        "control_gross_mean": 0.29067340666136426,
+        "treatment_net_mean": -0.4439738900584727,
+        "control_net_mean": 0.019955260572890893,
+        "gross_difference": -0.4745769412207227,
+        "net_difference": -0.46392915063136353,
+        "coverage": {
+          "treatment_STALE_EXIT_QUOTE": 4,
+          "treatment_only_missing": 3,
+          "control_STALE_EXIT_QUOTE": 1,
+          "both_missing": 1,
+          "both_valid": 47
+        },
+        "day_bootstrap": {
+          "blocks": 41,
+          "replicates": 20000,
+          "gross_95CI": [
+            -0.8817767110296572,
+            -0.06413635914289355
+          ],
+          "net_95CI": [
+            -0.8688462064689189,
+            -0.05530355287892989
+          ],
+          "net_family4_98_75CI": [
+            -0.9772618988279252,
+            0.06404895577163196
+          ]
+        },
+        "week_bootstrap": {
+          "blocks": 34,
+          "replicates": 20000,
+          "gross_95CI": [
+            -0.8753167856610325,
+            -0.08984562486514733
+          ],
+          "net_95CI": [
+            -0.8621368029090299,
+            -0.08074508511503717
+          ],
+          "net_family4_98_75CI": [
+            -0.962506964694843,
+            0.02781615050999585
+          ]
+        },
+        "annual": {
+          "2023": {
+            "n": 29,
+            "treatment_gross_mean": -0.1760810201893698,
+            "control_gross_mean": 0.2609088811879741,
+            "treatment_net_mean": -0.40875049702284866,
+            "control_net_mean": 0.020731589869565945,
+            "gross_difference": -0.43698990137734384,
+            "net_difference": -0.4294820868924147
+          },
+          "2024": {
+            "n": 18,
+            "treatment_gross_mean": -0.19650647437767352,
+            "control_gross_mean": 0.33862736436849294,
+            "treatment_net_mean": -0.5007226899492004,
+            "control_net_mean": 0.018704507817136555,
+            "gross_difference": -0.5351338387461663,
+            "net_difference": -0.5194271977663371
+          }
+        },
+        "pairs": {
+          "EURUSD": {
+            "n": 13,
+            "treatment_gross_mean": 0.4443022268985383,
+            "control_gross_mean": 0.7328613863874488,
+            "treatment_net_mean": 0.20717365271418514,
+            "control_net_mean": 0.48781249420363226,
+            "gross_difference": -0.2885591594889105,
+            "net_difference": -0.2806388414894471
+          },
+          "GBPUSD": {
+            "n": 13,
+            "treatment_gross_mean": -0.22961634916222573,
+            "control_gross_mean": 0.5844050766188006,
+            "treatment_net_mean": -0.4821996296260146,
+            "control_net_mean": 0.31926696101925817,
+            "gross_difference": -0.8140214257810265,
+            "net_difference": -0.8014665906452726
+          },
+          "USDJPY": {
+            "n": 2,
+            "treatment_gross_mean": -0.5787962597656542,
+            "control_gross_mean": -0.4351731631497259,
+            "treatment_net_mean": -0.7937846222527338,
+            "control_net_mean": -0.6530401716781842,
+            "gross_difference": -0.14362309661592831,
+            "net_difference": -0.14074445057454965
+          },
+          "USDCHF": {
+            "n": 6,
+            "treatment_gross_mean": -0.3676973605676191,
+            "control_gross_mean": -0.17106816639354827,
+            "treatment_net_mean": -0.7001411371656593,
+            "control_net_mean": -0.5184764175352051,
+            "gross_difference": -0.19662919417407076,
+            "net_difference": -0.18166471963045416
+          },
+          "USDCAD": {
+            "n": 9,
+            "treatment_gross_mean": -1.1417414367922067,
+            "control_gross_mean": -0.3559448161040456,
+            "treatment_net_mean": -1.3869416602066846,
+            "control_net_mean": -0.6134904002577382,
+            "gross_difference": -0.7857966206881611,
+            "net_difference": -0.7734512599489463
+          },
+          "AUDUSD": {
+            "n": 3,
+            "treatment_gross_mean": 1.094234215865505,
+            "control_gross_mean": 0.7122335511216186,
+            "treatment_net_mean": 0.8182921287364361,
+            "control_net_mean": 0.4276257938307841,
+            "gross_difference": 0.3820006647438863,
+            "net_difference": 0.39066633490565206
+          },
+          "NZDUSD": {
+            "n": 1,
+            "treatment_gross_mean": -1.0776355683915406,
+            "control_gross_mean": -0.49925588976482654,
+            "treatment_net_mean": -1.4754205097441613,
+            "control_net_mean": -0.8986606015768145,
+            "gross_difference": -0.5783796786267141,
+            "net_difference": -0.5767599081673468
+          }
+        },
+        "nonoverlap_sensitivity": {
+          "n": 44,
+          "treatment_gross_mean": -0.16669468294233744,
+          "control_gross_mean": 0.3073848325298791,
+          "treatment_net_mean": -0.4262852869048265,
+          "control_net_mean": 0.03732842862190719,
+          "gross_difference": -0.47407951547221655,
+          "net_difference": -0.46361371552673347,
+          "selected_before_outcomes": 47,
+          "coverage": {
+            "treatment_STALE_EXIT_QUOTE": 3,
+            "treatment_only_missing": 2,
+            "control_STALE_EXIT_QUOTE": 1,
+            "both_missing": 1,
+            "both_valid": 44
+          },
+          "day_bootstrap": {
+            "blocks": 41,
+            "replicates": 20000,
+            "gross_95CI": [
+              -0.903730482997132,
+              -0.04591144764962534
+            ],
+            "net_95CI": [
+              -0.8903786260069327,
+              -0.03717982527806208
+            ],
+            "net_family4_98_75CI": [
+              -1.0007478888881332,
+              0.07276297098399206
+            ]
+          },
+          "week_bootstrap": {
+            "blocks": 34,
+            "replicates": 20000,
+            "gross_95CI": [
+              -0.876241832032541,
+              -0.07613362416278052
+            ],
+            "net_95CI": [
+              -0.863316166318295,
+              -0.06872694445547135
+            ],
+            "net_family4_98_75CI": [
+              -0.9836491749727025,
+              0.03752241980132435
+            ]
+          }
+        }
+      },
+      "2h": {
+        "n": 48,
+        "treatment_gross_mean": -0.10117523177075745,
+        "control_gross_mean": 0.2650572031803762,
+        "treatment_net_mean": -0.36496255937890315,
+        "control_net_mean": -0.001676917778310268,
+        "gross_difference": -0.3662324349511336,
+        "net_difference": -0.36328564160059296,
+        "coverage": {
+          "control_STALE_EXIT_QUOTE": 1,
+          "control_only_missing": 1,
+          "treatment_HORIZON_EXCEEDS_TRADING_DAY": 1,
+          "treatment_only_missing": 2,
+          "treatment_STALE_EXIT_QUOTE": 1,
+          "both_valid": 48
+        },
+        "day_bootstrap": {
+          "blocks": 41,
+          "replicates": 20000,
+          "gross_95CI": [
+            -0.6490551174706269,
+            -0.049072047657923376
+          ],
+          "net_95CI": [
+            -0.6446883615094744,
+            -0.04709822769822802
+          ],
+          "net_family4_98_75CI": [
+            -0.7231056706177083,
+            0.046036613685346735
+          ]
+        },
+        "week_bootstrap": {
+          "blocks": 35,
+          "replicates": 20000,
+          "gross_95CI": [
+            -0.6763946088723284,
+            -0.0319655482910948
+          ],
+          "net_95CI": [
+            -0.6720778357206023,
+            -0.0295994885398168
+          ],
+          "net_family4_98_75CI": [
+            -0.7540151781278451,
+            0.06203931972165922
+          ]
+        },
+        "annual": {
+          "2023": {
+            "n": 30,
+            "treatment_gross_mean": -0.18071745525428048,
+            "control_gross_mean": 0.39049418296966204,
+            "treatment_net_mean": -0.4167362362971053,
+            "control_net_mean": 0.15087120277007451,
+            "gross_difference": -0.5712116382239426,
+            "net_difference": -0.5676074390671796
+          },
+          "2024": {
+            "n": 18,
+            "treatment_gross_mean": 0.03139514070178089,
+            "control_gross_mean": 0.055995570198233015,
+            "treatment_net_mean": -0.27867309784856664,
+            "control_net_mean": -0.25592378535895155,
+            "gross_difference": -0.02460042949645216,
+            "net_difference": -0.02274931248961513
+          }
+        },
+        "pairs": {
+          "EURUSD": {
+            "n": 13,
+            "treatment_gross_mean": 0.08504960910823768,
+            "control_gross_mean": 0.09521277236197291,
+            "treatment_net_mean": -0.14627864815709565,
+            "control_net_mean": -0.14675769599897437,
+            "gross_difference": -0.010163163253735341,
+            "net_difference": 0.00047904784187866246
+          },
+          "GBPUSD": {
+            "n": 13,
+            "treatment_gross_mean": 0.5225085391430703,
+            "control_gross_mean": 0.7170923120367912,
+            "treatment_net_mean": 0.26892942671875103,
+            "control_net_mean": 0.4637757689387937,
+            "gross_difference": -0.19458377289372092,
+            "net_difference": -0.1948463422200428
+          },
+          "USDJPY": {
+            "n": 2,
+            "treatment_gross_mean": -0.5272804792919792,
+            "control_gross_mean": -1.1730704104389122,
+            "treatment_net_mean": -0.7447790122779614,
+            "control_net_mean": -1.384160529539231,
+            "gross_difference": 0.6457899311469331,
+            "net_difference": 0.6393815172612695
+          },
+          "USDCHF": {
+            "n": 6,
+            "treatment_gross_mean": -0.5264126695962036,
+            "control_gross_mean": 0.09244411218526886,
+            "treatment_net_mean": -0.8612438951321932,
+            "control_net_mean": -0.2579452761666425,
+            "gross_difference": -0.6188567817814724,
+            "net_difference": -0.6032986189655506
+          },
+          "USDCAD": {
+            "n": 11,
+            "treatment_gross_mean": -0.9758322223049967,
+            "control_gross_mean": -0.22889781752072802,
+            "treatment_net_mean": -1.2441654972341725,
+            "control_net_mean": -0.4875190666402158,
+            "gross_difference": -0.7469344047842686,
+            "net_difference": -0.7566464305939569
+          },
+          "AUDUSD": {
+            "n": 2,
+            "treatment_gross_mean": 1.7869614918840102,
+            "control_gross_mean": 2.558504333303336,
+            "treatment_net_mean": 1.4974487711728777,
+            "control_net_mean": 2.2534962880005427,
+            "gross_difference": -0.7715428414193258,
+            "net_difference": -0.7560475168276652
+          },
+          "NZDUSD": {
+            "n": 1,
+            "treatment_gross_mean": -1.3813986145152346,
+            "control_gross_mean": 1.3551231293616721,
+            "treatment_net_mean": -1.7647186489096454,
+            "control_net_mean": 0.9699828715430598,
+            "gross_difference": -2.7365217438769065,
+            "net_difference": -2.734701520452705
+          }
+        },
+        "nonoverlap_sensitivity": {
+          "n": 43,
+          "treatment_gross_mean": -0.10545157586077762,
+          "control_gross_mean": 0.18011427239123476,
+          "treatment_net_mean": -0.37242789791443714,
+          "control_net_mean": -0.0880798445823534,
+          "gross_difference": -0.2855658482520123,
+          "net_difference": -0.2843480533320837,
+          "selected_before_outcomes": 46,
+          "coverage": {
+            "control_STALE_EXIT_QUOTE": 1,
+            "control_only_missing": 1,
+            "treatment_HORIZON_EXCEEDS_TRADING_DAY": 1,
+            "treatment_only_missing": 2,
+            "treatment_STALE_EXIT_QUOTE": 1,
+            "both_valid": 43
+          },
+          "day_bootstrap": {
+            "blocks": 41,
+            "replicates": 20000,
+            "gross_95CI": [
+              -0.5990878498709447,
+              0.04536874225284647
+            ],
+            "net_95CI": [
+              -0.5964440240827075,
+              0.04421686944490899
+            ],
+            "net_family4_98_75CI": [
+              -0.6746074140608681,
+              0.12489438214601666
+            ]
+          },
+          "week_bootstrap": {
+            "blocks": 35,
+            "replicates": 20000,
+            "gross_95CI": [
+              -0.6237048449733255,
+              0.06413037579102976
+            ],
+            "net_95CI": [
+              -0.6210424108472937,
+              0.06309031876195188
+            ],
+            "net_family4_98_75CI": [
+              -0.7039090654822431,
+              0.15796322619976266
+            ]
+          }
+        }
+      },
+      "4h": {
+        "n": 43,
+        "treatment_gross_mean": 0.044136497370547007,
+        "control_gross_mean": 0.5179440758420896,
+        "treatment_net_mean": -0.2241953264700106,
+        "control_net_mean": 0.23463574737765816,
+        "gross_difference": -0.4738075784715426,
+        "net_difference": -0.4588310738476688,
+        "coverage": {
+          "treatment_STALE_EXIT_QUOTE": 2,
+          "treatment_only_missing": 3,
+          "control_STALE_EXIT_QUOTE": 2,
+          "control_only_missing": 3,
+          "treatment_HORIZON_EXCEEDS_TRADING_DAY": 3,
+          "control_HORIZON_EXCEEDS_TRADING_DAY": 3,
+          "both_missing": 2,
+          "both_valid": 43
+        },
+        "day_bootstrap": {
+          "blocks": 36,
+          "replicates": 20000,
+          "gross_95CI": [
+            -0.8020038243583261,
+            -0.12883849376297826
+          ],
+          "net_95CI": [
+            -0.7862774406302955,
+            -0.11352166379105011
+          ],
+          "net_family4_98_75CI": [
+            -0.8781458670746235,
+            -0.01323865057596642
+          ]
+        },
+        "week_bootstrap": {
+          "blocks": 29,
+          "replicates": 20000,
+          "gross_95CI": [
+            -0.8104056449530596,
+            -0.12461409926730072
+          ],
+          "net_95CI": [
+            -0.7940881599599261,
+            -0.10985463246879788
+          ],
+          "net_family4_98_75CI": [
+            -0.8937822696097285,
+            -0.009121603206587982
+          ]
+        },
+        "annual": {
+          "2023": {
+            "n": 27,
+            "treatment_gross_mean": -0.09118820581989476,
+            "control_gross_mean": 0.41424689693778105,
+            "treatment_net_mean": -0.33496233639391587,
+            "control_net_mean": 0.15979572840533618,
+            "gross_difference": -0.5054351027576759,
+            "net_difference": -0.49475806479925216
+          },
+          "2024": {
+            "n": 16,
+            "treatment_gross_mean": 0.2724969340044173,
+            "control_gross_mean": 0.6929330652431097,
+            "treatment_net_mean": -0.037275997223420065,
+            "control_net_mean": 0.36092827939345157,
+            "gross_difference": -0.42043613123869245,
+            "net_difference": -0.39820427661687174
+          }
+        },
+        "pairs": {
+          "EURUSD": {
+            "n": 10,
+            "treatment_gross_mean": 2.11024193362572,
+            "control_gross_mean": 2.258274233764728,
+            "treatment_net_mean": 1.8628853802909586,
+            "control_net_mean": 1.9868603284005821,
+            "gross_difference": -0.14803230013900806,
+            "net_difference": -0.12397494810962306
+          },
+          "GBPUSD": {
+            "n": 10,
+            "treatment_gross_mean": -0.5884662885808218,
+            "control_gross_mean": 0.3831057535811794,
+            "treatment_net_mean": -0.8501501988380744,
+            "control_net_mean": 0.10263092328545842,
+            "gross_difference": -0.9715720421620013,
+            "net_difference": -0.9527811221235328
+          },
+          "USDJPY": {
+            "n": 2,
+            "treatment_gross_mean": -0.6991719014350641,
+            "control_gross_mean": -1.0479937469481049,
+            "treatment_net_mean": -0.9098955868046271,
+            "control_net_mean": -1.2523069766203898,
+            "gross_difference": 0.34882184551304063,
+            "net_difference": 0.3424113898157627
+          },
+          "USDCHF": {
+            "n": 6,
+            "treatment_gross_mean": -1.5874011044870624,
+            "control_gross_mean": -1.0445262128645656,
+            "treatment_net_mean": -1.9210881943999443,
+            "control_net_mean": -1.3985572293562758,
+            "gross_difference": -0.5428748916224967,
+            "net_difference": -0.5225309650436684
+          },
+          "USDCAD": {
+            "n": 11,
+            "treatment_gross_mean": -0.7729318154294755,
+            "control_gross_mean": -0.4500329237201658,
+            "treatment_net_mean": -1.0276578902009428,
+            "control_net_mean": -0.7101431234014232,
+            "gross_difference": -0.3228988917093098,
+            "net_difference": -0.31751476679951973
+          },
+          "AUDUSD": {
+            "n": 3,
+            "treatment_gross_mean": 1.4660847716415406,
+            "control_gross_mean": 2.2654235766249364,
+            "treatment_net_mean": 1.1888332487589823,
+            "control_net_mean": 1.9730657340355806,
+            "gross_difference": -0.7993388049833955,
+            "net_difference": -0.7842324852765983
+          },
+          "NZDUSD": {
+            "n": 1,
+            "treatment_gross_mean": 1.706859021076645,
+            "control_gross_mean": 2.375031589881389,
+            "treatment_net_mean": 1.3163065332030488,
+            "control_net_mean": 1.9827591050662472,
+            "gross_difference": -0.668172568804744,
+            "net_difference": -0.6664525718631984
+          }
+        },
+        "nonoverlap_sensitivity": {
+          "n": 38,
+          "treatment_gross_mean": -0.08116464955641255,
+          "control_gross_mean": 0.4541188532277543,
+          "treatment_net_mean": -0.35341188082273645,
+          "control_net_mean": 0.16624144675421937,
+          "gross_difference": -0.5352835027841668,
+          "net_difference": -0.5196533275769559,
+          "selected_before_outcomes": 46,
+          "coverage": {
+            "treatment_STALE_EXIT_QUOTE": 2,
+            "treatment_only_missing": 3,
+            "control_STALE_EXIT_QUOTE": 2,
+            "control_only_missing": 3,
+            "treatment_HORIZON_EXCEEDS_TRADING_DAY": 3,
+            "control_HORIZON_EXCEEDS_TRADING_DAY": 3,
+            "both_missing": 2,
+            "both_valid": 38
+          },
+          "day_bootstrap": {
+            "blocks": 36,
+            "replicates": 20000,
+            "gross_95CI": [
+              -0.9044310720000045,
+              -0.14529721615441887
+            ],
+            "net_95CI": [
+              -0.8890756312628122,
+              -0.12870579271383273
+            ],
+            "net_family4_98_75CI": [
+              -0.9962138285700264,
+              -0.0171418458834173
+            ]
+          },
+          "week_bootstrap": {
+            "blocks": 29,
+            "replicates": 20000,
+            "gross_95CI": [
+              -0.9124591213624064,
+              -0.1394408948783849
+            ],
+            "net_95CI": [
+              -0.8972888894372063,
+              -0.12289688724015282
+            ],
+            "net_family4_98_75CI": [
+              -1.003077847765506,
+              -0.004200244770475513
+            ]
+          }
+        }
+      },
+      "EOD": {
+        "n": 32,
+        "treatment_gross_mean": 0.9731758441483289,
+        "control_gross_mean": 1.5188443632407733,
+        "treatment_net_mean": 0.7009124940435612,
+        "control_net_mean": 1.2361147254339189,
+        "gross_difference": -0.5456685190924444,
+        "net_difference": -0.5352022313903574,
+        "coverage": {
+          "treatment_STALE_EXIT_QUOTE": 19,
+          "control_STALE_EXIT_QUOTE": 19,
+          "both_missing": 19,
+          "both_valid": 32
+        },
+        "day_bootstrap": {
+          "blocks": 29,
+          "replicates": 20000,
+          "gross_95CI": [
+            -0.8472722308927678,
+            -0.231410905312645
+          ],
+          "net_95CI": [
+            -0.8362180380063562,
+            -0.22097486961780147
+          ],
+          "net_family4_98_75CI": [
+            -0.9163034535383972,
+            -0.1236075375771239
+          ]
+        },
+        "week_bootstrap": {
+          "blocks": 25,
+          "replicates": 20000,
+          "gross_95CI": [
+            -0.8875807772656182,
+            -0.18659709391612492
+          ],
+          "net_95CI": [
+            -0.8756623348082122,
+            -0.17645527425035784
+          ],
+          "net_family4_98_75CI": [
+            -0.9609582112973571,
+            -0.08104308211289031
+          ]
+        },
+        "annual": {
+          "2023": {
+            "n": 18,
+            "treatment_gross_mean": 0.3865809904219665,
+            "control_gross_mean": 1.0508329232705522,
+            "treatment_net_mean": 0.14913739881103585,
+            "control_net_mean": 0.8046808097797391,
+            "gross_difference": -0.6642519328485859,
+            "net_difference": -0.6555434109687034
+          },
+          "2024": {
+            "n": 14,
+            "treatment_gross_mean": 1.727369227510795,
+            "control_gross_mean": 2.1205733574882,
+            "treatment_net_mean": 1.4103376164853798,
+            "control_net_mean": 1.7908154741321494,
+            "gross_difference": -0.39320412997740545,
+            "net_difference": -0.38047785764676967
+          }
+        },
+        "pairs": {
+          "EURUSD": {
+            "n": 8,
+            "treatment_gross_mean": 1.6535596736404707,
+            "control_gross_mean": 2.2341382416096742,
+            "treatment_net_mean": 1.4169020597431046,
+            "control_net_mean": 1.9855623853643913,
+            "gross_difference": -0.580578567969203,
+            "net_difference": -0.5686603256212865
+          },
+          "GBPUSD": {
+            "n": 9,
+            "treatment_gross_mean": 0.9757067943121975,
+            "control_gross_mean": 1.6195413057250898,
+            "treatment_net_mean": 0.7077440337446338,
+            "control_net_mean": 1.3360196298477829,
+            "gross_difference": -0.6438345114128924,
+            "net_difference": -0.6282755961031489
+          },
+          "USDJPY": {
+            "n": 2,
+            "treatment_gross_mean": -4.542749256467944,
+            "control_gross_mean": -5.420998890233737,
+            "treatment_net_mean": -4.788102843801533,
+            "control_net_mean": -5.66470374995513,
+            "gross_difference": 0.8782496337657937,
+            "net_difference": 0.8766009061535978
+          },
+          "USDCHF": {
+            "n": 4,
+            "treatment_gross_mean": 4.031601282037038,
+            "control_gross_mean": 4.601880756482956,
+            "treatment_net_mean": 3.6549828020488664,
+            "control_net_mean": 4.212231723697708,
+            "gross_difference": -0.5702794744459175,
+            "net_difference": -0.5572489216488418
+          },
+          "USDCAD": {
+            "n": 8,
+            "treatment_gross_mean": -0.47725407910688933,
+            "control_gross_mean": 0.2301787443768299,
+            "treatment_net_mean": -0.7270128921237278,
+            "control_net_mean": -0.025742688194712815,
+            "gross_difference": -0.7074328234837192,
+            "net_difference": -0.7012702039290148
+          },
+          "AUDUSD": {
+            "n": 0
+          },
+          "NZDUSD": {
+            "n": 1,
+            "treatment_gross_mean": 5.908914492455831,
+            "control_gross_mean": 6.747086738822559,
+            "treatment_net_mean": 5.49666464414484,
+            "control_net_mean": 6.333417573017353,
+            "gross_difference": -0.838172246366728,
+            "net_difference": -0.8367529288725137
+          }
+        },
+        "nonoverlap_sensitivity": {
+          "n": 30,
+          "treatment_gross_mean": 0.9749574243462077,
+          "control_gross_mean": 1.5139952984857215,
+          "treatment_net_mean": 0.6994237691861005,
+          "control_net_mean": 1.228377932976395,
+          "gross_difference": -0.5390378741395137,
+          "net_difference": -0.5289541637902947,
+          "selected_before_outcomes": 46,
+          "coverage": {
+            "treatment_STALE_EXIT_QUOTE": 16,
+            "control_STALE_EXIT_QUOTE": 16,
+            "both_missing": 16,
+            "both_valid": 30
+          },
+          "day_bootstrap": {
+            "blocks": 29,
+            "replicates": 20000,
+            "gross_95CI": [
+              -0.8606852508406522,
+              -0.20627708447187343
+            ],
+            "net_95CI": [
+              -0.849048719871875,
+              -0.19668424719663966
+            ],
+            "net_family4_98_75CI": [
+              -0.9379114267602195,
+              -0.09479317228616835
+            ]
+          },
+          "week_bootstrap": {
+            "blocks": 25,
+            "replicates": 20000,
+            "gross_95CI": [
+              -0.9047594242655267,
+              -0.1689859820075046
+            ],
+            "net_95CI": [
+              -0.8913128808142076,
+              -0.15848322485138497
+            ],
+            "net_family4_98_75CI": [
+              -0.9782039523788107,
+              -0.05105672564385181
+            ]
+          }
+        }
+      }
+    }
+  }
+}

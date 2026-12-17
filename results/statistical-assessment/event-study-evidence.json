@@ -1,0 +1,20 @@
+{
+  "eligible_decision_rows": 995,
+  "reasons": {
+    "OBSERVATION_ACCEPTED": 590,
+    "QUOTE_ORDER_UNKNOWN": 390,
+    "OWNERSHIP_OR_PERMISSION": 15
+  },
+  "submission_rejections": {
+    "SPREAD_LIMIT": 428,
+    "ZONE_SIDE": 4,
+    "DAILY_HEADROOM": 1
+  },
+  "potential_cached_window_coverage_from_LOGGED_DECISION_time": {
+    "1h": 187,
+    "2h": 184,
+    "4h": 166,
+    "EOD": 187
+  },
+  "coverage_warning": "Requested cache-window overlap only; not validated tick completeness or exact signal/entry matching. No forward returns computed. All horizons use 2023\u20132024 cached files."
+}

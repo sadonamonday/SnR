@@ -1,0 +1,374 @@
+{
+  "2021-12-31": [
+    "New Year observed buffer"
+  ],
+  "2022-01-01": [
+    "New Year",
+    "New Year uncertainty buffer"
+  ],
+  "2022-01-02": [
+    "New Year uncertainty buffer"
+  ],
+  "2022-01-03": [
+    "New Year uncertainty buffer"
+  ],
+  "2022-01-17": [
+    "MLK"
+  ],
+  "2022-01-26": [
+    "Australia Day"
+  ],
+  "2022-02-06": [
+    "Waitangi"
+  ],
+  "2022-02-07": [
+    "Waitangi observed buffer"
+  ],
+  "2022-02-21": [
+    "Presidents"
+  ],
+  "2022-04-15": [
+    "Easter closure uncertainty"
+  ],
+  "2022-04-16": [
+    "Easter closure uncertainty"
+  ],
+  "2022-04-17": [
+    "Easter closure uncertainty"
+  ],
+  "2022-04-18": [
+    "Easter closure uncertainty"
+  ],
+  "2022-04-25": [
+    "ANZAC"
+  ],
+  "2022-04-29": [
+    "Golden Week uncertainty buffer"
+  ],
+  "2022-04-30": [
+    "Golden Week uncertainty buffer"
+  ],
+  "2022-05-01": [
+    "Golden Week uncertainty buffer"
+  ],
+  "2022-05-02": [
+    "UK May bank",
+    "Golden Week uncertainty buffer"
+  ],
+  "2022-05-03": [
+    "Golden Week uncertainty buffer"
+  ],
+  "2022-05-04": [
+    "Golden Week uncertainty buffer"
+  ],
+  "2022-05-05": [
+    "Golden Week uncertainty buffer"
+  ],
+  "2022-05-30": [
+    "Memorial/UK spring"
+  ],
+  "2022-06-19": [
+    "Juneteenth"
+  ],
+  "2022-06-20": [
+    "Juneteenth observed buffer"
+  ],
+  "2022-07-01": [
+    "Canada Day"
+  ],
+  "2022-07-04": [
+    "US Independence"
+  ],
+  "2022-08-01": [
+    "Swiss National"
+  ],
+  "2022-08-29": [
+    "UK summer bank"
+  ],
+  "2022-09-05": [
+    "Labor"
+  ],
+  "2022-09-19": [
+    "UK exceptional holiday"
+  ],
+  "2022-10-10": [
+    "Canada Thanksgiving/US October holiday"
+  ],
+  "2022-11-11": [
+    "Veterans/Remembrance"
+  ],
+  "2022-11-24": [
+    "US Thanksgiving"
+  ],
+  "2022-11-25": [
+    "Thanksgiving early-close uncertainty"
+  ],
+  "2022-12-24": [
+    "year-end uncertainty buffer"
+  ],
+  "2022-12-25": [
+    "year-end uncertainty buffer"
+  ],
+  "2022-12-26": [
+    "year-end uncertainty buffer"
+  ],
+  "2022-12-27": [
+    "year-end uncertainty buffer"
+  ],
+  "2022-12-28": [
+    "year-end uncertainty buffer"
+  ],
+  "2022-12-29": [
+    "year-end uncertainty buffer"
+  ],
+  "2022-12-30": [
+    "year-end uncertainty buffer"
+  ],
+  "2022-12-31": [
+    "year-end uncertainty buffer"
+  ],
+  "2023-01-01": [
+    "New Year",
+    "New Year uncertainty buffer"
+  ],
+  "2023-01-02": [
+    "New Year observed buffer",
+    "New Year uncertainty buffer"
+  ],
+  "2023-01-03": [
+    "New Year uncertainty buffer"
+  ],
+  "2023-01-16": [
+    "MLK"
+  ],
+  "2023-01-26": [
+    "Australia Day"
+  ],
+  "2023-02-06": [
+    "Waitangi"
+  ],
+  "2023-02-20": [
+    "Presidents"
+  ],
+  "2023-04-07": [
+    "Easter closure uncertainty"
+  ],
+  "2023-04-08": [
+    "Easter closure uncertainty"
+  ],
+  "2023-04-09": [
+    "Easter closure uncertainty"
+  ],
+  "2023-04-10": [
+    "Easter closure uncertainty"
+  ],
+  "2023-04-25": [
+    "ANZAC"
+  ],
+  "2023-04-29": [
+    "Golden Week uncertainty buffer"
+  ],
+  "2023-04-30": [
+    "Golden Week uncertainty buffer"
+  ],
+  "2023-05-01": [
+    "UK May bank",
+    "Golden Week uncertainty buffer"
+  ],
+  "2023-05-02": [
+    "Golden Week uncertainty buffer"
+  ],
+  "2023-05-03": [
+    "Golden Week uncertainty buffer"
+  ],
+  "2023-05-04": [
+    "Golden Week uncertainty buffer"
+  ],
+  "2023-05-05": [
+    "Golden Week uncertainty buffer"
+  ],
+  "2023-05-08": [
+    "UK exceptional holiday"
+  ],
+  "2023-05-29": [
+    "Memorial/UK spring"
+  ],
+  "2023-06-19": [
+    "Juneteenth"
+  ],
+  "2023-06-30": [
+    "Canada Day observed buffer"
+  ],
+  "2023-07-01": [
+    "Canada Day"
+  ],
+  "2023-07-04": [
+    "US Independence"
+  ],
+  "2023-08-01": [
+    "Swiss National"
+  ],
+  "2023-08-28": [
+    "UK summer bank"
+  ],
+  "2023-09-04": [
+    "Labor"
+  ],
+  "2023-10-09": [
+    "Canada Thanksgiving/US October holiday"
+  ],
+  "2023-11-10": [
+    "Veterans/Remembrance observed buffer"
+  ],
+  "2023-11-11": [
+    "Veterans/Remembrance"
+  ],
+  "2023-11-23": [
+    "US Thanksgiving"
+  ],
+  "2023-11-24": [
+    "Thanksgiving early-close uncertainty"
+  ],
+  "2023-12-24": [
+    "year-end uncertainty buffer"
+  ],
+  "2023-12-25": [
+    "year-end uncertainty buffer"
+  ],
+  "2023-12-26": [
+    "year-end uncertainty buffer"
+  ],
+  "2023-12-27": [
+    "year-end uncertainty buffer"
+  ],
+  "2023-12-28": [
+    "year-end uncertainty buffer"
+  ],
+  "2023-12-29": [
+    "year-end uncertainty buffer"
+  ],
+  "2023-12-30": [
+    "year-end uncertainty buffer"
+  ],
+  "2023-12-31": [
+    "year-end uncertainty buffer"
+  ],
+  "2024-01-01": [
+    "New Year",
+    "New Year uncertainty buffer"
+  ],
+  "2024-01-02": [
+    "New Year uncertainty buffer"
+  ],
+  "2024-01-03": [
+    "New Year uncertainty buffer"
+  ],
+  "2024-01-15": [
+    "MLK"
+  ],
+  "2024-01-26": [
+    "Australia Day"
+  ],
+  "2024-02-06": [
+    "Waitangi"
+  ],
+  "2024-02-19": [
+    "Presidents"
+  ],
+  "2024-03-29": [
+    "Easter closure uncertainty"
+  ],
+  "2024-03-30": [
+    "Easter closure uncertainty"
+  ],
+  "2024-03-31": [
+    "Easter closure uncertainty"
+  ],
+  "2024-04-01": [
+    "Easter closure uncertainty"
+  ],
+  "2024-04-25": [
+    "ANZAC"
+  ],
+  "2024-04-29": [
+    "Golden Week uncertainty buffer"
+  ],
+  "2024-04-30": [
+    "Golden Week uncertainty buffer"
+  ],
+  "2024-05-01": [
+    "Golden Week uncertainty buffer"
+  ],
+  "2024-05-02": [
+    "Golden Week uncertainty buffer"
+  ],
+  "2024-05-03": [
+    "Golden Week uncertainty buffer"
+  ],
+  "2024-05-04": [
+    "Golden Week uncertainty buffer"
+  ],
+  "2024-05-05": [
+    "Golden Week uncertainty buffer"
+  ],
+  "2024-05-06": [
+    "UK May bank"
+  ],
+  "2024-05-27": [
+    "Memorial/UK spring"
+  ],
+  "2024-06-19": [
+    "Juneteenth"
+  ],
+  "2024-07-01": [
+    "Canada Day"
+  ],
+  "2024-07-04": [
+    "US Independence"
+  ],
+  "2024-08-01": [
+    "Swiss National"
+  ],
+  "2024-08-26": [
+    "UK summer bank"
+  ],
+  "2024-09-02": [
+    "Labor"
+  ],
+  "2024-10-14": [
+    "Canada Thanksgiving/US October holiday"
+  ],
+  "2024-11-11": [
+    "Veterans/Remembrance"
+  ],
+  "2024-11-28": [
+    "US Thanksgiving"
+  ],
+  "2024-11-29": [
+    "Thanksgiving early-close uncertainty"
+  ],
+  "2024-12-24": [
+    "year-end uncertainty buffer"
+  ],
+  "2024-12-25": [
+    "year-end uncertainty buffer"
+  ],
+  "2024-12-26": [
+    "year-end uncertainty buffer"
+  ],
+  "2024-12-27": [
+    "year-end uncertainty buffer"
+  ],
+  "2024-12-28": [
+    "year-end uncertainty buffer"
+  ],
+  "2024-12-29": [
+    "year-end uncertainty buffer"
+  ],
+  "2024-12-30": [
+    "year-end uncertainty buffer"
+  ],
+  "2024-12-31": [
+    "year-end uncertainty buffer"
+  ]
+}

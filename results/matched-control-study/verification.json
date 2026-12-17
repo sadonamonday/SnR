@@ -1,0 +1,11 @@
+{
+  "matching_frozen_hash_verified": true,
+  "all_matching_quotes_strictly_before_confirmation": true,
+  "non_SR_control_exclusion_verified": true,
+  "controls_unique_within_comparison": true,
+  "no_rounding_ambiguous_classification": true,
+  "spread_fixtures": "Long/short point-space cases and inclusive 10*spread<=distance boundary passed. Initial fixture mixed decimal prices with an exact-point expected stop; fixture corrected to native point-space terms before acceptance. Formula and matching rules unchanged.",
+  "random_direction_expected_net_identity": true,
+  "no_MT5_calls_in_study_scripts": true,
+  "EA_ex5_sha256": "63da5161d2088fedd5e32f07144c98c279827c39c3d9f2bba9912b920bb689ce"
+}

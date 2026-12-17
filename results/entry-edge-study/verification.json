@@ -1,0 +1,13 @@
+{
+  "prefix_rows": 12816,
+  "full_rows": 28040,
+  "prefix_exact_equal": true,
+  "frozen_modules_byte_identical": true,
+  "duplicate_ids": 0,
+  "full_build": "0 errors, 0 warnings",
+  "prefix_build": "0 errors, 0 warnings",
+  "valid_return_boundaries_and_cost_identity": 89935,
+  "horizon_exclusions_checked": 9912,
+  "baseline_after_warmup_signals_recovered": 144,
+  "events_before_price_labels_frozen": true
+}

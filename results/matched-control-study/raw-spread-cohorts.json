@@ -1,0 +1,188 @@
+{
+  "PASS": {
+    "1h": {
+      "candidate_n": 357,
+      "valid_n": 346,
+      "gross_mean": 0.028014462622798365,
+      "net_mean": -0.19459490302339683,
+      "annual": {
+        "2023": {
+          "n": 235,
+          "gross_mean": -0.0418064604843997,
+          "net_mean": -0.25287948423780693
+        },
+        "2024": {
+          "n": 111,
+          "gross_mean": 0.1758335340659654,
+          "net_mean": -0.07119961847036653
+        }
+      },
+      "status": {
+        "OK": 346,
+        "STALE_EXIT_QUOTE": 10,
+        "HORIZON_EXCEEDS_TRADING_DAY": 1
+      }
+    },
+    "2h": {
+      "candidate_n": 357,
+      "valid_n": 326,
+      "gross_mean": 0.06064078052172266,
+      "net_mean": -0.1644265724325935,
+      "annual": {
+        "2023": {
+          "n": 220,
+          "gross_mean": -0.17535073178023253,
+          "net_mean": -0.3911135198425591
+        },
+        "2024": {
+          "n": 106,
+          "gross_mean": 0.5504344852993653,
+          "net_mean": 0.3060557712484672
+        }
+      },
+      "status": {
+        "OK": 326,
+        "HORIZON_EXCEEDS_TRADING_DAY": 15,
+        "STALE_EXIT_QUOTE": 16
+      }
+    },
+    "4h": {
+      "candidate_n": 357,
+      "valid_n": 288,
+      "gross_mean": 0.13989029609121573,
+      "net_mean": -0.08859640495944704,
+      "annual": {
+        "2023": {
+          "n": 193,
+          "gross_mean": -0.275852011682276,
+          "net_mean": -0.49119729898460224
+        },
+        "2024": {
+          "n": 95,
+          "gross_mean": 0.9845036160942041,
+          "net_mean": 0.729319095533763
+        }
+      },
+      "status": {
+        "HORIZON_EXCEEDS_TRADING_DAY": 57,
+        "OK": 288,
+        "STALE_EXIT_QUOTE": 12
+      }
+    },
+    "EOD": {
+      "candidate_n": 357,
+      "valid_n": 265,
+      "gross_mean": 0.5043797272350257,
+      "net_mean": 0.27586785018753635,
+      "annual": {
+        "2023": {
+          "n": 174,
+          "gross_mean": 0.38795060436685375,
+          "net_mean": 0.17152503710944306
+        },
+        "2024": {
+          "n": 91,
+          "gross_mean": 0.7270024456862555,
+          "net_mean": 0.47538048178740694
+        }
+      },
+      "status": {
+        "OK": 265,
+        "STALE_EXIT_QUOTE": 92
+      }
+    }
+  },
+  "FAIL": {
+    "1h": {
+      "candidate_n": 710,
+      "valid_n": 669,
+      "gross_mean": -0.08338932444039233,
+      "net_mean": -0.4974420308751402,
+      "annual": {
+        "2023": {
+          "n": 283,
+          "gross_mean": -0.22185607629370138,
+          "net_mean": -0.5746374198565112
+        },
+        "2024": {
+          "n": 386,
+          "gross_mean": 0.018129045441696915,
+          "net_mean": -0.44084541149242523
+        }
+      },
+      "status": {
+        "OK": 669,
+        "STALE_EXIT_QUOTE": 37,
+        "HORIZON_EXCEEDS_TRADING_DAY": 4
+      }
+    },
+    "2h": {
+      "candidate_n": 710,
+      "valid_n": 636,
+      "gross_mean": -0.05022457630751656,
+      "net_mean": -0.4674826798789603,
+      "annual": {
+        "2023": {
+          "n": 272,
+          "gross_mean": -0.28483126655182456,
+          "net_mean": -0.6366992568927474
+        },
+        "2024": {
+          "n": 364,
+          "gross_mean": 0.12508591750141698,
+          "net_mean": -0.34103512782470174
+        }
+      },
+      "status": {
+        "OK": 636,
+        "STALE_EXIT_QUOTE": 41,
+        "HORIZON_EXCEEDS_TRADING_DAY": 33
+      }
+    },
+    "4h": {
+      "candidate_n": 710,
+      "valid_n": 585,
+      "gross_mean": 0.014706427868414714,
+      "net_mean": -0.40594702505028085,
+      "annual": {
+        "2023": {
+          "n": 253,
+          "gross_mean": -0.5707747557314027,
+          "net_mean": -0.9352815214777025
+        },
+        "2024": {
+          "n": 332,
+          "gross_mean": 0.46087130573213086,
+          "net_mean": -0.0025686286763721734
+        }
+      },
+      "status": {
+        "OK": 585,
+        "STALE_EXIT_QUOTE": 33,
+        "HORIZON_EXCEEDS_TRADING_DAY": 92
+      }
+    },
+    "EOD": {
+      "candidate_n": 710,
+      "valid_n": 507,
+      "gross_mean": 0.47727867653234496,
+      "net_mean": 0.061236040218386925,
+      "annual": {
+        "2023": {
+          "n": 212,
+          "gross_mean": 0.441985053953667,
+          "net_mean": 0.0890735887138201
+        },
+        "2024": {
+          "n": 295,
+          "gross_mean": 0.5026422290295645,
+          "net_mean": 0.04123075113014352
+        }
+      },
+      "status": {
+        "STALE_EXIT_QUOTE": 203,
+        "OK": 507
+      }
+    }
+  }
+}

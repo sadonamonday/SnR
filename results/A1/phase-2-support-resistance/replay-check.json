@@ -1,0 +1,9 @@
+{
+  "prefix_pair": "EURUSD",
+  "prefix_grid_events_retests": [
+    9976,
+    7318,
+    2107
+  ],
+  "protocol_sha256": "b36871f7c6632f61eb950ec5b82f506a262302b047f79eed8b7a333c7e5ab82b"
+}

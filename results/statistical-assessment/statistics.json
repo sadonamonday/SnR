@@ -1,0 +1,304 @@
+{
+  "sample": {
+    "n": 157,
+    "net": 6153.279999999999,
+    "mean_R": 0.07916969426751591,
+    "median_R": -0.040845,
+    "sample_SD_R": 1.058943091107595,
+    "iid_SE_R": 0.08451285924105738,
+    "weekdays": 522,
+    "active_days": 129,
+    "calendar_week_blocks": 105,
+    "active_weeks": 75
+  },
+  "iid_CI": {
+    "0.9": [
+      -0.06067204329550288,
+      0.21901143183053465
+    ],
+    "0.95": [
+      -0.0877675008309706,
+      0.24610688936600242
+    ]
+  },
+  "bootstrap_seed": 20261206,
+  "bootstrap": {
+    "day": {
+      "replicates": 50000,
+      "expectancy_SE": 0.09080140622308012,
+      "variance_ratio_to_iid": 1.1543554528740152,
+      "expectancy_CI": {
+        "0.9": [
+          -0.06740308031655848,
+          0.230148268887685
+        ],
+        "0.95": [
+          -0.09477733482676572,
+          0.26180724884743056
+        ]
+      },
+      "PF_CI": {
+        "0.9": [
+          0.8523507763517536,
+          1.6657589527956522
+        ],
+        "0.95": [
+          0.798122784637967,
+          1.7839921556619975
+        ]
+      }
+    },
+    "week": {
+      "replicates": 50000,
+      "expectancy_SE": 0.09341858172829437,
+      "variance_ratio_to_iid": 1.2218585977566199,
+      "expectancy_CI": {
+        "0.9": [
+          -0.07134716388751036,
+          0.2362497520303031
+        ],
+        "0.95": [
+          -0.09973935105211239,
+          0.26681969990460164
+        ]
+      },
+      "PF_CI": {
+        "0.9": [
+          0.8456247050316518,
+          1.6858300773482073
+        ],
+        "0.95": [
+          0.7882865024533255,
+          1.8054722730486563
+        ]
+      }
+    },
+    "two_week_moving": {
+      "replicates": 50000,
+      "expectancy_SE": 0.09850152166274104,
+      "variance_ratio_to_iid": 1.3584394620158424,
+      "expectancy_CI": {
+        "0.9": [
+          -0.07773010034522715,
+          0.24647886346153836
+        ],
+        "0.95": [
+          -0.1073159886337209,
+          0.2789992274738475
+        ]
+      },
+      "PF_CI": {
+        "0.9": [
+          0.8338458420986481,
+          1.7335103877305311
+        ],
+        "0.95": [
+          0.7771174337381311,
+          1.8682360025005125
+        ]
+      }
+    }
+  },
+  "long_short": {
+    "AUDUSD / buy": {
+      "n": 8,
+      "net": -1720.23,
+      "pf": 0.16840858551677465,
+      "win_pct": 37.5,
+      "mean_R": -0.42480674999999996
+    },
+    "AUDUSD / sell": {
+      "n": 4,
+      "net": 795.04,
+      "pf": 7.777834612105712,
+      "win_pct": 75.0,
+      "mean_R": 0.40313825
+    },
+    "EURUSD / buy": {
+      "n": 20,
+      "net": 4916.42,
+      "pf": 2.70631414183132,
+      "win_pct": 70.0,
+      "mean_R": 0.49003465000000024
+    },
+    "EURUSD / sell": {
+      "n": 20,
+      "net": -3595.01,
+      "pf": 0.4620237726469405,
+      "win_pct": 25.0,
+      "mean_R": -0.3565681499999999
+    },
+    "GBPUSD / buy": {
+      "n": 12,
+      "net": -747.66,
+      "pf": 0.7671007996311789,
+      "win_pct": 25.0,
+      "mean_R": -0.12158108333333328
+    },
+    "GBPUSD / sell": {
+      "n": 21,
+      "net": 2857.07,
+      "pf": 1.8019260348718409,
+      "win_pct": 66.66666666666666,
+      "mean_R": 0.2712050952380952
+    },
+    "NZDUSD / buy": {
+      "n": 4,
+      "net": 255.72,
+      "pf": 1.9357093197702073,
+      "win_pct": 50.0,
+      "mean_R": 0.12795275
+    },
+    "NZDUSD / sell": {
+      "n": 1,
+      "net": -169.86,
+      "pf": 0.0,
+      "win_pct": 0.0,
+      "mean_R": -0.348517
+    },
+    "USDCAD / buy": {
+      "n": 7,
+      "net": 423.38,
+      "pf": 1.3535739041113048,
+      "win_pct": 42.857142857142854,
+      "mean_R": 0.11559842857142855
+    },
+    "USDCAD / sell": {
+      "n": 9,
+      "net": -998.6,
+      "pf": 0.5028600729828893,
+      "win_pct": 44.44444444444444,
+      "mean_R": -0.2200183333333333
+    },
+    "USDCHF / buy": {
+      "n": 12,
+      "net": -156.42,
+      "pf": 0.9428111803740196,
+      "win_pct": 41.66666666666667,
+      "mean_R": -0.03841958333333336
+    },
+    "USDCHF / sell": {
+      "n": 4,
+      "net": -92.82,
+      "pf": 0.9125445191927187,
+      "win_pct": 25.0,
+      "mean_R": -0.03323500000000003
+    },
+    "USDJPY / buy": {
+      "n": 18,
+      "net": 1449.26,
+      "pf": 1.410924257761219,
+      "win_pct": 50.0,
+      "mean_R": 0.17126261111111113
+    },
+    "USDJPY / sell": {
+      "n": 17,
+      "net": 2936.99,
+      "pf": 2.3179164553894758,
+      "win_pct": 58.82352941176471,
+      "mean_R": 0.3428711176470588
+    }
+  },
+  "leave_one_pair_out": {
+    "AUDUSD": {
+      "n": 145,
+      "net": 7078.47,
+      "pf": 1.2396405021756813,
+      "win_pct": 48.275862068965516,
+      "mean_R": 0.0980382275862069
+    },
+    "EURUSD": {
+      "n": 117,
+      "net": 4831.87,
+      "pf": 1.2180447734859083,
+      "win_pct": 48.717948717948715,
+      "mean_R": 0.0834214700854701
+    },
+    "GBPUSD": {
+      "n": 124,
+      "net": 4043.87,
+      "pf": 1.1620738910767519,
+      "win_pct": 47.58064516129033,
+      "mean_R": 0.06607506451612903
+    },
+    "NZDUSD": {
+      "n": 152,
+      "net": 6067.42,
+      "pf": 1.1939673829994417,
+      "win_pct": 48.68421052631579,
+      "mean_R": 0.08069965789473688
+    },
+    "USDCAD": {
+      "n": 141,
+      "net": 6728.5,
+      "pf": 1.23594160107863,
+      "win_pct": 48.93617021276596,
+      "mean_R": 0.09645828368794326
+    },
+    "USDCHF": {
+      "n": 141,
+      "net": 6402.52,
+      "pf": 1.2292568413393643,
+      "win_pct": 49.645390070921984,
+      "mean_R": 0.09236607801418441
+    },
+    "USDJPY": {
+      "n": 122,
+      "net": 1767.03,
+      "pf": 1.068045315022895,
+      "win_pct": 46.72131147540984,
+      "mean_R": 0.028836934426229522
+    }
+  },
+  "dependence": {
+    "active_days": 129,
+    "multi_trade_days": 23,
+    "max_trades_per_day": 3,
+    "within_day_pairs": 33,
+    "symmetric_same_day_Pearson_R": 0.2925177691560272,
+    "oneway_day_ICC": 0.21088601908854324,
+    "lag1_close_order_R_correlation": 0.12698287568799788,
+    "same_day_both_loss_pairs": 15,
+    "same_day_both_loss_fraction": 0.45454545454545453,
+    "permutation_mean_both_loss_fraction": 0.25808787878787876,
+    "permutation_p_both_loss_ge": 0.014099295035248238,
+    "max_consecutive_losses": 13,
+    "permutation_median_max_loss_run": 6.0,
+    "permutation_95pct_max_loss_run": 10.0,
+    "permutation_p_run_ge": 0.006549672516374182,
+    "losing_active_days": 63,
+    "permutations": 20000
+  },
+  "balance_sharpe": {
+    "annualization_days": 252,
+    "risk_free_daily": 0,
+    "n_weekdays": 522,
+    "mean_daily_return": 0.00011912841692086262,
+    "sample_SD_daily_return": 0.003081831728946099,
+    "annualized": 0.6136301906941669,
+    "observed_daily_equity_available": false
+  },
+  "sample_size": {
+    "1_sided_power_0.8": {
+      "iid_trades": 1107,
+      "additional_over_157": 950,
+      "weekly_variance_adjusted_illustration": 1353
+    },
+    "1_sided_power_0.9": {
+      "iid_trades": 1533,
+      "additional_over_157": 1376,
+      "weekly_variance_adjusted_illustration": 1874
+    },
+    "2_sided_power_0.8": {
+      "iid_trades": 1405,
+      "additional_over_157": 1248,
+      "weekly_variance_adjusted_illustration": 1717
+    },
+    "2_sided_power_0.9": {
+      "iid_trades": 1880,
+      "additional_over_157": 1723,
+      "weekly_variance_adjusted_illustration": 2298
+    },
+    "effect_SD_units": 0.07476293573501562
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "study": "PHASE_6_4_MATCHED_V1",
+  "primary_horizon": "2h",
+  "secondary": [
+    "1h",
+    "4h",
+    "EOD"
+  ],
+  "comparisons": [
+    "all SR vs non-SR trend",
+    "SR vs 50/50 random direction at identical timestamps",
+    "spread-qualified SR vs non-SR trend",
+    "spread-qualified vs spread-rejected SR"
+  ],
+  "matching_frozen_before_control_outcomes": true,
+  "exact": [
+    "pair",
+    "direction",
+    "session",
+    "NY civil date"
+  ],
+  "confirmation_covariates": "Last cached valid bid/ask strictly BEFORE confirmation, age <=5000ms; ATR from confirmation; relative volatility ATR/mid; spread/ATR; flatten time minus confirmation",
+  "calipers": {
+    "max_volatility_ratio": 1.25,
+    "max_absolute_spread_ATR_difference": 0.05,
+    "max_remaining_time_difference_seconds": 3600
+  },
+  "distance": "Sum of squared caliper-scaled log-volatility, spread/ATR and remaining-time differences",
+  "algorithm": "One nearest control per treatment without replacement within each comparison; treated IDs processed by confirmation/pair/id; deterministic ties by control ID; no fallback or caliper relaxation",
+  "trend_population": "All is_sr=false trend-aligned grid rows; every valid SR event excluded; no fabricated SR zone or A0 stop for trend controls",
+  "endpoint_policy": "Freeze matches before inspecting returns or horizon status. Analyze only pairs with both valid endpoints at each horizon; never rematch for missing outcomes. Existing 5s endpoint freshness and full-horizon-before-EOD rules retained.",
+  "spread_qualification": "Original A0 Sizing.mqh formula: half-ATR buffer; add entry ask-bid to short SL; outward tick rounding in integer points; executable entry ask/bid; require D>0 and 10*spread<=D. Use actual first eligible research entry quote, separately from confirmation matching covariates. Flag zone-side failures; do not call ratio pass full execution approval.",
+  "precision": "Zone/ATR saved to 12 decimals. Perturb raw stop by 1e-6 point to detect threshold classification ambiguity; ambiguous classifications excluded, never silently assigned. Tick/point metadata is saved baseline inventory, historically unverified.",
+  "random_direction": "Exact conditional expectation of fair 50/50 long/short outcomes at the same entry and endpoint quotes, not a selected random seed: gross benchmark 0; executable benchmark negative spread drag. Save both direction outcomes; each timestamp remains one observation.",
+  "overlap_sensitivity": "Greedily keep chronologically earliest matched set per pair whose union of treatment/control planned holding intervals does not overlap any retained set. Do this before endpoint exclusion. No outcome-dependent selection. Within-set overlap is allowed and reported.",
+  "inference": "20,000 resamples of whole active NY dates and separately whole active ISO weeks; weighted mean paired differences. 95% percentile intervals. Four primary 2h net contrasts also receive Bonferroni 98.75% intervals. Gross and other horizons exploratory. Seed 20261206.",
+  "qualified_rejected_interpretation": "Report raw descriptive cohorts plus fixed-rule matched comparison; matching on spread may remove much of the filter contrast and severely limit common support. No causal claim about intervention.",
+  "prohibitions": "No downloads, MT5 calls, EA changes, portfolio simulation, parameter search or 2025-2026 prices; only existing entry study rows/caches."
+}

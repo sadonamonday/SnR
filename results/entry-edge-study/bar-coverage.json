@@ -1,0 +1,149 @@
+{
+  "EURUSD": {
+    "origin_utc": 1672653600,
+    "predecessor_close": 1.06774,
+    "frames": {
+      "900": {
+        "count": 49714,
+        "first_open_utc": 1672653600,
+        "last_close_utc": 1735668900
+      },
+      "3600": {
+        "count": 12430,
+        "first_open_utc": 1672653600,
+        "last_close_utc": 1735671600
+      },
+      "14400": {
+        "count": 3116,
+        "first_open_utc": 1672653600,
+        "last_close_utc": 1735682400
+      }
+    }
+  },
+  "GBPUSD": {
+    "origin_utc": 1672653600,
+    "predecessor_close": 1.20425,
+    "frames": {
+      "900": {
+        "count": 49714,
+        "first_open_utc": 1672653600,
+        "last_close_utc": 1735668900
+      },
+      "3600": {
+        "count": 12430,
+        "first_open_utc": 1672653600,
+        "last_close_utc": 1735671600
+      },
+      "14400": {
+        "count": 3116,
+        "first_open_utc": 1672653600,
+        "last_close_utc": 1735682400
+      }
+    }
+  },
+  "USDJPY": {
+    "origin_utc": 1672653600,
+    "predecessor_close": 130.85,
+    "frames": {
+      "900": {
+        "count": 49714,
+        "first_open_utc": 1672653600,
+        "last_close_utc": 1735668900
+      },
+      "3600": {
+        "count": 12430,
+        "first_open_utc": 1672653600,
+        "last_close_utc": 1735671600
+      },
+      "14400": {
+        "count": 3116,
+        "first_open_utc": 1672653600,
+        "last_close_utc": 1735682400
+      }
+    }
+  },
+  "USDCHF": {
+    "origin_utc": 1672653600,
+    "predecessor_close": 0.92405,
+    "frames": {
+      "900": {
+        "count": 49712,
+        "first_open_utc": 1672653600,
+        "last_close_utc": 1735668900
+      },
+      "3600": {
+        "count": 12430,
+        "first_open_utc": 1672653600,
+        "last_close_utc": 1735671600
+      },
+      "14400": {
+        "count": 3116,
+        "first_open_utc": 1672653600,
+        "last_close_utc": 1735682400
+      }
+    }
+  },
+  "USDCAD": {
+    "origin_utc": 1672653600,
+    "predecessor_close": 1.35535,
+    "frames": {
+      "900": {
+        "count": 49714,
+        "first_open_utc": 1672653600,
+        "last_close_utc": 1735668900
+      },
+      "3600": {
+        "count": 12430,
+        "first_open_utc": 1672653600,
+        "last_close_utc": 1735671600
+      },
+      "14400": {
+        "count": 3116,
+        "first_open_utc": 1672653600,
+        "last_close_utc": 1735682400
+      }
+    }
+  },
+  "AUDUSD": {
+    "origin_utc": 1672653600,
+    "predecessor_close": 0.67931,
+    "frames": {
+      "900": {
+        "count": 49714,
+        "first_open_utc": 1672653600,
+        "last_close_utc": 1735668900
+      },
+      "3600": {
+        "count": 12430,
+        "first_open_utc": 1672653600,
+        "last_close_utc": 1735671600
+      },
+      "14400": {
+        "count": 3116,
+        "first_open_utc": 1672653600,
+        "last_close_utc": 1735682400
+      }
+    }
+  },
+  "NZDUSD": {
+    "origin_utc": 1672653600,
+    "predecessor_close": 0.63211,
+    "frames": {
+      "900": {
+        "count": 49711,
+        "first_open_utc": 1672653600,
+        "last_close_utc": 1735668900
+      },
+      "3600": {
+        "count": 12430,
+        "first_open_utc": 1672653600,
+        "last_close_utc": 1735671600
+      },
+      "14400": {
+        "count": 3116,
+        "first_open_utc": 1672653600,
+        "last_close_utc": 1735682400
+      }
+    }
+  }
+}

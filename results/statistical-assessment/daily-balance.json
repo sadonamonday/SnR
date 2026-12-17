@@ -1,0 +1,3656 @@
+[
+  {
+    "date": "2023-01-02",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100000.0,
+    "return": 0.0
+  },
+  {
+    "date": "2023-01-03",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100000.0,
+    "return": 0.0
+  },
+  {
+    "date": "2023-01-04",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100000.0,
+    "return": 0.0
+  },
+  {
+    "date": "2023-01-05",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100000.0,
+    "return": 0.0
+  },
+  {
+    "date": "2023-01-06",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100000.0,
+    "return": 0.0
+  },
+  {
+    "date": "2023-01-09",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100000.0,
+    "return": 0.0
+  },
+  {
+    "date": "2023-01-10",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100000.0,
+    "return": 0.0
+  },
+  {
+    "date": "2023-01-11",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100000.0,
+    "return": 0.0
+  },
+  {
+    "date": "2023-01-12",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100000.0,
+    "return": 0.0
+  },
+  {
+    "date": "2023-01-13",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100000.0,
+    "return": 0.0
+  },
+  {
+    "date": "2023-01-16",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100000.0,
+    "return": 0.0
+  },
+  {
+    "date": "2023-01-17",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100000.0,
+    "return": 0.0
+  },
+  {
+    "date": "2023-01-18",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100000.0,
+    "return": 0.0
+  },
+  {
+    "date": "2023-01-19",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100000.0,
+    "return": 0.0
+  },
+  {
+    "date": "2023-01-20",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100000.0,
+    "return": 0.0
+  },
+  {
+    "date": "2023-01-23",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100000.0,
+    "return": 0.0
+  },
+  {
+    "date": "2023-01-24",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100000.0,
+    "return": 0.0
+  },
+  {
+    "date": "2023-01-25",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100000.0,
+    "return": 0.0
+  },
+  {
+    "date": "2023-01-26",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100000.0,
+    "return": 0.0
+  },
+  {
+    "date": "2023-01-27",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100000.0,
+    "return": 0.0
+  },
+  {
+    "date": "2023-01-30",
+    "trades": 1,
+    "net_ZAR": -499.65,
+    "closing_balance": 99500.35,
+    "return": -0.0049965
+  },
+  {
+    "date": "2023-01-31",
+    "trades": 2,
+    "net_ZAR": -1011.81,
+    "closing_balance": 98488.54,
+    "return": -0.010168908953586594
+  },
+  {
+    "date": "2023-02-01",
+    "trades": 1,
+    "net_ZAR": -483.11,
+    "closing_balance": 98005.43,
+    "return": -0.0049052407518681874
+  },
+  {
+    "date": "2023-02-02",
+    "trades": 1,
+    "net_ZAR": 332.61,
+    "closing_balance": 98338.04,
+    "return": 0.0033937915480805507
+  },
+  {
+    "date": "2023-02-03",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98338.04,
+    "return": 0.0
+  },
+  {
+    "date": "2023-02-06",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98338.04,
+    "return": 0.0
+  },
+  {
+    "date": "2023-02-07",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98338.04,
+    "return": 0.0
+  },
+  {
+    "date": "2023-02-08",
+    "trades": 1,
+    "net_ZAR": 998.01,
+    "closing_balance": 99336.05,
+    "return": 0.010148768472505655
+  },
+  {
+    "date": "2023-02-09",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99336.05,
+    "return": 0.0
+  },
+  {
+    "date": "2023-02-10",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99336.05,
+    "return": 0.0
+  },
+  {
+    "date": "2023-02-13",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99336.05,
+    "return": 0.0
+  },
+  {
+    "date": "2023-02-14",
+    "trades": 1,
+    "net_ZAR": -93.74,
+    "closing_balance": 99242.31,
+    "return": -0.0009436654668672651
+  },
+  {
+    "date": "2023-02-15",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99242.31,
+    "return": 0.0
+  },
+  {
+    "date": "2023-02-16",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99242.31,
+    "return": 0.0
+  },
+  {
+    "date": "2023-02-17",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99242.31,
+    "return": 0.0
+  },
+  {
+    "date": "2023-02-20",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99242.31,
+    "return": 0.0
+  },
+  {
+    "date": "2023-02-21",
+    "trades": 3,
+    "net_ZAR": 2380.27,
+    "closing_balance": 101622.58,
+    "return": 0.023984427609554836
+  },
+  {
+    "date": "2023-02-22",
+    "trades": 1,
+    "net_ZAR": 1025.8,
+    "closing_balance": 102648.38,
+    "return": 0.01009421331361593
+  },
+  {
+    "date": "2023-02-23",
+    "trades": 1,
+    "net_ZAR": -511.48,
+    "closing_balance": 102136.9,
+    "return": -0.004982835579090484
+  },
+  {
+    "date": "2023-02-24",
+    "trades": 1,
+    "net_ZAR": -509.52,
+    "closing_balance": 101627.38,
+    "return": -0.004988598635752603
+  },
+  {
+    "date": "2023-02-27",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101627.38,
+    "return": 0.0
+  },
+  {
+    "date": "2023-02-28",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101627.38,
+    "return": 0.0
+  },
+  {
+    "date": "2023-03-01",
+    "trades": 1,
+    "net_ZAR": 477.0,
+    "closing_balance": 102104.38,
+    "return": 0.004693617015414546
+  },
+  {
+    "date": "2023-03-02",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 102104.38,
+    "return": 0.0
+  },
+  {
+    "date": "2023-03-03",
+    "trades": 1,
+    "net_ZAR": 331.03,
+    "closing_balance": 102435.41,
+    "return": 0.003242074434025259
+  },
+  {
+    "date": "2023-03-06",
+    "trades": 1,
+    "net_ZAR": 1041.06,
+    "closing_balance": 103476.47,
+    "return": 0.010163087159020498
+  },
+  {
+    "date": "2023-03-07",
+    "trades": 1,
+    "net_ZAR": -515.02,
+    "closing_balance": 102961.45,
+    "return": -0.00497717017211739
+  },
+  {
+    "date": "2023-03-08",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 102961.45,
+    "return": 0.0
+  },
+  {
+    "date": "2023-03-09",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 102961.45,
+    "return": 0.0
+  },
+  {
+    "date": "2023-03-10",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 102961.45,
+    "return": 0.0
+  },
+  {
+    "date": "2023-03-13",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 102961.45,
+    "return": 0.0
+  },
+  {
+    "date": "2023-03-14",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 102961.45,
+    "return": 0.0
+  },
+  {
+    "date": "2023-03-15",
+    "trades": 2,
+    "net_ZAR": -1054.49,
+    "closing_balance": 101906.96,
+    "return": -0.010241600132865262
+  },
+  {
+    "date": "2023-03-16",
+    "trades": 1,
+    "net_ZAR": -531.55,
+    "closing_balance": 101375.41,
+    "return": -0.005216032349507824
+  },
+  {
+    "date": "2023-03-17",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101375.41,
+    "return": 0.0
+  },
+  {
+    "date": "2023-03-20",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101375.41,
+    "return": 0.0
+  },
+  {
+    "date": "2023-03-21",
+    "trades": 1,
+    "net_ZAR": -506.32,
+    "closing_balance": 100869.09,
+    "return": -0.00499450507771066
+  },
+  {
+    "date": "2023-03-22",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100869.09,
+    "return": 0.0
+  },
+  {
+    "date": "2023-03-23",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100869.09,
+    "return": 0.0
+  },
+  {
+    "date": "2023-03-24",
+    "trades": 1,
+    "net_ZAR": 64.86,
+    "closing_balance": 100933.95,
+    "return": 0.0006430116500505755
+  },
+  {
+    "date": "2023-03-27",
+    "trades": 1,
+    "net_ZAR": -179.55,
+    "closing_balance": 100754.4,
+    "return": -0.0017788860933313322
+  },
+  {
+    "date": "2023-03-28",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100754.4,
+    "return": 0.0
+  },
+  {
+    "date": "2023-03-29",
+    "trades": 1,
+    "net_ZAR": -76.12,
+    "closing_balance": 100678.28,
+    "return": -0.0007555005041963429
+  },
+  {
+    "date": "2023-03-30",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100678.28,
+    "return": 0.0
+  },
+  {
+    "date": "2023-03-31",
+    "trades": 2,
+    "net_ZAR": -302.47,
+    "closing_balance": 100375.81,
+    "return": -0.0030043222828200883
+  },
+  {
+    "date": "2023-04-03",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100375.81,
+    "return": 0.0
+  },
+  {
+    "date": "2023-04-04",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100375.81,
+    "return": 0.0
+  },
+  {
+    "date": "2023-04-05",
+    "trades": 1,
+    "net_ZAR": -515.13,
+    "closing_balance": 99860.68,
+    "return": -0.005132013380514688
+  },
+  {
+    "date": "2023-04-06",
+    "trades": 1,
+    "net_ZAR": 22.99,
+    "closing_balance": 99883.67,
+    "return": 0.0002302207435398998
+  },
+  {
+    "date": "2023-04-07",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99883.67,
+    "return": 0.0
+  },
+  {
+    "date": "2023-04-10",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99883.67,
+    "return": 0.0
+  },
+  {
+    "date": "2023-04-11",
+    "trades": 1,
+    "net_ZAR": -513.23,
+    "closing_balance": 99370.44,
+    "return": -0.0051382773580506205
+  },
+  {
+    "date": "2023-04-12",
+    "trades": 1,
+    "net_ZAR": -693.12,
+    "closing_balance": 98677.32,
+    "return": -0.006975112518370654
+  },
+  {
+    "date": "2023-04-13",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98677.32,
+    "return": 0.0
+  },
+  {
+    "date": "2023-04-14",
+    "trades": 1,
+    "net_ZAR": -491.49,
+    "closing_balance": 98185.83,
+    "return": -0.004980779777967216
+  },
+  {
+    "date": "2023-04-17",
+    "trades": 1,
+    "net_ZAR": -491.93,
+    "closing_balance": 97693.9,
+    "return": -0.005010193426077877
+  },
+  {
+    "date": "2023-04-18",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 97693.9,
+    "return": 0.0
+  },
+  {
+    "date": "2023-04-19",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 97693.9,
+    "return": 0.0
+  },
+  {
+    "date": "2023-04-20",
+    "trades": 1,
+    "net_ZAR": -484.57,
+    "closing_balance": 97209.33,
+    "return": -0.004960084508858793
+  },
+  {
+    "date": "2023-04-21",
+    "trades": 1,
+    "net_ZAR": -142.19,
+    "closing_balance": 97067.14,
+    "return": -0.0014627196792735841
+  },
+  {
+    "date": "2023-04-24",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 97067.14,
+    "return": 0.0
+  },
+  {
+    "date": "2023-04-25",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 97067.14,
+    "return": 0.0
+  },
+  {
+    "date": "2023-04-26",
+    "trades": 2,
+    "net_ZAR": -127.55,
+    "closing_balance": 96939.59,
+    "return": -0.0013140389219255869
+  },
+  {
+    "date": "2023-04-27",
+    "trades": 1,
+    "net_ZAR": -483.97,
+    "closing_balance": 96455.62,
+    "return": -0.004992490684146695
+  },
+  {
+    "date": "2023-04-28",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 96455.62,
+    "return": 0.0
+  },
+  {
+    "date": "2023-05-01",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 96455.62,
+    "return": 0.0
+  },
+  {
+    "date": "2023-05-02",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 96455.62,
+    "return": 0.0
+  },
+  {
+    "date": "2023-05-03",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 96455.62,
+    "return": 0.0
+  },
+  {
+    "date": "2023-05-04",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 96455.62,
+    "return": 0.0
+  },
+  {
+    "date": "2023-05-05",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 96455.62,
+    "return": 0.0
+  },
+  {
+    "date": "2023-05-08",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 96455.62,
+    "return": 0.0
+  },
+  {
+    "date": "2023-05-09",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 96455.62,
+    "return": 0.0
+  },
+  {
+    "date": "2023-05-10",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 96455.62,
+    "return": 0.0
+  },
+  {
+    "date": "2023-05-11",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 96455.62,
+    "return": 0.0
+  },
+  {
+    "date": "2023-05-12",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 96455.62,
+    "return": 0.0
+  },
+  {
+    "date": "2023-05-15",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 96455.62,
+    "return": 0.0
+  },
+  {
+    "date": "2023-05-16",
+    "trades": 1,
+    "net_ZAR": 960.82,
+    "closing_balance": 97416.44,
+    "return": 0.00996126508750864
+  },
+  {
+    "date": "2023-05-17",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 97416.44,
+    "return": 0.0
+  },
+  {
+    "date": "2023-05-18",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 97416.44,
+    "return": 0.0
+  },
+  {
+    "date": "2023-05-19",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 97416.44,
+    "return": 0.0
+  },
+  {
+    "date": "2023-05-22",
+    "trades": 1,
+    "net_ZAR": 421.61,
+    "closing_balance": 97838.05,
+    "return": 0.004327914261699565
+  },
+  {
+    "date": "2023-05-23",
+    "trades": 2,
+    "net_ZAR": 140.42,
+    "closing_balance": 97978.47,
+    "return": 0.0014352289318930618
+  },
+  {
+    "date": "2023-05-24",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 97978.47,
+    "return": 0.0
+  },
+  {
+    "date": "2023-05-25",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 97978.47,
+    "return": 0.0
+  },
+  {
+    "date": "2023-05-26",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 97978.47,
+    "return": 0.0
+  },
+  {
+    "date": "2023-05-29",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 97978.47,
+    "return": 0.0
+  },
+  {
+    "date": "2023-05-30",
+    "trades": 2,
+    "net_ZAR": -591.51,
+    "closing_balance": 97386.96,
+    "return": -0.006037142649808677
+  },
+  {
+    "date": "2023-05-31",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 97386.96,
+    "return": 0.0
+  },
+  {
+    "date": "2023-06-01",
+    "trades": 1,
+    "net_ZAR": -487.01,
+    "closing_balance": 96899.95,
+    "return": -0.005000772177301767
+  },
+  {
+    "date": "2023-06-02",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 96899.95,
+    "return": 0.0
+  },
+  {
+    "date": "2023-06-05",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 96899.95,
+    "return": 0.0
+  },
+  {
+    "date": "2023-06-06",
+    "trades": 1,
+    "net_ZAR": 603.18,
+    "closing_balance": 97503.13,
+    "return": 0.006224771013813732
+  },
+  {
+    "date": "2023-06-07",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 97503.13,
+    "return": 0.0
+  },
+  {
+    "date": "2023-06-08",
+    "trades": 1,
+    "net_ZAR": -487.67,
+    "closing_balance": 97015.46,
+    "return": -0.00500158302610388
+  },
+  {
+    "date": "2023-06-09",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 97015.46,
+    "return": 0.0
+  },
+  {
+    "date": "2023-06-12",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 97015.46,
+    "return": 0.0
+  },
+  {
+    "date": "2023-06-13",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 97015.46,
+    "return": 0.0
+  },
+  {
+    "date": "2023-06-14",
+    "trades": 1,
+    "net_ZAR": 952.95,
+    "closing_balance": 97968.41,
+    "return": 0.009822661254195982
+  },
+  {
+    "date": "2023-06-15",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 97968.41,
+    "return": 0.0
+  },
+  {
+    "date": "2023-06-16",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 97968.41,
+    "return": 0.0
+  },
+  {
+    "date": "2023-06-19",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 97968.41,
+    "return": 0.0
+  },
+  {
+    "date": "2023-06-20",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 97968.41,
+    "return": 0.0
+  },
+  {
+    "date": "2023-06-21",
+    "trades": 1,
+    "net_ZAR": -8.14,
+    "closing_balance": 97960.27,
+    "return": -8.308800765471237e-05
+  },
+  {
+    "date": "2023-06-22",
+    "trades": 1,
+    "net_ZAR": 341.79,
+    "closing_balance": 98302.06,
+    "return": 0.0034890675576945635
+  },
+  {
+    "date": "2023-06-23",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98302.06,
+    "return": 0.0
+  },
+  {
+    "date": "2023-06-26",
+    "trades": 2,
+    "net_ZAR": 745.61,
+    "closing_balance": 99047.67,
+    "return": 0.0075848868273971064
+  },
+  {
+    "date": "2023-06-27",
+    "trades": 2,
+    "net_ZAR": 491.09,
+    "closing_balance": 99538.76,
+    "return": 0.0049581176417375595
+  },
+  {
+    "date": "2023-06-28",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99538.76,
+    "return": 0.0
+  },
+  {
+    "date": "2023-06-29",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99538.76,
+    "return": 0.0
+  },
+  {
+    "date": "2023-06-30",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99538.76,
+    "return": 0.0
+  },
+  {
+    "date": "2023-07-03",
+    "trades": 1,
+    "net_ZAR": 430.15,
+    "closing_balance": 99968.91,
+    "return": 0.004321432173758242
+  },
+  {
+    "date": "2023-07-04",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99968.91,
+    "return": 0.0
+  },
+  {
+    "date": "2023-07-05",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99968.91,
+    "return": 0.0
+  },
+  {
+    "date": "2023-07-06",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99968.91,
+    "return": 0.0
+  },
+  {
+    "date": "2023-07-07",
+    "trades": 1,
+    "net_ZAR": 198.95,
+    "closing_balance": 100167.86,
+    "return": 0.001990118727912508
+  },
+  {
+    "date": "2023-07-10",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100167.86,
+    "return": 0.0
+  },
+  {
+    "date": "2023-07-11",
+    "trades": 1,
+    "net_ZAR": 526.25,
+    "closing_balance": 100694.11,
+    "return": 0.005253681170786718
+  },
+  {
+    "date": "2023-07-12",
+    "trades": 1,
+    "net_ZAR": 1041.81,
+    "closing_balance": 101735.92,
+    "return": 0.010346285398421019
+  },
+  {
+    "date": "2023-07-13",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101735.92,
+    "return": 0.0
+  },
+  {
+    "date": "2023-07-14",
+    "trades": 1,
+    "net_ZAR": -511.4,
+    "closing_balance": 101224.52,
+    "return": -0.0050267398181487915
+  },
+  {
+    "date": "2023-07-17",
+    "trades": 1,
+    "net_ZAR": -524.58,
+    "closing_balance": 100699.94,
+    "return": -0.00518234119559174
+  },
+  {
+    "date": "2023-07-18",
+    "trades": 1,
+    "net_ZAR": -502.09,
+    "closing_balance": 100197.85,
+    "return": -0.004986000984707637
+  },
+  {
+    "date": "2023-07-19",
+    "trades": 1,
+    "net_ZAR": 330.06,
+    "closing_balance": 100527.91,
+    "return": 0.003294082657462211
+  },
+  {
+    "date": "2023-07-20",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100527.91,
+    "return": 0.0
+  },
+  {
+    "date": "2023-07-21",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100527.91,
+    "return": 0.0
+  },
+  {
+    "date": "2023-07-24",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100527.91,
+    "return": 0.0
+  },
+  {
+    "date": "2023-07-25",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100527.91,
+    "return": 0.0
+  },
+  {
+    "date": "2023-07-26",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100527.91,
+    "return": 0.0
+  },
+  {
+    "date": "2023-07-27",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100527.91,
+    "return": 0.0
+  },
+  {
+    "date": "2023-07-28",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100527.91,
+    "return": 0.0
+  },
+  {
+    "date": "2023-07-31",
+    "trades": 1,
+    "net_ZAR": 524.14,
+    "closing_balance": 101052.05,
+    "return": 0.005213875430216345
+  },
+  {
+    "date": "2023-08-01",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101052.05,
+    "return": 0.0
+  },
+  {
+    "date": "2023-08-02",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101052.05,
+    "return": 0.0
+  },
+  {
+    "date": "2023-08-03",
+    "trades": 1,
+    "net_ZAR": -507.64,
+    "closing_balance": 100544.41,
+    "return": -0.005023549744908688
+  },
+  {
+    "date": "2023-08-04",
+    "trades": 3,
+    "net_ZAR": -573.92,
+    "closing_balance": 99970.49,
+    "return": -0.00570812439995421
+  },
+  {
+    "date": "2023-08-07",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99970.49,
+    "return": 0.0
+  },
+  {
+    "date": "2023-08-08",
+    "trades": 1,
+    "net_ZAR": 205.74,
+    "closing_balance": 100176.23,
+    "return": 0.00205800731795953
+  },
+  {
+    "date": "2023-08-09",
+    "trades": 1,
+    "net_ZAR": -131.59,
+    "closing_balance": 100044.64,
+    "return": -0.0013135850690328436
+  },
+  {
+    "date": "2023-08-10",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100044.64,
+    "return": 0.0
+  },
+  {
+    "date": "2023-08-11",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100044.64,
+    "return": 0.0
+  },
+  {
+    "date": "2023-08-14",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100044.64,
+    "return": 0.0
+  },
+  {
+    "date": "2023-08-15",
+    "trades": 1,
+    "net_ZAR": 478.78,
+    "closing_balance": 100523.42,
+    "return": 0.004785663679733367
+  },
+  {
+    "date": "2023-08-16",
+    "trades": 1,
+    "net_ZAR": 213.76,
+    "closing_balance": 100737.18,
+    "return": 0.0021264696326487894
+  },
+  {
+    "date": "2023-08-17",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100737.18,
+    "return": 0.0
+  },
+  {
+    "date": "2023-08-18",
+    "trades": 1,
+    "net_ZAR": 163.74,
+    "closing_balance": 100900.92,
+    "return": 0.0016254177454639888
+  },
+  {
+    "date": "2023-08-21",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100900.92,
+    "return": 0.0
+  },
+  {
+    "date": "2023-08-22",
+    "trades": 1,
+    "net_ZAR": 41.82,
+    "closing_balance": 100942.74,
+    "return": 0.0004144659929760799
+  },
+  {
+    "date": "2023-08-23",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100942.74,
+    "return": 0.0
+  },
+  {
+    "date": "2023-08-24",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100942.74,
+    "return": 0.0
+  },
+  {
+    "date": "2023-08-25",
+    "trades": 2,
+    "net_ZAR": -628.48,
+    "closing_balance": 100314.26,
+    "return": -0.0062261040268968325
+  },
+  {
+    "date": "2023-08-28",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100314.26,
+    "return": 0.0
+  },
+  {
+    "date": "2023-08-29",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100314.26,
+    "return": 0.0
+  },
+  {
+    "date": "2023-08-30",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100314.26,
+    "return": 0.0
+  },
+  {
+    "date": "2023-08-31",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100314.26,
+    "return": 0.0
+  },
+  {
+    "date": "2023-09-01",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100314.26,
+    "return": 0.0
+  },
+  {
+    "date": "2023-09-04",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100314.26,
+    "return": 0.0
+  },
+  {
+    "date": "2023-09-05",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100314.26,
+    "return": 0.0
+  },
+  {
+    "date": "2023-09-06",
+    "trades": 1,
+    "net_ZAR": 995.09,
+    "closing_balance": 101309.35,
+    "return": 0.009919726268229463
+  },
+  {
+    "date": "2023-09-07",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101309.35,
+    "return": 0.0
+  },
+  {
+    "date": "2023-09-08",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101309.35,
+    "return": 0.0
+  },
+  {
+    "date": "2023-09-11",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101309.35,
+    "return": 0.0
+  },
+  {
+    "date": "2023-09-12",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101309.35,
+    "return": 0.0
+  },
+  {
+    "date": "2023-09-13",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101309.35,
+    "return": 0.0
+  },
+  {
+    "date": "2023-09-14",
+    "trades": 1,
+    "net_ZAR": 185.33,
+    "closing_balance": 101494.68,
+    "return": 0.00182934743930348
+  },
+  {
+    "date": "2023-09-15",
+    "trades": 1,
+    "net_ZAR": 0.0,
+    "closing_balance": 101494.68,
+    "return": 0.0
+  },
+  {
+    "date": "2023-09-18",
+    "trades": 1,
+    "net_ZAR": -504.46,
+    "closing_balance": 100990.22,
+    "return": -0.004970309773871892
+  },
+  {
+    "date": "2023-09-19",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100990.22,
+    "return": 0.0
+  },
+  {
+    "date": "2023-09-20",
+    "trades": 1,
+    "net_ZAR": -505.11,
+    "closing_balance": 100485.11,
+    "return": -0.005001573419683609
+  },
+  {
+    "date": "2023-09-21",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100485.11,
+    "return": 0.0
+  },
+  {
+    "date": "2023-09-22",
+    "trades": 1,
+    "net_ZAR": 864.78,
+    "closing_balance": 101349.89,
+    "return": 0.00860605118509598
+  },
+  {
+    "date": "2023-09-25",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101349.89,
+    "return": 0.0
+  },
+  {
+    "date": "2023-09-26",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101349.89,
+    "return": 0.0
+  },
+  {
+    "date": "2023-09-27",
+    "trades": 1,
+    "net_ZAR": -450.38,
+    "closing_balance": 100899.51,
+    "return": -0.004443813407197581
+  },
+  {
+    "date": "2023-09-28",
+    "trades": 3,
+    "net_ZAR": -1502.14,
+    "closing_balance": 99397.37,
+    "return": -0.014887485578473079
+  },
+  {
+    "date": "2023-09-29",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99397.37,
+    "return": 0.0
+  },
+  {
+    "date": "2023-10-02",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99397.37,
+    "return": 0.0
+  },
+  {
+    "date": "2023-10-03",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99397.37,
+    "return": 0.0
+  },
+  {
+    "date": "2023-10-04",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99397.37,
+    "return": 0.0
+  },
+  {
+    "date": "2023-10-05",
+    "trades": 1,
+    "net_ZAR": -498.74,
+    "closing_balance": 98898.63,
+    "return": -0.005017637790617599
+  },
+  {
+    "date": "2023-10-06",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98898.63,
+    "return": 0.0
+  },
+  {
+    "date": "2023-10-09",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98898.63,
+    "return": 0.0
+  },
+  {
+    "date": "2023-10-10",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98898.63,
+    "return": 0.0
+  },
+  {
+    "date": "2023-10-11",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98898.63,
+    "return": 0.0
+  },
+  {
+    "date": "2023-10-12",
+    "trades": 1,
+    "net_ZAR": -497.66,
+    "closing_balance": 98400.97,
+    "return": -0.005032021171577402
+  },
+  {
+    "date": "2023-10-13",
+    "trades": 1,
+    "net_ZAR": -493.89,
+    "closing_balance": 97907.08,
+    "return": -0.005019157839602597
+  },
+  {
+    "date": "2023-10-16",
+    "trades": 1,
+    "net_ZAR": -383.46,
+    "closing_balance": 97523.62,
+    "return": -0.003916570691312619
+  },
+  {
+    "date": "2023-10-17",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 97523.62,
+    "return": 0.0
+  },
+  {
+    "date": "2023-10-18",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 97523.62,
+    "return": 0.0
+  },
+  {
+    "date": "2023-10-19",
+    "trades": 1,
+    "net_ZAR": -169.86,
+    "closing_balance": 97353.76,
+    "return": -0.0017417319004360177
+  },
+  {
+    "date": "2023-10-20",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 97353.76,
+    "return": 0.0
+  },
+  {
+    "date": "2023-10-23",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 97353.76,
+    "return": 0.0
+  },
+  {
+    "date": "2023-10-24",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 97353.76,
+    "return": 0.0
+  },
+  {
+    "date": "2023-10-25",
+    "trades": 1,
+    "net_ZAR": -264.29,
+    "closing_balance": 97089.47,
+    "return": -0.0027147384959759135
+  },
+  {
+    "date": "2023-10-26",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 97089.47,
+    "return": 0.0
+  },
+  {
+    "date": "2023-10-27",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 97089.47,
+    "return": 0.0
+  },
+  {
+    "date": "2023-10-30",
+    "trades": 3,
+    "net_ZAR": -1447.53,
+    "closing_balance": 95641.94,
+    "return": -0.014909237840107685
+  },
+  {
+    "date": "2023-10-31",
+    "trades": 1,
+    "net_ZAR": 201.31,
+    "closing_balance": 95843.25,
+    "return": 0.0021048297431022415
+  },
+  {
+    "date": "2023-11-01",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 95843.25,
+    "return": 0.0
+  },
+  {
+    "date": "2023-11-02",
+    "trades": 1,
+    "net_ZAR": 15.11,
+    "closing_balance": 95858.36,
+    "return": 0.0001576532515331022
+  },
+  {
+    "date": "2023-11-03",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 95858.36,
+    "return": 0.0
+  },
+  {
+    "date": "2023-11-06",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 95858.36,
+    "return": 0.0
+  },
+  {
+    "date": "2023-11-07",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 95858.36,
+    "return": 0.0
+  },
+  {
+    "date": "2023-11-08",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 95858.36,
+    "return": 0.0
+  },
+  {
+    "date": "2023-11-09",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 95858.36,
+    "return": 0.0
+  },
+  {
+    "date": "2023-11-10",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 95858.36,
+    "return": 0.0
+  },
+  {
+    "date": "2023-11-13",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 95858.36,
+    "return": 0.0
+  },
+  {
+    "date": "2023-11-14",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 95858.36,
+    "return": 0.0
+  },
+  {
+    "date": "2023-11-15",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 95858.36,
+    "return": 0.0
+  },
+  {
+    "date": "2023-11-16",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 95858.36,
+    "return": 0.0
+  },
+  {
+    "date": "2023-11-17",
+    "trades": 1,
+    "net_ZAR": 963.89,
+    "closing_balance": 96822.25,
+    "return": 0.010055356674159667
+  },
+  {
+    "date": "2023-11-20",
+    "trades": 1,
+    "net_ZAR": 49.65,
+    "closing_balance": 96871.9,
+    "return": 0.0005127953543736073
+  },
+  {
+    "date": "2023-11-21",
+    "trades": 1,
+    "net_ZAR": -492.32,
+    "closing_balance": 96379.58,
+    "return": -0.005082175532842858
+  },
+  {
+    "date": "2023-11-22",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 96379.58,
+    "return": 0.0
+  },
+  {
+    "date": "2023-11-23",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 96379.58,
+    "return": 0.0
+  },
+  {
+    "date": "2023-11-24",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 96379.58,
+    "return": 0.0
+  },
+  {
+    "date": "2023-11-27",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 96379.58,
+    "return": 0.0
+  },
+  {
+    "date": "2023-11-28",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 96379.58,
+    "return": 0.0
+  },
+  {
+    "date": "2023-11-29",
+    "trades": 1,
+    "net_ZAR": 53.28,
+    "closing_balance": 96432.86,
+    "return": 0.0005528141957041108
+  },
+  {
+    "date": "2023-11-30",
+    "trades": 1,
+    "net_ZAR": 279.98,
+    "closing_balance": 96712.84,
+    "return": 0.0029033671717296366
+  },
+  {
+    "date": "2023-12-01",
+    "trades": 1,
+    "net_ZAR": 968.52,
+    "closing_balance": 97681.36,
+    "return": 0.0100143889890939
+  },
+  {
+    "date": "2023-12-04",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 97681.36,
+    "return": 0.0
+  },
+  {
+    "date": "2023-12-05",
+    "trades": 1,
+    "net_ZAR": 135.17,
+    "closing_balance": 97816.53,
+    "return": 0.0013837849923465438
+  },
+  {
+    "date": "2023-12-06",
+    "trades": 1,
+    "net_ZAR": -48.55,
+    "closing_balance": 97767.98,
+    "return": -0.0004963373777417784
+  },
+  {
+    "date": "2023-12-07",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 97767.98,
+    "return": 0.0
+  },
+  {
+    "date": "2023-12-08",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 97767.98,
+    "return": 0.0
+  },
+  {
+    "date": "2023-12-11",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 97767.98,
+    "return": 0.0
+  },
+  {
+    "date": "2023-12-12",
+    "trades": 2,
+    "net_ZAR": -315.69,
+    "closing_balance": 97452.29,
+    "return": -0.003228971284872614
+  },
+  {
+    "date": "2023-12-13",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 97452.29,
+    "return": 0.0
+  },
+  {
+    "date": "2023-12-14",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 97452.29,
+    "return": 0.0
+  },
+  {
+    "date": "2023-12-15",
+    "trades": 1,
+    "net_ZAR": 978.27,
+    "closing_balance": 98430.56,
+    "return": 0.010038450610036973
+  },
+  {
+    "date": "2023-12-18",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98430.56,
+    "return": 0.0
+  },
+  {
+    "date": "2023-12-19",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98430.56,
+    "return": 0.0
+  },
+  {
+    "date": "2023-12-20",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98430.56,
+    "return": 0.0
+  },
+  {
+    "date": "2023-12-21",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98430.56,
+    "return": 0.0
+  },
+  {
+    "date": "2023-12-22",
+    "trades": 1,
+    "net_ZAR": 61.15,
+    "closing_balance": 98491.71,
+    "return": 0.0006212501483279177
+  },
+  {
+    "date": "2023-12-25",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98491.71,
+    "return": 0.0
+  },
+  {
+    "date": "2023-12-26",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98491.71,
+    "return": 0.0
+  },
+  {
+    "date": "2023-12-27",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98491.71,
+    "return": 0.0
+  },
+  {
+    "date": "2023-12-28",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98491.71,
+    "return": 0.0
+  },
+  {
+    "date": "2023-12-29",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98491.71,
+    "return": 0.0
+  },
+  {
+    "date": "2024-01-01",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98491.71,
+    "return": 0.0
+  },
+  {
+    "date": "2024-01-02",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98491.71,
+    "return": 0.0
+  },
+  {
+    "date": "2024-01-03",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98491.71,
+    "return": 0.0
+  },
+  {
+    "date": "2024-01-04",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98491.71,
+    "return": 0.0
+  },
+  {
+    "date": "2024-01-05",
+    "trades": 1,
+    "net_ZAR": 413.86,
+    "closing_balance": 98905.57,
+    "return": 0.00420197801419023
+  },
+  {
+    "date": "2024-01-08",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98905.57,
+    "return": 0.0
+  },
+  {
+    "date": "2024-01-09",
+    "trades": 1,
+    "net_ZAR": 988.29,
+    "closing_balance": 99893.86,
+    "return": 0.009992258272208532
+  },
+  {
+    "date": "2024-01-10",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99893.86,
+    "return": 0.0
+  },
+  {
+    "date": "2024-01-11",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99893.86,
+    "return": 0.0
+  },
+  {
+    "date": "2024-01-12",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99893.86,
+    "return": 0.0
+  },
+  {
+    "date": "2024-01-15",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99893.86,
+    "return": 0.0
+  },
+  {
+    "date": "2024-01-16",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99893.86,
+    "return": 0.0
+  },
+  {
+    "date": "2024-01-17",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99893.86,
+    "return": 0.0
+  },
+  {
+    "date": "2024-01-18",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99893.86,
+    "return": 0.0
+  },
+  {
+    "date": "2024-01-19",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99893.86,
+    "return": 0.0
+  },
+  {
+    "date": "2024-01-22",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99893.86,
+    "return": 0.0
+  },
+  {
+    "date": "2024-01-23",
+    "trades": 1,
+    "net_ZAR": 523.13,
+    "closing_balance": 100416.99,
+    "return": 0.00523685840150736
+  },
+  {
+    "date": "2024-01-24",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100416.99,
+    "return": 0.0
+  },
+  {
+    "date": "2024-01-25",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100416.99,
+    "return": 0.0
+  },
+  {
+    "date": "2024-01-26",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100416.99,
+    "return": 0.0
+  },
+  {
+    "date": "2024-01-29",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100416.99,
+    "return": 0.0
+  },
+  {
+    "date": "2024-01-30",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 100416.99,
+    "return": 0.0
+  },
+  {
+    "date": "2024-01-31",
+    "trades": 2,
+    "net_ZAR": -1007.58,
+    "closing_balance": 99409.41,
+    "return": -0.010033959392728263
+  },
+  {
+    "date": "2024-02-01",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99409.41,
+    "return": 0.0
+  },
+  {
+    "date": "2024-02-02",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99409.41,
+    "return": 0.0
+  },
+  {
+    "date": "2024-02-05",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99409.41,
+    "return": 0.0
+  },
+  {
+    "date": "2024-02-06",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99409.41,
+    "return": 0.0
+  },
+  {
+    "date": "2024-02-07",
+    "trades": 1,
+    "net_ZAR": 434.09,
+    "closing_balance": 99843.5,
+    "return": 0.004366689229923002
+  },
+  {
+    "date": "2024-02-08",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99843.5,
+    "return": 0.0
+  },
+  {
+    "date": "2024-02-09",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99843.5,
+    "return": 0.0
+  },
+  {
+    "date": "2024-02-12",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99843.5,
+    "return": 0.0
+  },
+  {
+    "date": "2024-02-13",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99843.5,
+    "return": 0.0
+  },
+  {
+    "date": "2024-02-14",
+    "trades": 1,
+    "net_ZAR": -495.29,
+    "closing_balance": 99348.21,
+    "return": -0.0049606634382809095
+  },
+  {
+    "date": "2024-02-15",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99348.21,
+    "return": 0.0
+  },
+  {
+    "date": "2024-02-16",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99348.21,
+    "return": 0.0
+  },
+  {
+    "date": "2024-02-19",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99348.21,
+    "return": 0.0
+  },
+  {
+    "date": "2024-02-20",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99348.21,
+    "return": 0.0
+  },
+  {
+    "date": "2024-02-21",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99348.21,
+    "return": 0.0
+  },
+  {
+    "date": "2024-02-22",
+    "trades": 1,
+    "net_ZAR": 286.11,
+    "closing_balance": 99634.32,
+    "return": 0.0028798707092961215
+  },
+  {
+    "date": "2024-02-23",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99634.32,
+    "return": 0.0
+  },
+  {
+    "date": "2024-02-26",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99634.32,
+    "return": 0.0
+  },
+  {
+    "date": "2024-02-27",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99634.32,
+    "return": 0.0
+  },
+  {
+    "date": "2024-02-28",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99634.32,
+    "return": 0.0
+  },
+  {
+    "date": "2024-02-29",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99634.32,
+    "return": 0.0
+  },
+  {
+    "date": "2024-03-01",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99634.32,
+    "return": 0.0
+  },
+  {
+    "date": "2024-03-04",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99634.32,
+    "return": 0.0
+  },
+  {
+    "date": "2024-03-05",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99634.32,
+    "return": 0.0
+  },
+  {
+    "date": "2024-03-06",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99634.32,
+    "return": 0.0
+  },
+  {
+    "date": "2024-03-07",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99634.32,
+    "return": 0.0
+  },
+  {
+    "date": "2024-03-08",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99634.32,
+    "return": 0.0
+  },
+  {
+    "date": "2024-03-11",
+    "trades": 1,
+    "net_ZAR": -69.46,
+    "closing_balance": 99564.86,
+    "return": -0.0006971493356907539
+  },
+  {
+    "date": "2024-03-12",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99564.86,
+    "return": 0.0
+  },
+  {
+    "date": "2024-03-13",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99564.86,
+    "return": 0.0
+  },
+  {
+    "date": "2024-03-14",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99564.86,
+    "return": 0.0
+  },
+  {
+    "date": "2024-03-15",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99564.86,
+    "return": 0.0
+  },
+  {
+    "date": "2024-03-18",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99564.86,
+    "return": 0.0
+  },
+  {
+    "date": "2024-03-19",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99564.86,
+    "return": 0.0
+  },
+  {
+    "date": "2024-03-20",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99564.86,
+    "return": 0.0
+  },
+  {
+    "date": "2024-03-21",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99564.86,
+    "return": 0.0
+  },
+  {
+    "date": "2024-03-22",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99564.86,
+    "return": 0.0
+  },
+  {
+    "date": "2024-03-25",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99564.86,
+    "return": 0.0
+  },
+  {
+    "date": "2024-03-26",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99564.86,
+    "return": 0.0
+  },
+  {
+    "date": "2024-03-27",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99564.86,
+    "return": 0.0
+  },
+  {
+    "date": "2024-03-28",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99564.86,
+    "return": 0.0
+  },
+  {
+    "date": "2024-03-29",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99564.86,
+    "return": 0.0
+  },
+  {
+    "date": "2024-04-01",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99564.86,
+    "return": 0.0
+  },
+  {
+    "date": "2024-04-02",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99564.86,
+    "return": 0.0
+  },
+  {
+    "date": "2024-04-03",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99564.86,
+    "return": 0.0
+  },
+  {
+    "date": "2024-04-04",
+    "trades": 1,
+    "net_ZAR": -502.94,
+    "closing_balance": 99061.92,
+    "return": -0.005051380577444693
+  },
+  {
+    "date": "2024-04-05",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99061.92,
+    "return": 0.0
+  },
+  {
+    "date": "2024-04-08",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99061.92,
+    "return": 0.0
+  },
+  {
+    "date": "2024-04-09",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99061.92,
+    "return": 0.0
+  },
+  {
+    "date": "2024-04-10",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99061.92,
+    "return": 0.0
+  },
+  {
+    "date": "2024-04-11",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99061.92,
+    "return": 0.0
+  },
+  {
+    "date": "2024-04-12",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99061.92,
+    "return": 0.0
+  },
+  {
+    "date": "2024-04-15",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99061.92,
+    "return": 0.0
+  },
+  {
+    "date": "2024-04-16",
+    "trades": 1,
+    "net_ZAR": 150.29,
+    "closing_balance": 99212.21,
+    "return": 0.0015171319110309995
+  },
+  {
+    "date": "2024-04-17",
+    "trades": 2,
+    "net_ZAR": -423.66,
+    "closing_balance": 98788.55,
+    "return": -0.004270240527854384
+  },
+  {
+    "date": "2024-04-18",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98788.55,
+    "return": 0.0
+  },
+  {
+    "date": "2024-04-19",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98788.55,
+    "return": 0.0
+  },
+  {
+    "date": "2024-04-22",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98788.55,
+    "return": 0.0
+  },
+  {
+    "date": "2024-04-23",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98788.55,
+    "return": 0.0
+  },
+  {
+    "date": "2024-04-24",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98788.55,
+    "return": 0.0
+  },
+  {
+    "date": "2024-04-25",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98788.55,
+    "return": 0.0
+  },
+  {
+    "date": "2024-04-26",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98788.55,
+    "return": 0.0
+  },
+  {
+    "date": "2024-04-29",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98788.55,
+    "return": 0.0
+  },
+  {
+    "date": "2024-04-30",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98788.55,
+    "return": 0.0
+  },
+  {
+    "date": "2024-05-01",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98788.55,
+    "return": 0.0
+  },
+  {
+    "date": "2024-05-02",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98788.55,
+    "return": 0.0
+  },
+  {
+    "date": "2024-05-03",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98788.55,
+    "return": 0.0
+  },
+  {
+    "date": "2024-05-06",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98788.55,
+    "return": 0.0
+  },
+  {
+    "date": "2024-05-07",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98788.55,
+    "return": 0.0
+  },
+  {
+    "date": "2024-05-08",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98788.55,
+    "return": 0.0
+  },
+  {
+    "date": "2024-05-09",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98788.55,
+    "return": 0.0
+  },
+  {
+    "date": "2024-05-10",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98788.55,
+    "return": 0.0
+  },
+  {
+    "date": "2024-05-13",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 98788.55,
+    "return": 0.0
+  },
+  {
+    "date": "2024-05-14",
+    "trades": 1,
+    "net_ZAR": 986.49,
+    "closing_balance": 99775.04,
+    "return": 0.009985873868985829
+  },
+  {
+    "date": "2024-05-15",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99775.04,
+    "return": 0.0
+  },
+  {
+    "date": "2024-05-16",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99775.04,
+    "return": 0.0
+  },
+  {
+    "date": "2024-05-17",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99775.04,
+    "return": 0.0
+  },
+  {
+    "date": "2024-05-20",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99775.04,
+    "return": 0.0
+  },
+  {
+    "date": "2024-05-21",
+    "trades": 1,
+    "net_ZAR": -20.26,
+    "closing_balance": 99754.78,
+    "return": -0.00020305679656956293
+  },
+  {
+    "date": "2024-05-22",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99754.78,
+    "return": 0.0
+  },
+  {
+    "date": "2024-05-23",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99754.78,
+    "return": 0.0
+  },
+  {
+    "date": "2024-05-24",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99754.78,
+    "return": 0.0
+  },
+  {
+    "date": "2024-05-27",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99754.78,
+    "return": 0.0
+  },
+  {
+    "date": "2024-05-28",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99754.78,
+    "return": 0.0
+  },
+  {
+    "date": "2024-05-29",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99754.78,
+    "return": 0.0
+  },
+  {
+    "date": "2024-05-30",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99754.78,
+    "return": 0.0
+  },
+  {
+    "date": "2024-05-31",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99754.78,
+    "return": 0.0
+  },
+  {
+    "date": "2024-06-03",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99754.78,
+    "return": 0.0
+  },
+  {
+    "date": "2024-06-04",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99754.78,
+    "return": 0.0
+  },
+  {
+    "date": "2024-06-05",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 99754.78,
+    "return": 0.0
+  },
+  {
+    "date": "2024-06-06",
+    "trades": 2,
+    "net_ZAR": 1483.18,
+    "closing_balance": 101237.96,
+    "return": 0.014868259947042137
+  },
+  {
+    "date": "2024-06-07",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101237.96,
+    "return": 0.0
+  },
+  {
+    "date": "2024-06-10",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101237.96,
+    "return": 0.0
+  },
+  {
+    "date": "2024-06-11",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101237.96,
+    "return": 0.0
+  },
+  {
+    "date": "2024-06-12",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101237.96,
+    "return": 0.0
+  },
+  {
+    "date": "2024-06-13",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101237.96,
+    "return": 0.0
+  },
+  {
+    "date": "2024-06-14",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101237.96,
+    "return": 0.0
+  },
+  {
+    "date": "2024-06-17",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101237.96,
+    "return": 0.0
+  },
+  {
+    "date": "2024-06-18",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101237.96,
+    "return": 0.0
+  },
+  {
+    "date": "2024-06-19",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101237.96,
+    "return": 0.0
+  },
+  {
+    "date": "2024-06-20",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101237.96,
+    "return": 0.0
+  },
+  {
+    "date": "2024-06-21",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101237.96,
+    "return": 0.0
+  },
+  {
+    "date": "2024-06-24",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101237.96,
+    "return": 0.0
+  },
+  {
+    "date": "2024-06-25",
+    "trades": 1,
+    "net_ZAR": 556.29,
+    "closing_balance": 101794.25,
+    "return": 0.005494875637557296
+  },
+  {
+    "date": "2024-06-26",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101794.25,
+    "return": 0.0
+  },
+  {
+    "date": "2024-06-27",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101794.25,
+    "return": 0.0
+  },
+  {
+    "date": "2024-06-28",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101794.25,
+    "return": 0.0
+  },
+  {
+    "date": "2024-07-01",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101794.25,
+    "return": 0.0
+  },
+  {
+    "date": "2024-07-02",
+    "trades": 1,
+    "net_ZAR": -199.33,
+    "closing_balance": 101594.92,
+    "return": -0.001958165613480133
+  },
+  {
+    "date": "2024-07-03",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101594.92,
+    "return": 0.0
+  },
+  {
+    "date": "2024-07-04",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101594.92,
+    "return": 0.0
+  },
+  {
+    "date": "2024-07-05",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101594.92,
+    "return": 0.0
+  },
+  {
+    "date": "2024-07-08",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101594.92,
+    "return": 0.0
+  },
+  {
+    "date": "2024-07-09",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101594.92,
+    "return": 0.0
+  },
+  {
+    "date": "2024-07-10",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101594.92,
+    "return": 0.0
+  },
+  {
+    "date": "2024-07-11",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101594.92,
+    "return": 0.0
+  },
+  {
+    "date": "2024-07-12",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101594.92,
+    "return": 0.0
+  },
+  {
+    "date": "2024-07-15",
+    "trades": 1,
+    "net_ZAR": -57.26,
+    "closing_balance": 101537.66,
+    "return": -0.0005636108577082397
+  },
+  {
+    "date": "2024-07-16",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101537.66,
+    "return": 0.0
+  },
+  {
+    "date": "2024-07-17",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101537.66,
+    "return": 0.0
+  },
+  {
+    "date": "2024-07-18",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101537.66,
+    "return": 0.0
+  },
+  {
+    "date": "2024-07-19",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101537.66,
+    "return": 0.0
+  },
+  {
+    "date": "2024-07-22",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101537.66,
+    "return": 0.0
+  },
+  {
+    "date": "2024-07-23",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101537.66,
+    "return": 0.0
+  },
+  {
+    "date": "2024-07-24",
+    "trades": 1,
+    "net_ZAR": 451.9,
+    "closing_balance": 101989.56,
+    "return": 0.0044505654355241194
+  },
+  {
+    "date": "2024-07-25",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101989.56,
+    "return": 0.0
+  },
+  {
+    "date": "2024-07-26",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101989.56,
+    "return": 0.0
+  },
+  {
+    "date": "2024-07-29",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101989.56,
+    "return": 0.0
+  },
+  {
+    "date": "2024-07-30",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101989.56,
+    "return": 0.0
+  },
+  {
+    "date": "2024-07-31",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101989.56,
+    "return": 0.0
+  },
+  {
+    "date": "2024-08-01",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101989.56,
+    "return": 0.0
+  },
+  {
+    "date": "2024-08-02",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 101989.56,
+    "return": 0.0
+  },
+  {
+    "date": "2024-08-05",
+    "trades": 1,
+    "net_ZAR": 292.49,
+    "closing_balance": 102282.05,
+    "return": 0.0028678425517278438
+  },
+  {
+    "date": "2024-08-06",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 102282.05,
+    "return": 0.0
+  },
+  {
+    "date": "2024-08-07",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 102282.05,
+    "return": 0.0
+  },
+  {
+    "date": "2024-08-08",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 102282.05,
+    "return": 0.0
+  },
+  {
+    "date": "2024-08-09",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 102282.05,
+    "return": 0.0
+  },
+  {
+    "date": "2024-08-12",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 102282.05,
+    "return": 0.0
+  },
+  {
+    "date": "2024-08-13",
+    "trades": 1,
+    "net_ZAR": -209.44,
+    "closing_balance": 102072.61,
+    "return": -0.0020476711211791314
+  },
+  {
+    "date": "2024-08-14",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 102072.61,
+    "return": 0.0
+  },
+  {
+    "date": "2024-08-15",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 102072.61,
+    "return": 0.0
+  },
+  {
+    "date": "2024-08-16",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 102072.61,
+    "return": 0.0
+  },
+  {
+    "date": "2024-08-19",
+    "trades": 1,
+    "net_ZAR": 948.16,
+    "closing_balance": 103020.77,
+    "return": 0.00928907372898567
+  },
+  {
+    "date": "2024-08-20",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 103020.77,
+    "return": 0.0
+  },
+  {
+    "date": "2024-08-21",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 103020.77,
+    "return": 0.0
+  },
+  {
+    "date": "2024-08-22",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 103020.77,
+    "return": 0.0
+  },
+  {
+    "date": "2024-08-23",
+    "trades": 1,
+    "net_ZAR": 284.03,
+    "closing_balance": 103304.8,
+    "return": 0.0027570168617454516
+  },
+  {
+    "date": "2024-08-26",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 103304.8,
+    "return": 0.0
+  },
+  {
+    "date": "2024-08-27",
+    "trades": 1,
+    "net_ZAR": 622.02,
+    "closing_balance": 103926.82,
+    "return": 0.00602121101826827
+  },
+  {
+    "date": "2024-08-28",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 103926.82,
+    "return": 0.0
+  },
+  {
+    "date": "2024-08-29",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 103926.82,
+    "return": 0.0
+  },
+  {
+    "date": "2024-08-30",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 103926.82,
+    "return": 0.0
+  },
+  {
+    "date": "2024-09-02",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 103926.82,
+    "return": 0.0
+  },
+  {
+    "date": "2024-09-03",
+    "trades": 2,
+    "net_ZAR": 319.86,
+    "closing_balance": 104246.68,
+    "return": 0.0030777425884867832
+  },
+  {
+    "date": "2024-09-04",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 104246.68,
+    "return": 0.0
+  },
+  {
+    "date": "2024-09-05",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 104246.68,
+    "return": 0.0
+  },
+  {
+    "date": "2024-09-06",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 104246.68,
+    "return": 0.0
+  },
+  {
+    "date": "2024-09-09",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 104246.68,
+    "return": 0.0
+  },
+  {
+    "date": "2024-09-10",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 104246.68,
+    "return": 0.0
+  },
+  {
+    "date": "2024-09-11",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 104246.68,
+    "return": 0.0
+  },
+  {
+    "date": "2024-09-12",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 104246.68,
+    "return": 0.0
+  },
+  {
+    "date": "2024-09-13",
+    "trades": 1,
+    "net_ZAR": -67.49,
+    "closing_balance": 104179.19,
+    "return": -0.0006474067087795985
+  },
+  {
+    "date": "2024-09-16",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 104179.19,
+    "return": 0.0
+  },
+  {
+    "date": "2024-09-17",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 104179.19,
+    "return": 0.0
+  },
+  {
+    "date": "2024-09-18",
+    "trades": 1,
+    "net_ZAR": 1101.18,
+    "closing_balance": 105280.37,
+    "return": 0.010570057225440129
+  },
+  {
+    "date": "2024-09-19",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 105280.37,
+    "return": 0.0
+  },
+  {
+    "date": "2024-09-20",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 105280.37,
+    "return": 0.0
+  },
+  {
+    "date": "2024-09-23",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 105280.37,
+    "return": 0.0
+  },
+  {
+    "date": "2024-09-24",
+    "trades": 1,
+    "net_ZAR": -337.51,
+    "closing_balance": 104942.86,
+    "return": -0.0032058208002118532
+  },
+  {
+    "date": "2024-09-25",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 104942.86,
+    "return": 0.0
+  },
+  {
+    "date": "2024-09-26",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 104942.86,
+    "return": 0.0
+  },
+  {
+    "date": "2024-09-27",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 104942.86,
+    "return": 0.0
+  },
+  {
+    "date": "2024-09-30",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 104942.86,
+    "return": 0.0
+  },
+  {
+    "date": "2024-10-01",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 104942.86,
+    "return": 0.0
+  },
+  {
+    "date": "2024-10-02",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 104942.86,
+    "return": 0.0
+  },
+  {
+    "date": "2024-10-03",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 104942.86,
+    "return": 0.0
+  },
+  {
+    "date": "2024-10-04",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 104942.86,
+    "return": 0.0
+  },
+  {
+    "date": "2024-10-07",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 104942.86,
+    "return": 0.0
+  },
+  {
+    "date": "2024-10-08",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 104942.86,
+    "return": 0.0
+  },
+  {
+    "date": "2024-10-09",
+    "trades": 1,
+    "net_ZAR": 343.83,
+    "closing_balance": 105286.69,
+    "return": 0.0032763543894267794
+  },
+  {
+    "date": "2024-10-10",
+    "trades": 2,
+    "net_ZAR": 988.31,
+    "closing_balance": 106275.0,
+    "return": 0.009386846523525432
+  },
+  {
+    "date": "2024-10-11",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 106275.0,
+    "return": 0.0
+  },
+  {
+    "date": "2024-10-14",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 106275.0,
+    "return": 0.0
+  },
+  {
+    "date": "2024-10-15",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 106275.0,
+    "return": 0.0
+  },
+  {
+    "date": "2024-10-16",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 106275.0,
+    "return": 0.0
+  },
+  {
+    "date": "2024-10-17",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 106275.0,
+    "return": 0.0
+  },
+  {
+    "date": "2024-10-18",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 106275.0,
+    "return": 0.0
+  },
+  {
+    "date": "2024-10-21",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 106275.0,
+    "return": 0.0
+  },
+  {
+    "date": "2024-10-22",
+    "trades": 1,
+    "net_ZAR": 135.85,
+    "closing_balance": 106410.85,
+    "return": 0.0012782874617737004
+  },
+  {
+    "date": "2024-10-23",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 106410.85,
+    "return": 0.0
+  },
+  {
+    "date": "2024-10-24",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 106410.85,
+    "return": 0.0
+  },
+  {
+    "date": "2024-10-25",
+    "trades": 1,
+    "net_ZAR": 378.14,
+    "closing_balance": 106788.99,
+    "return": 0.0035535849962668275
+  },
+  {
+    "date": "2024-10-28",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 106788.99,
+    "return": 0.0
+  },
+  {
+    "date": "2024-10-29",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 106788.99,
+    "return": 0.0
+  },
+  {
+    "date": "2024-10-30",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 106788.99,
+    "return": 0.0
+  },
+  {
+    "date": "2024-10-31",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 106788.99,
+    "return": 0.0
+  },
+  {
+    "date": "2024-11-01",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 106788.99,
+    "return": 0.0
+  },
+  {
+    "date": "2024-11-04",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 106788.99,
+    "return": 0.0
+  },
+  {
+    "date": "2024-11-05",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 106788.99,
+    "return": 0.0
+  },
+  {
+    "date": "2024-11-06",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 106788.99,
+    "return": 0.0
+  },
+  {
+    "date": "2024-11-07",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 106788.99,
+    "return": 0.0
+  },
+  {
+    "date": "2024-11-08",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 106788.99,
+    "return": 0.0
+  },
+  {
+    "date": "2024-11-11",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 106788.99,
+    "return": 0.0
+  },
+  {
+    "date": "2024-11-12",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 106788.99,
+    "return": 0.0
+  },
+  {
+    "date": "2024-11-13",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 106788.99,
+    "return": 0.0
+  },
+  {
+    "date": "2024-11-14",
+    "trades": 3,
+    "net_ZAR": -586.26,
+    "closing_balance": 106202.73,
+    "return": -0.005489891795024936
+  },
+  {
+    "date": "2024-11-15",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 106202.73,
+    "return": 0.0
+  },
+  {
+    "date": "2024-11-18",
+    "trades": 2,
+    "net_ZAR": 527.27,
+    "closing_balance": 106730.0,
+    "return": 0.004964749964525394
+  },
+  {
+    "date": "2024-11-19",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 106730.0,
+    "return": 0.0
+  },
+  {
+    "date": "2024-11-20",
+    "trades": 1,
+    "net_ZAR": -538.18,
+    "closing_balance": 106191.82,
+    "return": -0.005042443549142696
+  },
+  {
+    "date": "2024-11-21",
+    "trades": 1,
+    "net_ZAR": 24.5,
+    "closing_balance": 106216.32,
+    "return": 0.00023071456916361357
+  },
+  {
+    "date": "2024-11-22",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 106216.32,
+    "return": 0.0
+  },
+  {
+    "date": "2024-11-25",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 106216.32,
+    "return": 0.0
+  },
+  {
+    "date": "2024-11-26",
+    "trades": 2,
+    "net_ZAR": -1058.29,
+    "closing_balance": 105158.03,
+    "return": -0.009963534793899845
+  },
+  {
+    "date": "2024-11-27",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 105158.03,
+    "return": 0.0
+  },
+  {
+    "date": "2024-11-28",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 105158.03,
+    "return": 0.0
+  },
+  {
+    "date": "2024-11-29",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 105158.03,
+    "return": 0.0
+  },
+  {
+    "date": "2024-12-02",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 105158.03,
+    "return": 0.0
+  },
+  {
+    "date": "2024-12-03",
+    "trades": 1,
+    "net_ZAR": 1069.43,
+    "closing_balance": 106227.46,
+    "return": 0.010169741673555506
+  },
+  {
+    "date": "2024-12-04",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 106227.46,
+    "return": 0.0
+  },
+  {
+    "date": "2024-12-05",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 106227.46,
+    "return": 0.0
+  },
+  {
+    "date": "2024-12-06",
+    "trades": 1,
+    "net_ZAR": -528.05,
+    "closing_balance": 105699.41,
+    "return": -0.004970936893341891
+  },
+  {
+    "date": "2024-12-09",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 105699.41,
+    "return": 0.0
+  },
+  {
+    "date": "2024-12-10",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 105699.41,
+    "return": 0.0
+  },
+  {
+    "date": "2024-12-11",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 105699.41,
+    "return": 0.0
+  },
+  {
+    "date": "2024-12-12",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 105699.41,
+    "return": 0.0
+  },
+  {
+    "date": "2024-12-13",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 105699.41,
+    "return": 0.0
+  },
+  {
+    "date": "2024-12-16",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 105699.41,
+    "return": 0.0
+  },
+  {
+    "date": "2024-12-17",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 105699.41,
+    "return": 0.0
+  },
+  {
+    "date": "2024-12-18",
+    "trades": 2,
+    "net_ZAR": 523.39,
+    "closing_balance": 106222.8,
+    "return": 0.004951683268619948
+  },
+  {
+    "date": "2024-12-19",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 106222.8,
+    "return": 0.0
+  },
+  {
+    "date": "2024-12-20",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 106222.8,
+    "return": 0.0
+  },
+  {
+    "date": "2024-12-23",
+    "trades": 1,
+    "net_ZAR": -69.52,
+    "closing_balance": 106153.28,
+    "return": -0.000654473427550394
+  },
+  {
+    "date": "2024-12-24",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 106153.28,
+    "return": 0.0
+  },
+  {
+    "date": "2024-12-25",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 106153.28,
+    "return": 0.0
+  },
+  {
+    "date": "2024-12-26",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 106153.28,
+    "return": 0.0
+  },
+  {
+    "date": "2024-12-27",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 106153.28,
+    "return": 0.0
+  },
+  {
+    "date": "2024-12-30",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 106153.28,
+    "return": 0.0
+  },
+  {
+    "date": "2024-12-31",
+    "trades": 0,
+    "net_ZAR": 0.0,
+    "closing_balance": 106153.28,
+    "return": 0.0
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "study_id": "A0_ENTRY_EDGE_2023_2024_V1",
+  "primary_horizon": "2h",
+  "secondary_horizons": [
+    "1h",
+    "4h",
+    "EOD"
+  ],
+  "data_start_utc": "2023-01-01T00:00:00Z",
+  "data_end_exclusive_utc": "2025-01-01T00:00:00Z",
+  "warmup": "Within 2023 only; common H4/H1/M15 origin with a prior in-window M15 close; unchanged native 250-predecessor warmup",
+  "analytics": "Byte-identical frozen baseline native modules; strict alignment; candidate selection/version checks unchanged",
+  "portfolio": "None; export analytical pre-execution candidates without fill-dependent lineage locks; label this distinction, recover recorded rejections separately",
+  "grid": "Every warm, calendar-eligible M15 close with strict bullish or bearish H4/H1 alignment; preserve rows with no candidate and unavailable quotes",
+  "quote": "Earliest valid post-confirmation tick strictly greater than close time, <=60 seconds later, calendar eligible; equal-time ambiguity flagged. No spread/risk rejection applied to event inclusion.",
+  "horizon_origin": "Actual research entry quote timestamp; 1h/2h/4h must fit fully before predefined mandatory EOD. EOD uses its predetermined deadline.",
+  "exit_quote": "Last valid quote at or before endpoint, maximum age 5000ms (existing A0 freshness); missing/stale endpoints flagged, not filled from future prices",
+  "returns": "direction*(exit_mid-entry_mid)/confirmation_ATR; net long=(exit_bid-entry_ask)/ATR; net short=(entry_bid-exit_ask)/ATR; spread-only, no fabricated commissions/slippage",
+  "features": "Immutable signal-opening zone snapshot, including prior completed visits (excludes signal candle). Age explicitly labelled snapshot age in H1 bars.",
+  "exclusions": "No SL/TP/management; no matched controls; no optimization; no 2025-2026 price requests",
+  "coverage": "Existing sparse caches plus bounded read-only MT5 history within development dates; gaps reported; no inferred future calendar decisions",
+  "verification": "Native normalization, unique symbol-close IDs, as-of scheduled closed bars, one truncated causal replay prefix equality, return arithmetic and chronological boundary checks"
+}

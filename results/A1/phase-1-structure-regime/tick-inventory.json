@@ -1,0 +1,1388 @@
+[
+  {
+    "pair": "EURUSD",
+    "month": "202303",
+    "sha256": "1b29153f715183a950dbe93fe705743350d6f9bc977f695cee830d19d50c08a5",
+    "server_start": 1677664800,
+    "server_end": 1680305401,
+    "records": 2673206,
+    "invalid": 0
+  },
+  {
+    "pair": "EURUSD",
+    "month": "202304",
+    "sha256": "c3e7cd3fb4b826b44e1b1460ea4f943e41e4083235686419625a701d29734d56",
+    "server_start": 1680516000,
+    "server_end": 1682724601,
+    "records": 1352290,
+    "invalid": 0
+  },
+  {
+    "pair": "EURUSD",
+    "month": "202305",
+    "sha256": "e7093c5535dccaa3baa21ae820c98b45c3592091d7cbefab13b90e154121a332",
+    "server_start": 1683626400,
+    "server_end": 1685576701,
+    "records": 1162293,
+    "invalid": 0
+  },
+  {
+    "pair": "EURUSD",
+    "month": "202306",
+    "sha256": "7c525c373a28b25bae7207b0b4b8acbafc410e77f540a9839f784756334370b6",
+    "server_start": 1685613600,
+    "server_end": 1688082301,
+    "records": 1456477,
+    "invalid": 0
+  },
+  {
+    "pair": "EURUSD",
+    "month": "202307",
+    "sha256": "a0903f236a33daf06f43f001677fadb7ab64038f8ea7029102311809628809d2",
+    "server_start": 1688378400,
+    "server_end": 1690847101,
+    "records": 1801599,
+    "invalid": 0
+  },
+  {
+    "pair": "EURUSD",
+    "month": "202308",
+    "sha256": "a884ce3fc8ea8f0991cc5eb54fa943f774ff4b3928c29a3b7ac910ae44e1fb8b",
+    "server_start": 1690970400,
+    "server_end": 1693525501,
+    "records": 1892126,
+    "invalid": 0
+  },
+  {
+    "pair": "EURUSD",
+    "month": "202309",
+    "sha256": "d52d78e839e5a73163052590fb84cdacdae7bdbf6d0316a079388baf73c37c33",
+    "server_start": 1693562400,
+    "server_end": 1696030201,
+    "records": 1665193,
+    "invalid": 0
+  },
+  {
+    "pair": "EURUSD",
+    "month": "202310",
+    "sha256": "5a6fd36f6b76c9e9bbdc2f9a4ad66a1f3ad977c78b1fab254dbcf83d4e4456f9",
+    "server_start": 1696240800,
+    "server_end": 1698792301,
+    "records": 2287083,
+    "invalid": 0
+  },
+  {
+    "pair": "EURUSD",
+    "month": "202311",
+    "sha256": "a078f410a8d92d1997531fe8abb094424ce9418078879c13f4fe906d6500b50e",
+    "server_start": 1698832800,
+    "server_end": 1701387901,
+    "records": 2205117,
+    "invalid": 0
+  },
+  {
+    "pair": "EURUSD",
+    "month": "202312",
+    "sha256": "5b42ec0af1e24a818908e93404fad0334c4ec258616fad3a06cf354d84e4cfa3",
+    "server_start": 1701424800,
+    "server_end": 1703287801,
+    "records": 1978508,
+    "invalid": 0
+  },
+  {
+    "pair": "EURUSD",
+    "month": "202401",
+    "sha256": "e72ee923191eff4e9245d59c86f5d5f3ecc6ceb2b5da63f70fc09c45cc095d02",
+    "server_start": 1704362400,
+    "server_end": 1706744701,
+    "records": 2423553,
+    "invalid": 0
+  },
+  {
+    "pair": "EURUSD",
+    "month": "202402",
+    "sha256": "20be536ce2b841e7d4273af982cfab880381f61589e1f7efc91706f2dd849e02",
+    "server_start": 1706781600,
+    "server_end": 1709250301,
+    "records": 2327116,
+    "invalid": 0
+  },
+  {
+    "pair": "EURUSD",
+    "month": "202403",
+    "sha256": "f83139216e1adbcb13c640eb39c3337cf3380d83a4c022c444727670be048e89",
+    "server_start": 1709287200,
+    "server_end": 1711665901,
+    "records": 2058283,
+    "invalid": 0
+  },
+  {
+    "pair": "EURUSD",
+    "month": "202404",
+    "sha256": "a3398bcaabe9179c1e7225f9acc78366cd569ff39589982afe0d67a543e84704",
+    "server_start": 1712052000,
+    "server_end": 1714174201,
+    "records": 2020666,
+    "invalid": 0
+  },
+  {
+    "pair": "EURUSD",
+    "month": "202405",
+    "sha256": "680dc930a1bc50d0760191502777ca68669aa4242e831559a9ac831896fbe5b9",
+    "server_start": 1715076000,
+    "server_end": 1717198201,
+    "records": 1348590,
+    "invalid": 0
+  },
+  {
+    "pair": "EURUSD",
+    "month": "202406",
+    "sha256": "d38451d1c82bea27e8d327a70f02cf63193e43b62aa2cb0d1748cbd1b2283358",
+    "server_start": 1717408800,
+    "server_end": 1719617401,
+    "records": 1658126,
+    "invalid": 0
+  },
+  {
+    "pair": "EURUSD",
+    "month": "202407",
+    "sha256": "c30e8433121b3cffcefdcefda83cb7f55207fdc873addd3fc33462c56e9c7406",
+    "server_start": 1719914400,
+    "server_end": 1722469501,
+    "records": 2161311,
+    "invalid": 0
+  },
+  {
+    "pair": "EURUSD",
+    "month": "202408",
+    "sha256": "e0707ed4e21378f29efc579b106b8a1e1e92a16e3a17bcf174bd20aed88ef7b6",
+    "server_start": 1722592800,
+    "server_end": 1725060601,
+    "records": 2322733,
+    "invalid": 0
+  },
+  {
+    "pair": "EURUSD",
+    "month": "202409",
+    "sha256": "0ff5ba93b606fc0aa9d874a4afe3985ea97bf47cfddae9d54cf6ab131ac7787d",
+    "server_start": 1725357600,
+    "server_end": 1727739901,
+    "records": 2077184,
+    "invalid": 0
+  },
+  {
+    "pair": "EURUSD",
+    "month": "202410",
+    "sha256": "ac39f93251288634d365b5e6be6ebc01798c400976be91ef14f0cc5de634ccda",
+    "server_start": 1727776800,
+    "server_end": 1730414701,
+    "records": 2275452,
+    "invalid": 0
+  },
+  {
+    "pair": "EURUSD",
+    "month": "202411",
+    "sha256": "03c4d895a2b60bf2b59e229b80bce0661dfa9e40cb146b79d21fc0a54b060330",
+    "server_start": 1730455200,
+    "server_end": 1732751101,
+    "records": 2540221,
+    "invalid": 0
+  },
+  {
+    "pair": "EURUSD",
+    "month": "202412",
+    "sha256": "4ab83e6e6ab9ef0716c004c1972ef24728bfafe21b61cb9c911869f276723a88",
+    "server_start": 1733133600,
+    "server_end": 1734997501,
+    "records": 1962574,
+    "invalid": 0
+  },
+  {
+    "pair": "GBPUSD",
+    "month": "202303",
+    "sha256": "f6a9c6d0c3f66f11b892e15fb48fc8852e8798ee8e5a72363ec9d9eb3cc9ebf4",
+    "server_start": 1677664800,
+    "server_end": 1680305401,
+    "records": 3230498,
+    "invalid": 0
+  },
+  {
+    "pair": "GBPUSD",
+    "month": "202304",
+    "sha256": "d38d9b63062840b3640bd0185295a792117fb6bdb9b0cac3af39adf2c1e0d1eb",
+    "server_start": 1680516000,
+    "server_end": 1682724601,
+    "records": 1543279,
+    "invalid": 0
+  },
+  {
+    "pair": "GBPUSD",
+    "month": "202305",
+    "sha256": "f1aff243f8871c8b616bfb7452dfcaacee381f7c9b1561558e647e7e1acebe40",
+    "server_start": 1683626400,
+    "server_end": 1685576701,
+    "records": 1335046,
+    "invalid": 0
+  },
+  {
+    "pair": "GBPUSD",
+    "month": "202306",
+    "sha256": "02f81e9c8d0592d78104ebcf23e3c838c1db78130ab668b856932dbe58186022",
+    "server_start": 1685613600,
+    "server_end": 1688082301,
+    "records": 1930822,
+    "invalid": 0
+  },
+  {
+    "pair": "GBPUSD",
+    "month": "202307",
+    "sha256": "2ff6973a7342b339e8a487633d341963ac638befa05b57d8483f72f03c067fa9",
+    "server_start": 1688378400,
+    "server_end": 1690847101,
+    "records": 2274771,
+    "invalid": 0
+  },
+  {
+    "pair": "GBPUSD",
+    "month": "202308",
+    "sha256": "055a03f44ac45ff29cc638ddb59f017913f6e39e6983a29e0c1e48d6f50d2d3a",
+    "server_start": 1690970400,
+    "server_end": 1693525501,
+    "records": 2399776,
+    "invalid": 0
+  },
+  {
+    "pair": "GBPUSD",
+    "month": "202309",
+    "sha256": "3ef690da967ad1219ff29788e129a9d7ae0b443e149edc9bce82540da0463051",
+    "server_start": 1693562400,
+    "server_end": 1696030201,
+    "records": 2511327,
+    "invalid": 0
+  },
+  {
+    "pair": "GBPUSD",
+    "month": "202310",
+    "sha256": "66d1025c83bc6d3b52568e5d43d59290c9baa87d06a0ab301e036dde6fa9e15b",
+    "server_start": 1696240800,
+    "server_end": 1698792301,
+    "records": 2770610,
+    "invalid": 0
+  },
+  {
+    "pair": "GBPUSD",
+    "month": "202311",
+    "sha256": "9f9de1d3d8b5aa8381d8a48f8460c6609e1e29db690c9979db6b1172070d49d5",
+    "server_start": 1698832800,
+    "server_end": 1701387901,
+    "records": 2411351,
+    "invalid": 0
+  },
+  {
+    "pair": "GBPUSD",
+    "month": "202312",
+    "sha256": "db5bdbe803f63783618851345d87462b416341222a13632bcd688bb72342fb0b",
+    "server_start": 1701424800,
+    "server_end": 1703287801,
+    "records": 2117441,
+    "invalid": 0
+  },
+  {
+    "pair": "GBPUSD",
+    "month": "202401",
+    "sha256": "54b2286c427036f4185fbb7f07555f7bb648eb742962321bf025bbe766c08ad7",
+    "server_start": 1704362400,
+    "server_end": 1706744701,
+    "records": 2669577,
+    "invalid": 0
+  },
+  {
+    "pair": "GBPUSD",
+    "month": "202402",
+    "sha256": "0cc0ebace4d7f3ffaadc74dd6d66f1b84aa41393c3804dc9d6dc9a02c1f4d53a",
+    "server_start": 1706781600,
+    "server_end": 1709250301,
+    "records": 2742457,
+    "invalid": 0
+  },
+  {
+    "pair": "GBPUSD",
+    "month": "202403",
+    "sha256": "e1a463dbce1aae5b57941045c0b52b512bff27d10fcfb1d393739a75eb669205",
+    "server_start": 1709287200,
+    "server_end": 1711665901,
+    "records": 2335997,
+    "invalid": 0
+  },
+  {
+    "pair": "GBPUSD",
+    "month": "202404",
+    "sha256": "9b9d22534d44b3b572a6f1e917d36f72d1fa39d9649998f44cfe0c25a25c6973",
+    "server_start": 1712052000,
+    "server_end": 1714174201,
+    "records": 2420302,
+    "invalid": 0
+  },
+  {
+    "pair": "GBPUSD",
+    "month": "202405",
+    "sha256": "d7eacd5e21db39df4a7dca9b779f18730ad6238b6b209053843942633a53ca6a",
+    "server_start": 1715076000,
+    "server_end": 1717198201,
+    "records": 2148866,
+    "invalid": 0
+  },
+  {
+    "pair": "GBPUSD",
+    "month": "202406",
+    "sha256": "52df3effeab90c595c08759ab1c218629e205ad05de2f3c59750692e3256cd13",
+    "server_start": 1717408800,
+    "server_end": 1719617401,
+    "records": 2576643,
+    "invalid": 0
+  },
+  {
+    "pair": "GBPUSD",
+    "month": "202407",
+    "sha256": "5dc7a48c70d11cc2a25334375f234b9496cfd4389fcca0adfd237c1b9405bc01",
+    "server_start": 1719914400,
+    "server_end": 1722469501,
+    "records": 3039504,
+    "invalid": 0
+  },
+  {
+    "pair": "GBPUSD",
+    "month": "202408",
+    "sha256": "e1fd35745c8493b951acf8059d73714f6808c5eaf1e581504eeb5029e781d5c5",
+    "server_start": 1722592800,
+    "server_end": 1725060601,
+    "records": 3105741,
+    "invalid": 0
+  },
+  {
+    "pair": "GBPUSD",
+    "month": "202409",
+    "sha256": "d28c75a794127a493789406661f97a84c788c50730557cbd62ed90a6680e3d88",
+    "server_start": 1725357600,
+    "server_end": 1727739901,
+    "records": 2932897,
+    "invalid": 0
+  },
+  {
+    "pair": "GBPUSD",
+    "month": "202410",
+    "sha256": "007f7657c155b698ad5af3c9ec68e563d7010f0c7f34416128ee9ed90dbf9df0",
+    "server_start": 1727776800,
+    "server_end": 1730414701,
+    "records": 3293048,
+    "invalid": 0
+  },
+  {
+    "pair": "GBPUSD",
+    "month": "202411",
+    "sha256": "ed5fdee0d0c37351623c49600b9205fc4e5f9d9e53f412539dbaae5303d87da7",
+    "server_start": 1730455200,
+    "server_end": 1732751101,
+    "records": 2943316,
+    "invalid": 0
+  },
+  {
+    "pair": "GBPUSD",
+    "month": "202412",
+    "sha256": "bf094afacf286b3cb05601e5401f73adfd45ea4602ff8a6a4b2abdcc877e8224",
+    "server_start": 1733133600,
+    "server_end": 1734997501,
+    "records": 2096268,
+    "invalid": 0
+  },
+  {
+    "pair": "USDJPY",
+    "month": "202303",
+    "sha256": "a0081fd41e799c1be5f0eb1e2fe54c7af9346aa6415b165e76be78e16aeb5151",
+    "server_start": 1677664800,
+    "server_end": 1680305401,
+    "records": 4341062,
+    "invalid": 0
+  },
+  {
+    "pair": "USDJPY",
+    "month": "202304",
+    "sha256": "1e99cc8b9b4a8f799f5cb7ffbd705393ddbe8a8bf50c85fde41cb9b46293e50b",
+    "server_start": 1680516000,
+    "server_end": 1682724601,
+    "records": 2157013,
+    "invalid": 0
+  },
+  {
+    "pair": "USDJPY",
+    "month": "202305",
+    "sha256": "043262a8cc7a62e859d147b23ef9df53c007a92b3ea7aa3a79ef3aa61157b439",
+    "server_start": 1683626400,
+    "server_end": 1685576701,
+    "records": 2124623,
+    "invalid": 0
+  },
+  {
+    "pair": "USDJPY",
+    "month": "202306",
+    "sha256": "becb1f7ef1673fe5aad298f7e9132d0d26ddca44d24e1400454ba2493ff8a04f",
+    "server_start": 1685613600,
+    "server_end": 1688082301,
+    "records": 2744552,
+    "invalid": 0
+  },
+  {
+    "pair": "USDJPY",
+    "month": "202307",
+    "sha256": "5d35f5c6dec28513b206066c85c3f58df1c2563ee8a9ac6689927b24dbc9bd62",
+    "server_start": 1688378400,
+    "server_end": 1690847101,
+    "records": 3015087,
+    "invalid": 0
+  },
+  {
+    "pair": "USDJPY",
+    "month": "202308",
+    "sha256": "41b63ab238d6edc530ab606ee4e3bc24b0a38fd4b34cebc81983c62ad226b34b",
+    "server_start": 1690970400,
+    "server_end": 1693525501,
+    "records": 3174498,
+    "invalid": 0
+  },
+  {
+    "pair": "USDJPY",
+    "month": "202309",
+    "sha256": "cfd3a913cd1e5c708b3991270057d419e28e363ff4ffbf89024f36c6b9254e40",
+    "server_start": 1693562400,
+    "server_end": 1696030201,
+    "records": 2518997,
+    "invalid": 0
+  },
+  {
+    "pair": "USDJPY",
+    "month": "202310",
+    "sha256": "439bec2803880deaed5dc9201b0b19c8fc9e7e0cfe35db6391622b8c76f38ae6",
+    "server_start": 1696240800,
+    "server_end": 1698792301,
+    "records": 2410423,
+    "invalid": 0
+  },
+  {
+    "pair": "USDJPY",
+    "month": "202311",
+    "sha256": "217ad90931fcfafe34d6fc4ec68df12eef65700f87c48beb7b02332c536a4a11",
+    "server_start": 1698832800,
+    "server_end": 1701387901,
+    "records": 2444858,
+    "invalid": 0
+  },
+  {
+    "pair": "USDJPY",
+    "month": "202312",
+    "sha256": "71ffba3bf7144046024115f441e9e93e22a7b3d155da5a17e2738dc075e88f7a",
+    "server_start": 1701424800,
+    "server_end": 1703287801,
+    "records": 3057139,
+    "invalid": 0
+  },
+  {
+    "pair": "USDJPY",
+    "month": "202401",
+    "sha256": "4fdeb0e137ee0ef3f69dc242ac751aa61cc0ea6df91805a01c4039ec9c7968ac",
+    "server_start": 1704362400,
+    "server_end": 1706744701,
+    "records": 3627996,
+    "invalid": 0
+  },
+  {
+    "pair": "USDJPY",
+    "month": "202402",
+    "sha256": "8ac69d093b12f35d93d67c937289c7f33f978f3d554ee16520ba7b57209895d9",
+    "server_start": 1706781600,
+    "server_end": 1709250301,
+    "records": 3710949,
+    "invalid": 0
+  },
+  {
+    "pair": "USDJPY",
+    "month": "202403",
+    "sha256": "df61f3547e8ff8e3e7a37f5fca84fcb1069178eef5895274ccf71a93be6ad6c8",
+    "server_start": 1709287200,
+    "server_end": 1711665901,
+    "records": 3431700,
+    "invalid": 0
+  },
+  {
+    "pair": "USDJPY",
+    "month": "202404",
+    "sha256": "c8db06887a688cc39b510b5a7f61d54ee90debbfadbe9438c79513b3d34881dd",
+    "server_start": 1712052000,
+    "server_end": 1714174201,
+    "records": 2529536,
+    "invalid": 0
+  },
+  {
+    "pair": "USDJPY",
+    "month": "202405",
+    "sha256": "4e1795b2d8ee8a307da4ef4a83d1565f65a772f529529123c17743c82a59988f",
+    "server_start": 1715076000,
+    "server_end": 1717198201,
+    "records": 2279817,
+    "invalid": 0
+  },
+  {
+    "pair": "USDJPY",
+    "month": "202406",
+    "sha256": "c97383857d495fc52e651962546d8ee01f78e32b597c7fcebee868dbc336054f",
+    "server_start": 1717408800,
+    "server_end": 1719617401,
+    "records": 2910994,
+    "invalid": 0
+  },
+  {
+    "pair": "USDJPY",
+    "month": "202407",
+    "sha256": "2ff9e1997f43bf0bf3eddecaba9c5fe3bf1d7574abdd2736f4b96a7352013420",
+    "server_start": 1719914400,
+    "server_end": 1722469501,
+    "records": 4150779,
+    "invalid": 0
+  },
+  {
+    "pair": "USDJPY",
+    "month": "202408",
+    "sha256": "6ab2723246121d1bd9441e59740f9630f374c2d6884642b6c241ff9be5046731",
+    "server_start": 1722592800,
+    "server_end": 1725060601,
+    "records": 5781162,
+    "invalid": 0
+  },
+  {
+    "pair": "USDJPY",
+    "month": "202409",
+    "sha256": "94b070b76666758e032e025d27ce91d37894bfbaac248a680462908719e264ae",
+    "server_start": 1725357600,
+    "server_end": 1727739901,
+    "records": 5163007,
+    "invalid": 0
+  },
+  {
+    "pair": "USDJPY",
+    "month": "202410",
+    "sha256": "24c9595928928a3c4d9b6fa01c1b15fb003aeb74287d0ddea38598b6265308f9",
+    "server_start": 1727776800,
+    "server_end": 1730414701,
+    "records": 4652746,
+    "invalid": 0
+  },
+  {
+    "pair": "USDJPY",
+    "month": "202411",
+    "sha256": "3404d04fa9d15ac02e8005c067d363a04bb47d69d61246239f0d92d83fac2d94",
+    "server_start": 1730455200,
+    "server_end": 1732751101,
+    "records": 4234014,
+    "invalid": 0
+  },
+  {
+    "pair": "USDJPY",
+    "month": "202412",
+    "sha256": "21029db3bb08826440e24bc2d3d50d5bdc052ac92f06a60d168beb91bf45430e",
+    "server_start": 1733133600,
+    "server_end": 1734997501,
+    "records": 3019164,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCHF",
+    "month": "202303",
+    "sha256": "d8606e86a35a8f4bb73eda8879f90cf00b1efc3a4a437f946284a4a9c83f1dc3",
+    "server_start": 1677664800,
+    "server_end": 1680305401,
+    "records": 2255225,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCHF",
+    "month": "202304",
+    "sha256": "fb4205633e0b95847ee06f27a3f02c8b821628b70b31dd8862c0d51466db8b3d",
+    "server_start": 1680516000,
+    "server_end": 1682724601,
+    "records": 1181115,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCHF",
+    "month": "202305",
+    "sha256": "03e9588af1626927950fb55c1d2196e7bb5e8cb0376691e3146226ec1caf2285",
+    "server_start": 1683626400,
+    "server_end": 1685576701,
+    "records": 1056403,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCHF",
+    "month": "202306",
+    "sha256": "257b7d2258909d27ed2e17fb06b12640e822e0f7beedecab8ae2c8a87d5d6545",
+    "server_start": 1685613600,
+    "server_end": 1688082301,
+    "records": 1556537,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCHF",
+    "month": "202307",
+    "sha256": "7abbce245fcad70fc31e77a50da00752b355110396217f00b212bcffccfd3ead",
+    "server_start": 1688378400,
+    "server_end": 1690847101,
+    "records": 2087985,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCHF",
+    "month": "202308",
+    "sha256": "43e0b3f36a2007e6ac970b24d303db0684eb489b0f6eb86f5f251038a7124dbb",
+    "server_start": 1690970400,
+    "server_end": 1693525501,
+    "records": 1646540,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCHF",
+    "month": "202309",
+    "sha256": "ded139a463cbd4b0e650ed9942daeb2621628a3b341a4f2a73e139649fd071d6",
+    "server_start": 1693562400,
+    "server_end": 1696030201,
+    "records": 1516176,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCHF",
+    "month": "202310",
+    "sha256": "6c6a71c7fa57860775db1bcd0477273d09c5741fc9f63a07c08d6b775dca9800",
+    "server_start": 1696240800,
+    "server_end": 1698792301,
+    "records": 1946780,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCHF",
+    "month": "202311",
+    "sha256": "7908ae3c67544f3fd9e401d553561d6094cee8c8ee7137c0aa9fe236dfd232b3",
+    "server_start": 1698832800,
+    "server_end": 1701387901,
+    "records": 1599720,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCHF",
+    "month": "202312",
+    "sha256": "cab5e73b11f516d9cb40eb594c436e8cf390b677004f8e4704e5133f014df9eb",
+    "server_start": 1701424800,
+    "server_end": 1703287801,
+    "records": 1509998,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCHF",
+    "month": "202401",
+    "sha256": "f140beffda8bb39bd704ee8ba4a2d059ebb9a89f4a1db07b78c8ebbafb8e8045",
+    "server_start": 1704362400,
+    "server_end": 1706744701,
+    "records": 1931069,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCHF",
+    "month": "202402",
+    "sha256": "99cc1aea00058b9a225e4a07543b766cf780186c1d1d59f17e104c545b8809df",
+    "server_start": 1706781600,
+    "server_end": 1709250301,
+    "records": 1989438,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCHF",
+    "month": "202403",
+    "sha256": "7155ba762116639f284d6092881a28b92d292dd5ca9736dffb9593d8846f4f5f",
+    "server_start": 1709287200,
+    "server_end": 1711665901,
+    "records": 1929304,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCHF",
+    "month": "202404",
+    "sha256": "2810bd9c079afc49900261b7b25cf4857025a826ec41c80f9d28c92a94a98a28",
+    "server_start": 1712052000,
+    "server_end": 1714174201,
+    "records": 1752945,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCHF",
+    "month": "202405",
+    "sha256": "b7239ce5a9a23f7d548acd191a78d86fc9f3ee7ab8a64d0536f48b0f3b78656f",
+    "server_start": 1715076000,
+    "server_end": 1717198201,
+    "records": 1419343,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCHF",
+    "month": "202406",
+    "sha256": "6d69514d1a138a94b9bb3dd5ca187a16c493a5a3fc289a7393b8fc07c8a79338",
+    "server_start": 1717408800,
+    "server_end": 1719617401,
+    "records": 1886141,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCHF",
+    "month": "202407",
+    "sha256": "34a456e995d587569f336d2fddd844c28d3954fccab3e6d9b3d6ea03fbf3e2ab",
+    "server_start": 1719914400,
+    "server_end": 1722469501,
+    "records": 1820706,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCHF",
+    "month": "202408",
+    "sha256": "903df3a8b2c1d089f140c6ebb4c86fb7c6cf690ada5e32b65623ce4f45555b9e",
+    "server_start": 1722592800,
+    "server_end": 1725060601,
+    "records": 2529344,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCHF",
+    "month": "202409",
+    "sha256": "af131925e78d6261cc90101f55917e80c280338c2b0ef048443f89d973d2b5ef",
+    "server_start": 1725357600,
+    "server_end": 1727739901,
+    "records": 2745429,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCHF",
+    "month": "202410",
+    "sha256": "1fa2578262991cf5eb9d28c5c02ec2bc7d251d56a64097f767e16f18bb8d198e",
+    "server_start": 1727776800,
+    "server_end": 1730414701,
+    "records": 2620715,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCHF",
+    "month": "202411",
+    "sha256": "382de059d5a065830c0ad2f189423f0cbcd7d35008efc735ff11bd1542bc016f",
+    "server_start": 1730455200,
+    "server_end": 1732751101,
+    "records": 2089203,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCHF",
+    "month": "202412",
+    "sha256": "8f8fd3454214ded06b8b92f540df80fd454fc9ff5e048760e1a58cdaf6418ed3",
+    "server_start": 1733133600,
+    "server_end": 1734997501,
+    "records": 1468040,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCAD",
+    "month": "202303",
+    "sha256": "71273177b95c4551fcff23d69070b88bd355889b899a67652a363f6d67bcad95",
+    "server_start": 1677664800,
+    "server_end": 1680305401,
+    "records": 2546438,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCAD",
+    "month": "202304",
+    "sha256": "6f91ca1313cf8c7a77aa9e2a8ddfb373f3f62f9200512cc991f2cb54ddf9511e",
+    "server_start": 1680516000,
+    "server_end": 1682724601,
+    "records": 1357847,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCAD",
+    "month": "202305",
+    "sha256": "34cc4944e86a66b184d61eaa6ec6cf1cc2e3059dff6c55732befb32d09d8d46f",
+    "server_start": 1683626400,
+    "server_end": 1685576701,
+    "records": 1460564,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCAD",
+    "month": "202306",
+    "sha256": "45d98f137fdf3304765b65f387e67852f6f15c75f56fcc1676f3629aa22a4cf0",
+    "server_start": 1685613600,
+    "server_end": 1688082301,
+    "records": 1974977,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCAD",
+    "month": "202307",
+    "sha256": "07fb80b10e582246824c695b128961ccaacffbcaca437c2dd6f0defb9764be02",
+    "server_start": 1688378400,
+    "server_end": 1690847101,
+    "records": 1860029,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCAD",
+    "month": "202308",
+    "sha256": "97eee4d1ee0b0c424aed1f6d766e0ed62c9a3d81b950b5c9ca988342ded81a61",
+    "server_start": 1690970400,
+    "server_end": 1693525501,
+    "records": 2633873,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCAD",
+    "month": "202309",
+    "sha256": "230bc2f6fb7a1158ffc1e939751088dda5360745902fe4a5f1e6b5e48bc18884",
+    "server_start": 1693562400,
+    "server_end": 1696030201,
+    "records": 2472177,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCAD",
+    "month": "202310",
+    "sha256": "b1e262942fafce8b2f84ff81df644f5b8c0a948c34e9eccf80474f60cd3c5a35",
+    "server_start": 1696240800,
+    "server_end": 1698792301,
+    "records": 2524231,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCAD",
+    "month": "202311",
+    "sha256": "ed7faaaa35b91ad3e39cd210b0dfa5052ec61710c6d982c50f6924c132b9aa42",
+    "server_start": 1698832800,
+    "server_end": 1701387901,
+    "records": 2184088,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCAD",
+    "month": "202312",
+    "sha256": "7ac6f1c15854a8cc0c20ef3c88b696de162e56e343519ad440da5584203b6f64",
+    "server_start": 1701424800,
+    "server_end": 1703287801,
+    "records": 1659368,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCAD",
+    "month": "202401",
+    "sha256": "f438e9617bbe3a66a3972ffb41d04a29dd9699a490ac82860afc607da6cbebfb",
+    "server_start": 1704362400,
+    "server_end": 1706744701,
+    "records": 2050136,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCAD",
+    "month": "202402",
+    "sha256": "f2a601e4addef85e118be86583bf930a6e9e754d573836d2efc71afb5a8b988a",
+    "server_start": 1706781600,
+    "server_end": 1709250301,
+    "records": 2131212,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCAD",
+    "month": "202403",
+    "sha256": "475e77cc8720e1a5573040aa1ca7bd66415114ea9a35355e275994a7e5c53f3c",
+    "server_start": 1709287200,
+    "server_end": 1711665901,
+    "records": 2002770,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCAD",
+    "month": "202404",
+    "sha256": "6e5b35ceb325d7c7f3d4f4c3cac53148fce9e0041e39911250b6924137cae4ab",
+    "server_start": 1712052000,
+    "server_end": 1714174201,
+    "records": 2060090,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCAD",
+    "month": "202405",
+    "sha256": "6891beb5b7613863baedf0bbc1a784b99cd6bcd6e996c8ac0b5ca44a8b3aa6ef",
+    "server_start": 1715076000,
+    "server_end": 1717198201,
+    "records": 1841716,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCAD",
+    "month": "202406",
+    "sha256": "eca787e95aa4933e954831d664091e0b8ab86b8e8e31144d6985a8d3dcc54ef4",
+    "server_start": 1717408800,
+    "server_end": 1719617401,
+    "records": 2158175,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCAD",
+    "month": "202407",
+    "sha256": "af4b0e542a563ede6bce1f31f75be91ff2c676f5579c84d4487c0ca5db6717c7",
+    "server_start": 1719914400,
+    "server_end": 1722469501,
+    "records": 2441134,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCAD",
+    "month": "202408",
+    "sha256": "207443717619395aa3553ccb9c7498ba9bf73503b82f9f8923c53eff9d3ec0b3",
+    "server_start": 1722592800,
+    "server_end": 1725060601,
+    "records": 2270144,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCAD",
+    "month": "202409",
+    "sha256": "a9aed2f2c93d65d26cf726cfad69de9e4616697a8c293422f78ea4aad111b60b",
+    "server_start": 1725357600,
+    "server_end": 1727739901,
+    "records": 2170317,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCAD",
+    "month": "202410",
+    "sha256": "454b69e58e02bd6d1eae9f3da64d572e29805b04838726ac5cef5d0d227dd914",
+    "server_start": 1727776800,
+    "server_end": 1730414701,
+    "records": 2179706,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCAD",
+    "month": "202411",
+    "sha256": "4204159aaab73183efc722b3605bc72eba4a65a6bf32cb6f82763ab395d9babd",
+    "server_start": 1730455200,
+    "server_end": 1732751101,
+    "records": 1822348,
+    "invalid": 0
+  },
+  {
+    "pair": "USDCAD",
+    "month": "202412",
+    "sha256": "52ae19a43f79b8710dad447c26d91b92d32e8dbf5f63a267a4338688a1ed509c",
+    "server_start": 1733133600,
+    "server_end": 1734997501,
+    "records": 1543239,
+    "invalid": 0
+  },
+  {
+    "pair": "AUDUSD",
+    "month": "202303",
+    "sha256": "2d007d8ef0a56ad0dc89ed985af82e91628ecc4c3d666f7125aa77de423d09d1",
+    "server_start": 1677664800,
+    "server_end": 1680305401,
+    "records": 2261120,
+    "invalid": 0
+  },
+  {
+    "pair": "AUDUSD",
+    "month": "202304",
+    "sha256": "700d05561d01e9f368c21724795092330d1c84e74a80f946284a99d8d80c0123",
+    "server_start": 1680516000,
+    "server_end": 1682724601,
+    "records": 1079888,
+    "invalid": 0
+  },
+  {
+    "pair": "AUDUSD",
+    "month": "202305",
+    "sha256": "a2a3cba4ffe2d1cf3e077f3f8e800567f329b0237770e56a37177d0b2878e83b",
+    "server_start": 1683626400,
+    "server_end": 1685576701,
+    "records": 1041212,
+    "invalid": 0
+  },
+  {
+    "pair": "AUDUSD",
+    "month": "202306",
+    "sha256": "d8a415eb0ad948c94ceab2a82dc4ebb1fbac6fb2709ca7c396d814a426277b15",
+    "server_start": 1685613600,
+    "server_end": 1688082301,
+    "records": 1403305,
+    "invalid": 0
+  },
+  {
+    "pair": "AUDUSD",
+    "month": "202307",
+    "sha256": "0cd4dbbce1645dddf1edd6782c71023da00799b2cfc80d18c1e7df64003735f8",
+    "server_start": 1688378400,
+    "server_end": 1690847101,
+    "records": 1500882,
+    "invalid": 0
+  },
+  {
+    "pair": "AUDUSD",
+    "month": "202308",
+    "sha256": "b21b44f378331c1106815add460fdda459b917e10393083f674a6bc46e2e4ea6",
+    "server_start": 1690970400,
+    "server_end": 1693525501,
+    "records": 2072546,
+    "invalid": 0
+  },
+  {
+    "pair": "AUDUSD",
+    "month": "202309",
+    "sha256": "b025e4f2086e87153b370118445b93a6cf55605fc3fdfe84e90a2e868a79fbb8",
+    "server_start": 1693562400,
+    "server_end": 1696030201,
+    "records": 1469861,
+    "invalid": 0
+  },
+  {
+    "pair": "AUDUSD",
+    "month": "202310",
+    "sha256": "51e5140e0b557abb08696cc51d0967069238bd393b0c54b689c463076ab7e8f7",
+    "server_start": 1696240800,
+    "server_end": 1698792301,
+    "records": 1522428,
+    "invalid": 0
+  },
+  {
+    "pair": "AUDUSD",
+    "month": "202311",
+    "sha256": "3f0b52a62975e183c9bc3e2dc8c8c448523993e109ca5863b4a924a03bb9152c",
+    "server_start": 1698832800,
+    "server_end": 1701387901,
+    "records": 1291191,
+    "invalid": 0
+  },
+  {
+    "pair": "AUDUSD",
+    "month": "202312",
+    "sha256": "d6ca6c93ebe72cca577a56b019f7ba66d43dbfbb7a61d7de4f960e1633573697",
+    "server_start": 1701424800,
+    "server_end": 1703287801,
+    "records": 1104152,
+    "invalid": 0
+  },
+  {
+    "pair": "AUDUSD",
+    "month": "202401",
+    "sha256": "e41ad429ce831ba482557d4ad166addcee8f6686c591ad30d5dd26f34b29ba96",
+    "server_start": 1704362400,
+    "server_end": 1706744701,
+    "records": 1309044,
+    "invalid": 0
+  },
+  {
+    "pair": "AUDUSD",
+    "month": "202402",
+    "sha256": "1b3e4e0f676d686f29d5b8608ccf18077182442ab66957a2eb761fa5a161abba",
+    "server_start": 1706781600,
+    "server_end": 1709250301,
+    "records": 1183663,
+    "invalid": 0
+  },
+  {
+    "pair": "AUDUSD",
+    "month": "202403",
+    "sha256": "fd205af421ad584996fe748b74bccbec86b32834af8b9547ac5d329f58dbfe4c",
+    "server_start": 1709287200,
+    "server_end": 1711665901,
+    "records": 1117062,
+    "invalid": 0
+  },
+  {
+    "pair": "AUDUSD",
+    "month": "202404",
+    "sha256": "44225517eb3ab6c098c3d7550498d938bc4cf9d9b2b9eef7d3c18c0687053dbd",
+    "server_start": 1712052000,
+    "server_end": 1714174201,
+    "records": 1373042,
+    "invalid": 0
+  },
+  {
+    "pair": "AUDUSD",
+    "month": "202405",
+    "sha256": "67a82c292afa066bc6b20ffd1fe6e12e34747ac5385eef9848305785ca3acbf1",
+    "server_start": 1715076000,
+    "server_end": 1717198201,
+    "records": 1583801,
+    "invalid": 0
+  },
+  {
+    "pair": "AUDUSD",
+    "month": "202406",
+    "sha256": "3733f9d31f0e0884aface005c383917ad1ca9a52c8df6efb9d41cd45a823d168",
+    "server_start": 1717408800,
+    "server_end": 1719617401,
+    "records": 2027888,
+    "invalid": 0
+  },
+  {
+    "pair": "AUDUSD",
+    "month": "202407",
+    "sha256": "fbab68bca63467e85898406310d04b96fd2845cc781be6219cb88ff93c7347ec",
+    "server_start": 1719914400,
+    "server_end": 1722469501,
+    "records": 2350291,
+    "invalid": 0
+  },
+  {
+    "pair": "AUDUSD",
+    "month": "202408",
+    "sha256": "ff1c9f6a5fff80788c701103eae744ac8e0e7e39de3dc13615329bced1689e94",
+    "server_start": 1722592800,
+    "server_end": 1725060601,
+    "records": 2786937,
+    "invalid": 0
+  },
+  {
+    "pair": "AUDUSD",
+    "month": "202409",
+    "sha256": "54729b3efdd97962a7ed98d0739592146de761ca9efb5529353a5aa83d8f6ef4",
+    "server_start": 1725357600,
+    "server_end": 1727739901,
+    "records": 2199700,
+    "invalid": 0
+  },
+  {
+    "pair": "AUDUSD",
+    "month": "202410",
+    "sha256": "6b1170ea35020a966090f0e2fcfa1de5e6362637fb9a72c4c682a8cf9cb8eb6d",
+    "server_start": 1727776800,
+    "server_end": 1730414701,
+    "records": 2068441,
+    "invalid": 0
+  },
+  {
+    "pair": "AUDUSD",
+    "month": "202411",
+    "sha256": "0e3a62cc71964efb43c79e631f259fab58bfbb0c316c7ea49600cde6e8e50e7a",
+    "server_start": 1730455200,
+    "server_end": 1732751101,
+    "records": 2012298,
+    "invalid": 0
+  },
+  {
+    "pair": "AUDUSD",
+    "month": "202412",
+    "sha256": "b304b68fc8a3760cfa0c32d0608f11781b11abc98d0bfce246cfaeb85c308430",
+    "server_start": 1733133600,
+    "server_end": 1734997501,
+    "records": 1332608,
+    "invalid": 0
+  },
+  {
+    "pair": "NZDUSD",
+    "month": "202303",
+    "sha256": "41a370320b54229234abd41df915ff55bd5b6692455132fc4fc0022bbb83be9f",
+    "server_start": 1677664800,
+    "server_end": 1680305401,
+    "records": 2131316,
+    "invalid": 0
+  },
+  {
+    "pair": "NZDUSD",
+    "month": "202304",
+    "sha256": "60b24cbaea78e17c5bc4724686faed93415f75ed3b631512c210154cae9483a3",
+    "server_start": 1680516000,
+    "server_end": 1682724601,
+    "records": 709270,
+    "invalid": 0
+  },
+  {
+    "pair": "NZDUSD",
+    "month": "202305",
+    "sha256": "1166260e2c52a923a4fda61d1f74522f1785dd6e36c0e3729e85f275fba1eb9c",
+    "server_start": 1683626400,
+    "server_end": 1685576701,
+    "records": 754563,
+    "invalid": 0
+  },
+  {
+    "pair": "NZDUSD",
+    "month": "202306",
+    "sha256": "9327b25dc010f7856b6ad7b069017123c1fe035e970f6a29195f492d1ca62a5f",
+    "server_start": 1685613600,
+    "server_end": 1688082301,
+    "records": 1219732,
+    "invalid": 0
+  },
+  {
+    "pair": "NZDUSD",
+    "month": "202307",
+    "sha256": "a65df3f60a78ad6d053818a1b2410af9f5abacce4140a388185813e8aad8d19a",
+    "server_start": 1688378400,
+    "server_end": 1690847101,
+    "records": 1659038,
+    "invalid": 0
+  },
+  {
+    "pair": "NZDUSD",
+    "month": "202308",
+    "sha256": "ba1ca30f3472dd8e0cc1e8622667b14ea6659c21d4fda6a3180bc694c9ad9cb3",
+    "server_start": 1690970400,
+    "server_end": 1693525501,
+    "records": 1846728,
+    "invalid": 0
+  },
+  {
+    "pair": "NZDUSD",
+    "month": "202309",
+    "sha256": "fe565033ff9d3d5ee572dfdb88280ed858c8d311d7660c28e993d5b4514b02c6",
+    "server_start": 1693562400,
+    "server_end": 1696030201,
+    "records": 1474547,
+    "invalid": 0
+  },
+  {
+    "pair": "NZDUSD",
+    "month": "202310",
+    "sha256": "23a2de4743853dcca2e1f336f062adfb69a726bb9a1e18e82f01a18d1da95b8a",
+    "server_start": 1696240800,
+    "server_end": 1698792301,
+    "records": 1796615,
+    "invalid": 0
+  },
+  {
+    "pair": "NZDUSD",
+    "month": "202311",
+    "sha256": "5ffa821561d20d967265c9c68cde2980d116abd3f4db3c88977a2c9a227e70e5",
+    "server_start": 1698832800,
+    "server_end": 1701387901,
+    "records": 1502604,
+    "invalid": 0
+  },
+  {
+    "pair": "NZDUSD",
+    "month": "202312",
+    "sha256": "ac46c19b27f36bc08d3576e47f337c3b2e8a83b86d9bc1c3eb9672af16ef00d8",
+    "server_start": 1701424800,
+    "server_end": 1703287801,
+    "records": 1250143,
+    "invalid": 0
+  },
+  {
+    "pair": "NZDUSD",
+    "month": "202401",
+    "sha256": "1e1eff033ceed8019e03e6efc7588c06c0ffe0e1f33441f962d6978841343514",
+    "server_start": 1704362400,
+    "server_end": 1706744701,
+    "records": 1328626,
+    "invalid": 0
+  },
+  {
+    "pair": "NZDUSD",
+    "month": "202402",
+    "sha256": "ddd8217c97985a83439e48d414fe0231e8bd8352c767a7517b679f892cde43c2",
+    "server_start": 1706781600,
+    "server_end": 1709250301,
+    "records": 897779,
+    "invalid": 0
+  },
+  {
+    "pair": "NZDUSD",
+    "month": "202403",
+    "sha256": "9359ece79c278ee7fb36394e85298b1b70c4c09f5b413b8ad642ad8fd3d57818",
+    "server_start": 1709287200,
+    "server_end": 1711665901,
+    "records": 838611,
+    "invalid": 0
+  },
+  {
+    "pair": "NZDUSD",
+    "month": "202404",
+    "sha256": "5bbcee1813b31cd005df90405b616375566c98321c1154133411ddfaa1a558e5",
+    "server_start": 1712052000,
+    "server_end": 1714174201,
+    "records": 1033855,
+    "invalid": 0
+  },
+  {
+    "pair": "NZDUSD",
+    "month": "202405",
+    "sha256": "7e9739747ecad9ec50d89bbe01c8c5aeafff8141d2426bfadc843a2d2142bc71",
+    "server_start": 1715076000,
+    "server_end": 1717198201,
+    "records": 972052,
+    "invalid": 0
+  },
+  {
+    "pair": "NZDUSD",
+    "month": "202406",
+    "sha256": "67b6e97027a12e43492b336493cfa6ed7a6fc044d5e36fc5d4bb33a69cc40c44",
+    "server_start": 1717408800,
+    "server_end": 1719617401,
+    "records": 1273073,
+    "invalid": 0
+  },
+  {
+    "pair": "NZDUSD",
+    "month": "202407",
+    "sha256": "e56ad5f0b715e011c7bb3c10c09a305ee440377abf58c1106468b46dad6a8a01",
+    "server_start": 1719914400,
+    "server_end": 1722469501,
+    "records": 1175164,
+    "invalid": 0
+  },
+  {
+    "pair": "NZDUSD",
+    "month": "202408",
+    "sha256": "e73cffe550bfa9e03a7f5d3a67a2e3a95851f7b7bbcd056c7457fe9758e7eda2",
+    "server_start": 1722592800,
+    "server_end": 1725060601,
+    "records": 1558745,
+    "invalid": 0
+  },
+  {
+    "pair": "NZDUSD",
+    "month": "202409",
+    "sha256": "db61649fcbe954a868b595fc5705962da5e3feba2c6612c2a5067db1f7c508b0",
+    "server_start": 1725357600,
+    "server_end": 1727739901,
+    "records": 1409598,
+    "invalid": 0
+  },
+  {
+    "pair": "NZDUSD",
+    "month": "202410",
+    "sha256": "880d936d1f152c56aac32f7faf7fcb9c7bf058085e1b0fb15e3be9791a2ba358",
+    "server_start": 1727776800,
+    "server_end": 1730414701,
+    "records": 1460071,
+    "invalid": 0
+  },
+  {
+    "pair": "NZDUSD",
+    "month": "202411",
+    "sha256": "8ac1e3872cbc2c89ac0cb007c249afe9cfe428a0777566f6d54175740c202e0c",
+    "server_start": 1730455200,
+    "server_end": 1732751101,
+    "records": 1474577,
+    "invalid": 0
+  },
+  {
+    "pair": "NZDUSD",
+    "month": "202412",
+    "sha256": "8208ff010b2674c30309a8308d2991614fb903a6ad7bd4356609da5f6d026452",
+    "server_start": 1733133600,
+    "server_end": 1734997501,
+    "records": 1021275,
+    "invalid": 0
+  }
+]

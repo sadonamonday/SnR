@@ -1,0 +1,10 @@
+{
+  "python": "3.13.2",
+  "numpy": "2.3.5",
+  "scipy": "1.16.3",
+  "inputs": {
+    "results\\session-analysis\\trades.json": "951ec6ce2ed600c76e545680e3b0e5b13c794279ea808e8953df756954d27b38",
+    "results\\snapshots\\A0-20261206-pre-research\\evidence\\20261205.log": "913ac66978d6dfb34ba4c8ef307c7dbffaf8c3e9ac565838bd450cb4c0741f05",
+    "results\\snapshots\\A0-20261206-pre-research\\evidence\\ReportTester-169371460.html": "c33642dd8a704ba05ee1864be29baedadecfd12474f41e050355d73bd4465414"
+  }
+}

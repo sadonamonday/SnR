@@ -1,0 +1,14 @@
+{
+  "origins_utc": {
+    "EURUSD": 1704160800,
+    "GBPUSD": 1704160800,
+    "USDJPY": 1704160800,
+    "USDCHF": 1704160800,
+    "USDCAD": 1704160800,
+    "AUDUSD": 1704160800,
+    "NZDUSD": 1704160800
+  },
+  "unchanged_calendar": true,
+  "minimum_250_pre2025_bars_each_frame": true,
+  "predecessor_M15_present": true
+}

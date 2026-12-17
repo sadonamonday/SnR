@@ -1,0 +1,17 @@
+{
+  "covariate-coverage.json": "08409229c6fb2ffc14ec5b8d6753c10f69e1b439faba11668964a7926b3f8a66",
+  "covariates.jsonl.gz": "8f3025af5ae925b25a7034b193dc0b9c669d3ce030651f9b9dada4b4be6d0c8c",
+  "evaluate.py": "4a0ad2cb5ecbced27df9caa42e6db124ad4759eb251a4e3025c829bc54609def",
+  "frozen-matches.json": "4080793c73439316dd367122ffd33cf7ae71c3b0eefd271c86c57eb4e5c5f877",
+  "input-hashes.json": "c57cb07265a8b6f51243e051bd58d7122f96eaa1615ef64ef95e28f859d7e2c6",
+  "match-freeze.sha256": "22ca892e346d3ddc156bc9f27059645a5f02cad4ff707070f3843a659d9f5c48",
+  "match.py": "6418e8c9e51c35825ee350620acfe88e3bf8258811488942b2576ee061dc3120",
+  "paired-outcomes.jsonl.gz": "1637834f593d06e29e01b7b1d7f28d8337d4665ff21031739741e152b79fdaed",
+  "prepare_covariates.py": "a301f86f2076addc47c5528b4148407ba26d97da265b11b69bbb7555fecb11b3",
+  "protocol.json": "47ea0ad238ffd2b824f44b62fe3ffd2199316c869fbc84c36e288b470d2201c6",
+  "raw-spread-cohorts.json": "29541feee94d8877838d4961c61e619548df75f639621eb28837d10d6866cff0",
+  "report.html": "785c8c96fc5f8e7ca8dd477a00b27a87dcd0db77a13d28c2416f672e3abd4abf",
+  "report.py": "c3bb63703f3bee7735d51cf1a14086a9eda66dcfc3870c47d8685408c68b673b",
+  "results.json": "f18a3018d06a7dcd2f0d0f6168ef9465f316db1c7c5c2ac9d6c85f246c42042a",
+  "verification.json": "d20e7d9ed1b1f93afe1c78319e445edcddbdbe19bea8da768fb67bfc09464a3b"
+}

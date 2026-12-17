@@ -1,0 +1,63 @@
+{
+  "format": "gzip-compressed JSON Lines; one row per canonical symbol/confirmation/direction",
+  "timestamp_units": {
+    "confirmation_utc": "Unix seconds UTC",
+    "confirmation_time_utc": "ISO8601 UTC",
+    "entry_quote_utc_ms": "Unix milliseconds UTC",
+    "returns.*.endpoint_utc_ms": "Unix milliseconds UTC",
+    "returns.*.exit_quote_utc_ms": "Unix milliseconds UTC",
+    "flatten_utc": "Unix seconds UTC",
+    "cutoff_utc": "Unix seconds UTC"
+  },
+  "IDs": {
+    "opportunity_id": "Stable EDGE1-pair-confirmation-direction for every grid row",
+    "signal_id": "Same ID only for valid S/R candidates, null otherwise"
+  },
+  "features": [
+    "pair",
+    "direction",
+    "trend_h4",
+    "trend_h1",
+    "atr",
+    "is_sr",
+    "analytical_reason",
+    "zone_id",
+    "zone_version",
+    "zone_lower",
+    "zone_upper",
+    "zone_created_utc",
+    "zone_snapshot_age_H1_bars",
+    "zone_age_at_confirmation_H1_bars",
+    "prior_completed_visits",
+    "prior_bounces",
+    "lineage_age_H1_bars",
+    "zone_constituents",
+    "session",
+    "bar_open",
+    "bar_high",
+    "bar_low",
+    "bar_close"
+  ],
+  "zone_nullability": "zone_id empty means no selected zone; native zero-valued zone fields then are placeholders, not measured zero-size zones; confirmation age is null",
+  "quotes": [
+    "entry_status",
+    "entry_bid",
+    "entry_ask",
+    "entry_spread",
+    "entry_wait_ms",
+    "remaining_seconds",
+    "equal_timestamp_tick_present"
+  ],
+  "return_statuses": [
+    "OK",
+    "HORIZON_EXCEEDS_TRADING_DAY",
+    "STALE_EXIT_QUOTE",
+    "NO_EXIT_QUOTE"
+  ],
+  "return_units": "confirmation ATR, direction-adjusted",
+  "gross_net": "gross midpoint, net executable bid/ask spread only",
+  "label_fields": "returns are future outcomes and must never be inputs to eligibility, state or matching covariates",
+  "overlap_flags": "counts of earlier same-pair valid-horizon observations still open at entry; SR-specific and full-grid counts both provided",
+  "baseline_annotations": "baseline_log_records with stage/time/match provenance; rejection list, actual execution flag; absence is NOT_LOGGED, not proof of acceptance",
+  "feature_availability": "zone geometry/visits from immutable candle-opening snapshot; ATR and H4/H1 trend as of confirmation after simultaneous higher-frame closes"
+}

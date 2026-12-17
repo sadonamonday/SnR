@@ -1,0 +1,13 @@
+ExploratoryMode=true
+ProfileFile=SnR_XM_ZAR_EXPLORATORY_2023_2024.tsv
+Magic=511502
+FreshnessMs=5000
+DeviationPoints=20
+ScoreFromUTC=2023.01.01 00:00:00
+EndUTC=2025.01.01 00:00:00
+RewardToRisk=3.0
+MaxSpreadToStopRatio=0.10
+StopLossATRBuffer=0.50
+TrendAlignmentMode=0
+FinalEntryCutoffNYMinutes=780
+

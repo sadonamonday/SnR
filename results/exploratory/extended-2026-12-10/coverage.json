@@ -1,0 +1,107 @@
+{
+  "EURUSD:900": {
+    "count": 48252,
+    "first_open_utc": 1735797600,
+    "last_close_utc": 1796936400
+  },
+  "EURUSD:3600": {
+    "count": 12063,
+    "first_open_utc": 1735797600,
+    "last_close_utc": 1796936400
+  },
+  "EURUSD:14400": {
+    "count": 3024,
+    "first_open_utc": 1735797600,
+    "last_close_utc": 1796940000
+  },
+  "GBPUSD:900": {
+    "count": 48250,
+    "first_open_utc": 1735797600,
+    "last_close_utc": 1796936400
+  },
+  "GBPUSD:3600": {
+    "count": 12063,
+    "first_open_utc": 1735797600,
+    "last_close_utc": 1796936400
+  },
+  "GBPUSD:14400": {
+    "count": 3024,
+    "first_open_utc": 1735797600,
+    "last_close_utc": 1796940000
+  },
+  "USDJPY:900": {
+    "count": 48248,
+    "first_open_utc": 1735797600,
+    "last_close_utc": 1796936400
+  },
+  "USDJPY:3600": {
+    "count": 12063,
+    "first_open_utc": 1735797600,
+    "last_close_utc": 1796936400
+  },
+  "USDJPY:14400": {
+    "count": 3024,
+    "first_open_utc": 1735797600,
+    "last_close_utc": 1796940000
+  },
+  "USDCHF:900": {
+    "count": 48245,
+    "first_open_utc": 1735797600,
+    "last_close_utc": 1796934600
+  },
+  "USDCHF:3600": {
+    "count": 12063,
+    "first_open_utc": 1735797600,
+    "last_close_utc": 1796936400
+  },
+  "USDCHF:14400": {
+    "count": 3024,
+    "first_open_utc": 1735797600,
+    "last_close_utc": 1796940000
+  },
+  "USDCAD:900": {
+    "count": 48248,
+    "first_open_utc": 1735797600,
+    "last_close_utc": 1796936400
+  },
+  "USDCAD:3600": {
+    "count": 12063,
+    "first_open_utc": 1735797600,
+    "last_close_utc": 1796936400
+  },
+  "USDCAD:14400": {
+    "count": 3024,
+    "first_open_utc": 1735797600,
+    "last_close_utc": 1796940000
+  },
+  "AUDUSD:900": {
+    "count": 48252,
+    "first_open_utc": 1735797600,
+    "last_close_utc": 1796936400
+  },
+  "AUDUSD:3600": {
+    "count": 12063,
+    "first_open_utc": 1735797600,
+    "last_close_utc": 1796936400
+  },
+  "AUDUSD:14400": {
+    "count": 3024,
+    "first_open_utc": 1735797600,
+    "last_close_utc": 1796940000
+  },
+  "NZDUSD:900": {
+    "count": 48224,
+    "first_open_utc": 1735797600,
+    "last_close_utc": 1796934600
+  },
+  "NZDUSD:3600": {
+    "count": 12062,
+    "first_open_utc": 1735797600,
+    "last_close_utc": 1796936400
+  },
+  "NZDUSD:14400": {
+    "count": 3024,
+    "first_open_utc": 1735797600,
+    "last_close_utc": 1796940000
+  }
+}
