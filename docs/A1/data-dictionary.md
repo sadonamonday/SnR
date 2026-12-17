@@ -64,3 +64,5 @@ Run `python tools/a1_report.py docs/A1/example` from the project root with Pytho
 The [example](example/report.md) uses synthetic prices, deals and account values. It demonstrates the file format and arithmetic only.
 
 A1 0.10 signals.csv logs first_ms, latest_ms and receipt_ms as delays from candle close for FIRST_QUOTE_SUPERSEDED. Receipt uses the whole-second UTC clock. tick_count includes all ticks strictly after close through latest, including invalid quotes.
+
+RESEARCH_PEAK_BREACH records first crossing equity, high, threshold and exposure. run.csv records breach_balance, first_peak_breach_utc, capital_mode and MT5 maximum relative equity drawdown in percent. POST_PEAK starts at breach UTC even when peak_shutdown_utc stays blank.

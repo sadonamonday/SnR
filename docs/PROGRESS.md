@@ -120,3 +120,5 @@ ContextRunner compares A1 0.10 swings against a closed-prefix extrema scan on th
 SetupRunner checks first-quote diagnostics. Admission and reason precedence remain unchanged.
 
 ManagementRunner covers previous FX day targeting and ordinary M15 exclusion in both directions.
+
+A1 0.10 audit complete. [Single research pass and verification](../results/A1/audit-010/README.md). 267 targeted native checks plus breach reporting passed. Effective leverage 1:100 and unintended terminal history sync prevent treating this as a clean baseline.

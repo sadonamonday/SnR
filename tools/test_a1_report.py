@@ -73,6 +73,22 @@ class JournalTests(unittest.TestCase):
         (self.root / "management.csv").unlink()
         self.assertIn("3 candidates, 2 admitted, 2 completed", report(self.root))
 
+    def test_research_breach(self):
+        from a1_report import audit_breakdown
+        meta = dict(first_peak_breach_utc="1704978121", peak_shutdown_utc="", deposit="10000",
+                    equity_dd_relative_pct="11", equity_dd="1100", currency="ZAR",
+                    balance_change="21", breach_balance="10073")
+        event = dict(utc="1704978121", reason="RESEARCH_PEAK_BREACH", equity="9000",
+                     threshold="9000", peak="10000")
+        trades = read(self.root, "trades")
+        signals = read(self.root, "signals")
+        lines = audit_breakdown(meta, trades, signals, [event])
+        self.assertTrue(any("Before | BREAKOUT_RETEST | 1 | 100.00 | 73.00" in x for x in lines))
+        self.assertTrue(any("At or after | REVERSAL | 1 | 0.00 | -52.00" in x for x in lines))
+        self.assertTrue(any("from breach to finish +1021.00" in x for x in lines))
+        with self.assertRaisesRegex(ValueError, "research peak evidence"):
+            audit_breakdown(meta, trades, signals, [event, event])
+
     def test_html(self):
         html = self.root / "tester.html"
         rows = [["Deals"]]

@@ -53,14 +53,20 @@ private:
    string Decimal(const double x) const { return DoubleToString(x,-16); }
    string Bit(const bool value) const { return value ? "1" : "0"; }
    bool Block(string &reason,const string value) const { reason=value; return false; }
+#ifdef SNR_A1_PEAK_RESEARCH
+   bool observeOnly;
+#endif
    bool CapitalReady(void) const
    {
       return run_id!="" && reliable_now && !overdue_now && day_reference>0 &&
-             !day_missed && !peak_latch && !day_latch && !cash_quarantine;
+             !day_missed && !PeakBlocks() && !day_latch && !cash_quarantine;
    }
 public:
    CSnrPortfolioRisk(void)
    {
+#ifdef SNR_A1_PEAK_RESEARCH
+      observeOnly=false;
+#endif
       run_id=""; peak=0; day_reference=0; equity=0;
       observed=0; boundary=0; observation_sequence=0;
       peak_latch=false; day_latch=false; day_missed=false; cash_quarantine=false;
@@ -99,9 +105,25 @@ public:
             total+=book[i].open_initial+book[i].residual;
       return total;
    }
+#ifdef SNR_A1_PEAK_RESEARCH
+   bool EnablePeakResearch()
+   {
+      if(run_id=="" || observed!=0 || peak_latch || !MQLInfoInteger(MQL_TESTER) ||
+         MQLInfoInteger(MQL_OPTIMIZATION)) return false;
+      observeOnly=true;
+      return true;
+   }
+#endif
+   bool PeakBlocks(void) const
+   {
+#ifdef SNR_A1_PEAK_RESEARCH
+      if(observeOnly) return false;
+#endif
+      return peak_latch;
+   }
    bool PeakLatched(void) const { return peak_latch; }
    bool DailyLatched(void) const { return day_latch; }
-   bool NeedsLiquidation(void) const { return peak_latch || day_latch || overdue_now; }
+   bool NeedsLiquidation(void) const { return PeakBlocks() || day_latch || overdue_now; }
    double Peak(void) const { return peak; }
    double DayReference(void) const { return day_reference; }
    bool Ready(void) const

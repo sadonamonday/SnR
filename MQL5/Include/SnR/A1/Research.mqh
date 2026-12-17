@@ -113,11 +113,11 @@ private:
    }
 public:
    string run,dir;
-   bool failed,completed;
+   bool failed,completed,observePeak;
    datetime peakStop;
    int dailyStops;
    long now;
-   CA1Research() { completed=false; peakStop=0; dailyStops=0; active=false; failed=false; invalid=false; candidates=0; trades=0; admitted=0; net=0; now=0; ArrayInitialize(h,INVALID_HANDLE); }
+   CA1Research() { observePeak=false; completed=false; peakStop=0; dailyStops=0; active=false; failed=false; invalid=false; candidates=0; trades=0; admitted=0; net=0; now=0; ArrayInitialize(h,INVALID_HANDLE); }
    bool Open(string id,A1JournalLevel level)
    {
       mode=level; location=MQLInfoInteger(MQL_TESTER) ? FILE_COMMON : 0;
@@ -169,7 +169,7 @@ public:
    void Capital(datetime stamp,bool peak,double equity,double high,double limit,string affected)
    {
       if(peak) peakStop=stamp; else dailyStops++;
-      Row(J_CAPITAL,JI(stamp)+","+(peak ? "PEAK_BREAKER" : "DAILY_LOSS")+","+JN(equity)+","+
+      Row(J_CAPITAL,JI(stamp)+","+(peak ? (observePeak ? "RESEARCH_PEAK_BREACH" : "PEAK_BREAKER") : "DAILY_LOSS")+","+JN(equity)+","+
           JN(high)+","+JN(limit)+","+JQ(affected),true);
    }
    void Signal(const A1Candidate &c,A1EntryMode style,string session,string left,string suppressed,
@@ -253,9 +253,10 @@ public:
       for(int i=1;i<9;i++) if(h[i]!=INVALID_HANDLE) Flush(i);
       Meta("candidates",JI(candidates)); Meta("admitted",JI(admitted)); Meta("trades",JI(trades));
       if(!completed) invalid=true;
-      Meta("peak_shutdown_utc",peakStop ? JI(peakStop) : "");
+      Meta("first_peak_breach_utc",peakStop ? JI(peakStop) : "");
+      Meta("peak_shutdown_utc",peakStop && !observePeak ? JI(peakStop) : "");
       Meta("daily_shutdowns",JI(dailyStops));
-      Meta("status",invalid || failed ? "INVALID" : peakStop ? "COMPLETED_PEAK_BREAKER" :
+      Meta("status",invalid || failed ? "INVALID" : observePeak ? "COMPLETED_RESEARCH_ONLY" : peakStop ? "COMPLETED_PEAK_BREAKER" :
            dailyStops ? "COMPLETED_DAILY_PROTECTION" : "COMPLETED");
       Meta("valid",invalid || failed ? "false" : "true");
       Flush(J_META);

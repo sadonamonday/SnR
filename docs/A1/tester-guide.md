@@ -36,3 +36,5 @@ $report | Set-Content -Encoding utf8 -LiteralPath "$run\report.md"
 ```
 
 Read **report.md** beside the CSVs. Confirm all seven mappings and inspect the admission funnel before comparisons. If the report fails, preserve the directory and investigate before drawing conclusions. See the [data dictionary](data-dictionary.md). Results remain EXPLORATORY_UNVERIFIED.
+
+A1 0.10 adds ResearchContinueAfterPeak, off by default. A fresh single tester pass may explicitly record the breach and continue for research. Check leverage in the agent and HTML report. The [audit pass](../../results/A1/audit-010/README.md) showed a mismatch and automatic data synchronization outside the test window. A date filter and proxy settings alone do not isolate terminal downloads.

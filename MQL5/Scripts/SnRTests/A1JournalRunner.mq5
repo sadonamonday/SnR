@@ -1,4 +1,5 @@
 #property strict
+#define SNR_A1_PEAK_RESEARCH
 #include <SnR/A1/Lifecycle.mqh>
 int failures=0;
 void Verify7(bool ok,string name)
@@ -70,6 +71,10 @@ void Example(CA1Research &j,int d)
 }
 int OnStart()
 {
+   CSnrPortfolioRisk restricted;
+   Verify7(restricted.StartNew("researchGuard",100000) && !restricted.EnablePeakResearch() &&
+           restricted.Observe(1000,1000,90000,true,true,false,false) && restricted.PeakBlocks() &&
+           restricted.NeedsLiquidation() && !restricted.Ready(),"script cannot override at exactly ten percent");
    CSnrPortfolioRisk old,fresh,recovered;
    long day=1682024400000;
    Verify7(old.StartNew("prior2023",100261.56) && old.Observe(day,day,90693.45,true,true,false,false) &&

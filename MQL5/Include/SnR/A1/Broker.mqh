@@ -368,7 +368,7 @@ private:
       if(closure[k].Overnight()) Fault("OVERNIGHT");
       if(emergency || fault)
       {
-         Close(symbol,o,ticket,units,now>=o.flatten ? "EOD" : (risk.PeakLatched() ? "PEAK_BREAKER" : (risk.DailyLatched() ? "DAILY_LOSS" : "EMERGENCY")));
+         Close(symbol,o,ticket,units,now>=o.flatten ? "EOD" : (risk.PeakBlocks() ? "PEAK_BREAKER" : (risk.DailyLatched() ? "DAILY_LOSS" : "EMERGENCY")));
          return;
       }
       long partial,first;
@@ -550,7 +550,7 @@ private:
       if(feed.entry.state!=PRICED_INTENT) return;
       if(research.failed || fault || !risk.Ready() || StringLen(owned[k].id)>0 || PositionSelect(feed.mapped))
       { Reject(feed,research.failed ? "CSV_WRITE" : fault ? "EXECUTION_HALTED" :
-         !risk.Ready() ? (risk.PeakLatched() ? "PEAK_BREAKER" : risk.DailyLatched() ? "DAILY_LOSS" : "RISK_NOT_READY") :
+         !risk.Ready() ? (risk.PeakBlocks() ? "PEAK_BREAKER" : risk.DailyLatched() ? "DAILY_LOSS" : "RISK_NOT_READY") :
          StringLen(owned[k].id)>0 ? "OWNED_SLOT" : "POSITION_EXISTS"); return; }
       SnrSessionResult session;
       datetime boundary;
@@ -633,12 +633,13 @@ private:
    }
 public:
    CA1Broker() { recovering=false; ready=false; fault=false; sequence=0; lastUTC=0; }
-   bool Initialize(string run,bool create,long owner,long allowed,const A1Policy &settings,string profile)
+   bool Initialize(string run,bool create,long owner,long allowed,const A1Policy &settings,string profile,bool observePeak)
    {
       if(!MQLInfoInteger(MQL_TESTER) || MQLInfoInteger(MQL_OPTIMIZATION) ||
          !SnrId(run) || !A1ValidPolicy(settings) || owner<=0 || allowed<0 ||
          AccountInfoInteger(ACCOUNT_MARGIN_MODE)!=ACCOUNT_MARGIN_MODE_RETAIL_HEDGING ||
          AccountInfoString(ACCOUNT_SERVER)!="XMGlobal-MT5 2" || AccountInfoString(ACCOUNT_CURRENCY)!="ZAR") return false;
+      if(observePeak && !create) return false;
       magic=owner; deviation=allowed; policy=settings;
       string error,manifest=SnrHash("A1/6/"+run+"/"+IntegerToString(owner)+"/"+profile);
       string filename="SnR-foundation-"+run+".bin";
@@ -652,6 +653,8 @@ public:
       if(create)
       {
          if(OrdersTotal() || PositionsTotal() || !risk.StartNew(run,AccountInfoDouble(ACCOUNT_EQUITY)) || !Save()) return false;
+         if(observePeak && !risk.EnablePeakResearch()) return false;
+         research.observePeak=observePeak;
       }
       else
       {
@@ -696,6 +699,7 @@ public:
             string affected="";
             for(int k=0;k<7;k++) if(StringLen(owned[k].id))
                affected+=feeds[k].mapped+"/position="+JI(owned[k].position)+"/order="+JI(owned[k].order)+"|";
+            if(!wasPeak && risk.PeakLatched()) research.Meta("breach_balance",JN(AccountInfoDouble(ACCOUNT_BALANCE)));
             if(!wasPeak && risk.PeakLatched()) research.Capital(now,true,observed,risk.Peak(),.90*risk.Peak(),affected);
             if(!wasDaily && risk.DailyLatched()) research.Capital(now,false,observed,risk.Peak(),.985*risk.DayReference(),affected);
          }

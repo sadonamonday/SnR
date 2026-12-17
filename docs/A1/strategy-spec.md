@@ -137,3 +137,5 @@ Require the designated hedging tester for simulated orders. The profile origin s
 [Controlled tester instructions](tester-guide.md)
 
 A1 0.10 structural target searches also accept confirmed L3_FX_DAY levels aggregated from M15. Other M15 levels remain excluded. Fixed R is unchanged.
+
+A1 0.10 ResearchContinueAfterPeak defaults to false. Only a fresh non-optimizing Strategy Tester run can opt in. Record and persist the first 10% latch normally, bypass only its entry and liquidation effects for that pass and label RESEARCH_ONLY. Recovery retains protection. Daily and other controls continue.

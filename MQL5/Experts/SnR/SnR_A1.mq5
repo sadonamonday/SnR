@@ -1,4 +1,5 @@
 #property strict
+#define SNR_A1_PEAK_RESEARCH
 #include <SnR/A1/Foundation.mqh>
 
 #include <SnR/A1/Broker.mqh>
@@ -41,6 +42,7 @@ input double PartialTriggerR=1.0;
 input double PartialFinalR=3.0;
 input string TesterRunId=""; // Empty keeps analytical replay
 input bool CreateTesterRun=false;
+input bool ResearchContinueAfterPeak=false; // Tester only, log 10% breach and continue
 input long A1Magic=511506;
 input long DeviationPoints=-1;
 CA1Broker broker;
@@ -96,6 +98,8 @@ void SnapshotInputs()
    research.Meta("input.PartialTriggerR",JN(PartialTriggerR));
    research.Meta("input.PartialFinalR",JN(PartialFinalR));
    research.Meta("input.TesterRunId",TesterRunId);
+   research.Meta("input.ResearchContinueAfterPeak",JI(ResearchContinueAfterPeak));
+   research.Meta("capital_mode",ResearchContinueAfterPeak ? "RESEARCH_ONLY" : "PROTECTED");
    research.Meta("input.CreateTesterRun",JI(CreateTesterRun));
    research.Meta("input.A1Magic",JI(A1Magic));
    research.Meta("input.DeviationPoints",JI(DeviationPoints));
@@ -116,7 +120,7 @@ int OnInit()
    thresholds=selected;
    if(status==INIT_SUCCEEDED && (!A1ThresholdsValid(thresholds) || !A1Measured(patterns.proximity) || patterns.proximity<0 || (ContextProfileFile=="" && ExploratoryContextProfile)))
    { reason="INVALID_CONTEXT_INPUTS"; status=INIT_PARAMETERS_INCORRECT; }
-   if(status==INIT_SUCCEEDED && (!A1ValidPolicy(policy) || (CreateTesterRun && TesterRunId=="") ||
+   if(status==INIT_SUCCEEDED && (!A1ValidPolicy(policy) || (ResearchContinueAfterPeak && !CreateTesterRun) || (CreateTesterRun && TesterRunId=="") ||
       (TesterRunId!="" && (!SnrId(TesterRunId) || A1Magic<=0 || FreshnessMs<=0 || ContextProfileFile=="" || DeviationPoints<0 ||
        (!c.reversal && !c.breakout_retest && !c.trend_continuation)))))
    { reason="INVALID_EXECUTION_INPUTS"; status=INIT_PARAMETERS_INCORRECT; }
@@ -151,7 +155,7 @@ int OnInit()
          if(status!=INIT_SUCCEEDED) { research.Error(reason); return status; }
          if((c.reversal || c.breakout_retest || c.trend_continuation) && !EventSetTimer(1))
          { reason="SETUP_TIMER"; status=INIT_FAILED; }
-         else if(TesterRunId!="" && !broker.Initialize(TesterRunId,CreateTesterRun,A1Magic,DeviationPoints,policy,ContextProfileFile))
+         else if(TesterRunId!="" && !broker.Initialize(TesterRunId,CreateTesterRun,A1Magic,DeviationPoints,policy,ContextProfileFile,ResearchContinueAfterPeak))
          { reason="TESTER_RUN_OR_JOURNAL"; status=INIT_FAILED; }
          else { testerOrders=TesterRunId!=""; contextActive=!testerOrders || CreateTesterRun; }
       }
@@ -218,6 +222,7 @@ void OnTradeTransaction(const MqlTradeTransaction &transaction,const MqlTradeReq
 double OnTester()
 {
    research.completed=true;
+   research.Meta("equity_dd_relative_pct",JN(TesterStatistics(STAT_EQUITY_DDREL_PERCENT)));
    research.Meta("equity_dd",JN(TesterStatistics(STAT_EQUITY_DD)));
    research.Meta("balance_dd",JN(TesterStatistics(STAT_BALANCE_DD)));
    research.Meta("tester_profit",JN(TesterStatistics(STAT_PROFIT)));

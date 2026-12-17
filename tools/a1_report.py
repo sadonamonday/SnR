@@ -146,6 +146,57 @@ def sample(n):
     return str(n) + ("*" if n < 30 else "")
 
 
+def audit_breakdown(meta, trades, signals, capital):
+    breach = int(meta["first_peak_breach_utc"] or 0)
+    observed = [e for e in capital if e["reason"] == "RESEARCH_PEAK_BREACH"]
+    require(not meta["peak_shutdown_utc"] and len(observed) == int(bool(breach)), "research peak evidence")
+    out = ["## Research only", "", "The 10% peak stop was observed without enforcement. "
+           "Daily protection remained active. No protected comparison was run.", "",
+           f"Tester leverage 1:{meta.get('leverage', 'unknown')}.",
+           f"Maximum relative equity drawdown {number(meta['equity_dd_relative_pct']):.2f}%. "
+           f"Maximum cash equity drawdown {number(meta['equity_dd']):.2f} {meta['currency']}.", ""]
+    groups = [("All", trades)]
+    if breach:
+        e = observed[0]
+        require(int(e["utc"]) == breach and number(e["equity"]) <= number(e["threshold"]), "breach threshold")
+        start = number(meta["deposit"])
+        equity = number(e["equity"])
+        end = start + number(meta["balance_change"])
+        stamp = datetime.fromtimestamp(breach, timezone.utc).isoformat()
+        out += [f"First breach at {stamp}, peak {e['peak']}, threshold {e['threshold']}, "
+                f"equity {equity:.2f}, balance {meta['breach_balance']}. "
+                f"Equity change through breach {equity-start:+.2f}, from breach to finish {end-equity:+.2f}.",
+                "", "Trade groups use UTC exit time. A trade open at the breach contributes its entire "
+                "result to the later group. Equity changes above include floating profit and loss.", ""]
+        groups += [("Before", [t for t in trades if int(t["out_ms"]) < breach*1000]),
+                   ("At or after", [t for t in trades if int(t["out_ms"]) >= breach*1000])]
+    else:
+        out += ["No 10% breach occurred.", ""]
+    setups = ("REVERSAL", "BREAKOUT_RETEST", "TREND_CONTINUATION")
+    out += ["| Period | Setup | Trades | Win % | Net | PF | Net R | Mean R | Paths | Mean MFE R | Mean MAE R |",
+            "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
+    for period, rows in groups:
+        for setup in ("Portfolio", *setups):
+            subset = [t for t in rows if setup == "Portfolio" or t["setup"] == setup]
+            cash = [number(t["net"]) for t in subset]
+            rs = [number(t["r"]) for t in subset]
+            loss = -sum(x for x in cash if x < 0)
+            paths = [t for t in subset if t["mfe"] and t["mae"]]
+            values = [period, setup, str(len(cash)), fmt(avg([100*(x > 0) for x in cash])),
+                      fmt(sum(cash)), fmt(sum(x for x in cash if x > 0)/loss if loss else None),
+                      fmt(sum(rs)), fmt(avg(rs)), str(len(paths))]
+            values.extend(fmt(avg([number(t[k]) for t in paths])) for k in ("mfe", "mae"))
+            out.append("| " + " | ".join(values) + " |")
+    if signals is not None:
+        counts = Counter((s["reason"], s["setup"]) for s in signals if s["outcome"] == "REJECTED")
+        out += ["", "### Rejections by entry setup", "",
+                "| Reason | Reversal | Breakout retest | Trend continuation | Total |", "|---|---:|---:|---:|---:|"]
+        for reason in sorted({r for r, _ in counts}):
+            ns = [counts[reason, k] for k in setups]
+            out.append("| " + " | ".join([reason, *map(str, ns), str(sum(ns))]) + " |")
+    return out + [""]
+
+
 def report(root, mt5=None):
     meta = {k: r["value"] for k, r in unique(read(root, "run"), "key").items()}
     require(meta["valid"] == "true" and not read(root, "errors"), "invalid run, inspect errors.csv")
@@ -168,7 +219,7 @@ def report(root, mt5=None):
                     index[t["sid"]]["outcome"] == "ADMITTED" for t in trades), "trade linkage")
         observed = Counter(s["outcome"] + "." + s["reason"] for s in signals)
         if "peak_shutdown_utc" in meta:
-            stop = int(meta["peak_shutdown_utc"] or 0)
+            stop = int(meta.get("first_peak_breach_utc", meta["peak_shutdown_utc"]) or 0)
             for signal in signals:
                 phase = "POST_PEAK" if stop and int(signal["utc"]) >= stop else "PRE_PEAK"
                 require(signal["phase"] == phase, "candidate shutdown phase")
@@ -201,6 +252,9 @@ def report(root, mt5=None):
            f"Closed-balance max drawdown from booked deals {dd:.2f}. MT5 equity max drawdown {meta.get('equity_dd', 'unavailable')}.",
            "", "## Admission", "",
            f"{meta['candidates']} candidates, {meta['admitted']} admitted, {n} completed.", ""]
+    if meta.get("capital_mode") == "RESEARCH_ONLY":
+        out[0] += " | RESEARCH ONLY"
+        out[2:2] = audit_breakdown(meta, trades, signals if detail else None, read(root, "capital"))
     for k, v in sorted(counts.items()):
         if not k.startswith("event.") or k.endswith(("FAILED", "CANCEL", "SAFETY", "PARTIAL_RESULT", "SL_CONFIRMED")):
             out.append(f"- {k} {sample(v)}")
