@@ -10,7 +10,7 @@ struct A1Quote
    double bid,ask,point,tick;
    long stops,freeze;
    bool eligible,available,version_ok;
-   string gate;
+   string gate,diagnostics;
 };
 struct A1DailyFill { string lineage; datetime day; };
 

@@ -62,3 +62,5 @@ One row per fully closed position. Partial deals never add rows.
 Run `python tools/a1_report.py docs/A1/example` from the project root with Python 3.10 or later. Substitute the run directory and optionally add `--mt5 path/to/ReportTester.html` for an English 13-column Deals table. Redirect stdout to a new Markdown file. The script rejects invalid or unreconciled evidence. Booked-deal balance drawdown includes charged costs and partial exits. True equity drawdown requires the tester statistic. Run `python -B tools/test_a1_report.py` for offline checks.
 
 The [example](example/report.md) uses synthetic prices, deals and account values. It demonstrates the file format and arithmetic only.
+
+A1 0.10 signals.csv logs first_ms, latest_ms and receipt_ms as delays from candle close for FIRST_QUOTE_SUPERSEDED. Receipt uses the whole-second UTC clock. tick_count includes all ticks strictly after close through latest, including invalid quotes.

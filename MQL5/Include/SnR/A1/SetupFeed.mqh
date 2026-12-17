@@ -45,6 +45,11 @@ void A1JournalCandidate(const A1Candidate &c)
       EnumToString(c.breakoutContext.regime),EnumToString(c.signal.h4.regime),EnumToString(c.signal.h1.regime),c.patterns,c.breakPatterns);
 }
 
+string A1QuoteDelays(long closeMs,long firstMs,long latestMs,long receiptDelay,int ticks)
+{
+   return StringFormat("%I64d,%I64d,%I64d,%d",firstMs-closeMs,latestMs-closeMs,receiptDelay,ticks);
+}
+
 // Fetch the first recorded post-close tick. A missed executable price cannot be chased.
 bool A1FirstQuote(string mapped,datetime now,const SnrOffsetInterval &offset[],CA1Entry &entry,A1Quote &q)
 {
@@ -66,7 +71,12 @@ bool A1FirstQuote(string mapped,datetime now,const SnrOffsetInterval &offset[],C
    q.bid=tick.bid; q.ask=tick.ask;
    long trade,orders;
    q.gate="";
-   if(tick.time_msc!=latest.time_msc || tick.bid!=latest.bid || tick.ask!=latest.ask) q.gate="FIRST_QUOTE_SUPERSEDED";
+   if(tick.time_msc!=latest.time_msc || tick.bid!=latest.bid || tick.ask!=latest.ask)
+   {
+      q.gate="FIRST_QUOTE_SUPERSEDED";
+      q.diagnostics=A1QuoteDelays(start-1,tick.time_msc,latest.time_msc,
+         q.receipt_ms-(long)entry.selected.signal.m15.closed*1000,n);
+   }
    else if(PositionSelect(mapped)) q.gate="POSITION_EXISTS";
    else if(!SymbolInfoDouble(mapped,SYMBOL_POINT,q.point)) q.gate="POINT_UNAVAILABLE";
    else if(!SymbolInfoDouble(mapped,SYMBOL_TRADE_TICK_SIZE,q.tick)) q.gate="TICK_SIZE_UNAVAILABLE";

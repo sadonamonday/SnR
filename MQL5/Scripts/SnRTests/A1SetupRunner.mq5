@@ -331,6 +331,7 @@ void LastRetest5()
 }
 int OnStart()
 {
+   Check(A1QuoteDelays(900000,900003,900578,1000,4)=="3,578,1000,4","superseded delays and inclusive tick count");
    ConfirmationLow();
    for(int d=-1;d<=1;d+=2)
    {

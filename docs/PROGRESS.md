@@ -116,3 +116,5 @@ Ready for the [first manual development test](A1/tester-guide.md). A1 and tempor
 A1 0.10 audit on a1-audit-fixes from tag A1-0.9. SetupRunner covers the post-B confirmation low.
 
 ContextRunner compares A1 0.10 swings against a closed-prefix extrema scan on the frozen 64 bars and a truncated replay.
+
+SetupRunner checks first-quote diagnostics. Admission and reason precedence remain unchanged.

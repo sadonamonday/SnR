@@ -133,7 +133,7 @@ public:
          StartFile(J_COUNTS,"counts","reason,n") && StartFile(J_ERRORS,"errors","utc,reason") &&
          StartFile(J_DEALS,"deals","run,deal,tid,order,symbol,side,leg,lots,price,gross,commission,swap,server_ms") &&
          (mode==A1_JOURNAL_SUMMARY ||
-         (StartFile(J_SIGNALS,"signals","run,sid,utc,pair,dir,setup,sub,session,left_min,h4_s,h4_ema,h4_regdir,h1_s,h1_ema,h1_regdir,reg,adx,atr_ratio,atr15,src,tf,lineage,ver,lo,hi,age,bounces,visits,compression,opp,o,h,l,c,mask,aligned,dev,conf,mode,entry,inv,sl,tp,spread,ratio,outcome,reason,suppressed,order,h4_alignment,confirmed_aligned,pre_break_regime,phase") &&
+         (StartFile(J_SIGNALS,"signals","run,sid,utc,pair,dir,setup,sub,session,left_min,h4_s,h4_ema,h4_regdir,h1_s,h1_ema,h1_regdir,reg,adx,atr_ratio,atr15,src,tf,lineage,ver,lo,hi,age,bounces,visits,compression,opp,o,h,l,c,mask,aligned,dev,conf,mode,entry,inv,sl,tp,spread,ratio,outcome,reason,suppressed,order,h4_alignment,confirmed_aligned,pre_break_regime,phase,first_ms,latest_ms,receipt_ms,tick_count") &&
           StartFile(J_EVENTS,"management","run,sid,tid,utc,event,old,new,lots,reason,code,order"))) &&
          (mode!=A1_JOURNAL_DEBUG || StartFile(J_DEBUG,"debug","utc,sid,detail"));
    }
@@ -173,7 +173,7 @@ public:
           JN(high)+","+JN(limit)+","+JQ(affected),true);
    }
    void Signal(const A1Candidate &c,A1EntryMode style,string session,string left,string suppressed,
-               string outcome,string reason,double price,double spread,double stop,double target,ulong order)
+               string outcome,string reason,double price,double spread,double stop,double target,ulong order,string diagnostics="")
    {
       if(!active) return;
       candidates++;
@@ -193,7 +193,8 @@ public:
          JI(z.version)+","+JN(z.lower)+","+JN(z.upper)+","+JI(z.age)+","+JI(z.bounces)+","+JI(z.visits)+","+JN(z.compression)+","+JN(z.opposing_distance)+","+
          JN(f.bar.open)+","+JN(f.bar.high)+","+JN(f.bar.low)+","+JN(f.bar.close)+","+JMasks(c)+","+EnumToString(style)+","+
          JP(price)+","+JN(c.invalidation)+","+JP(stop)+","+JP(target)+","+(spread>=0 ? JN(spread) : "")+","+ratio+","+
-         outcome+","+JQ(reason)+","+suppressed+","+(order ? JI(order) : "")+","+JContext(c)+","+phase);
+         outcome+","+JQ(reason)+","+suppressed+","+(order ? JI(order) : "")+","+JContext(c)+","+phase+","+
+         (reason=="FIRST_QUOTE_SUPERSEDED" ? diagnostics : ",,,"));
       Debug(c.id,c.patterns+" break="+c.breakPatterns+" prior_regime="+EnumToString(c.breakoutContext.regime));
    }
    void Trade(const A1Candidate &c,const A1Plan &p,const A1Life &life,ulong tid,ulong order,

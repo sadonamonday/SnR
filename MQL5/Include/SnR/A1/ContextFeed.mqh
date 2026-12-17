@@ -117,7 +117,7 @@ public:
       awaiting=false;
       double spread=entry.quote.bid>0 ? entry.quote.ask-entry.quote.bid : -1;
       research.Signal(entry.selected,style,signalSession,signalMinutes,suppressed,outcome,reason,
-                      entry.price,spread,plannedSL,plannedTP,order);
+                      entry.price,spread,plannedSL,plannedTP,order,entry.quote.diagnostics);
    }
    A1TrailData trail;
    double fee,slippage;
