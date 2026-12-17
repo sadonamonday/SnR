@@ -135,3 +135,5 @@ The offline report verifies the independent account deal extract against each po
 Require the designated hedging tester for simulated orders. The profile origin seeds analytical replay. Earlier closes build state and watches without creating journal candidates, orders or locks before tester start. Convert broker deal prices to integer points before calculating volume-weighted fills. Calculate milestone elapsed times on the same broker tick clock and export lifecycle timestamps in UTC. Tester CSVs go to Common Files. New A1 safety checkpoints use the exclusive Common Files journal under SnR_A1/state. Creation rejects existing IDs. Recovery requires explicit selection. Before creation, verify the scheduled origin, predecessor and closed warmup across all 21 series. Use the first scheduled H4 block at or after 77 days before the scoring year, retaining the first profile block for 2023. The normal 251-bar admission gate still applies.
 
 [Controlled tester instructions](tester-guide.md)
+
+A1 0.10 structural target searches also accept confirmed L3_FX_DAY levels aggregated from M15. Other M15 levels remain excluded. Fixed R is unchanged.

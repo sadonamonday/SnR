@@ -118,3 +118,5 @@ A1 0.10 audit on a1-audit-fixes from tag A1-0.9. SetupRunner covers the post-B c
 ContextRunner compares A1 0.10 swings against a closed-prefix extrema scan on the frozen 64 bars and a truncated replay.
 
 SetupRunner checks first-quote diagnostics. Admission and reason precedence remain unchanged.
+
+ManagementRunner covers previous FX day targeting and ordinary M15 exclusion in both directions.

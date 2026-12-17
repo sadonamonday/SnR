@@ -67,7 +67,7 @@ bool A1Target(const A1Candidate &c,const A1Level &zones[],datetime at,A1Plan &p)
       {
          A1Level z=zones[i];
          if(z.symbol!=c.zone.symbol || z.confirmed<=0 || z.confirmed>at || z.support==buy ||
-            (z.frame!=PERIOD_H1 && z.frame!=PERIOD_H4) || d*(z.centre-entry)<=0) continue;
+            (z.frame!=PERIOD_H1 && z.frame!=PERIOD_H4 && !(z.frame==PERIOD_M15 && z.kind==L3_FX_DAY)) || d*(z.centre-entry)<=0) continue;
          double edge=buy ? z.lower : z.upper;
          double best=buy ? nearest.lower : nearest.upper;
          if(!nearest.confirmed || d*(edge-best)<0 ||

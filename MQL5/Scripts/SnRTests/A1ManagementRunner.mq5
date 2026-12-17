@@ -69,6 +69,11 @@ void Plans6(int d)
    zones[2]=Opposite6(d,100+d*.8); zones[2].confirmed=100002;
    Check6(A1Size(c,zones,100001,policy,g,10000,95,p) && !p.fallback && p.zone=="near" &&
       p.target==10000+d*200,"nearest known opposing edge and H1 ATR offset");
+   zones[1].frame=PERIOD_M15;
+   Check6(A1Size(c,zones,100001,policy,g,10000,95,p) && p.zone=="far","ordinary M15 excluded");
+   zones[1].kind=L3_FX_DAY;
+   Check6(A1Size(c,zones,100001,policy,g,10000,95,p) && p.zone=="near" &&
+      p.target==10000+d*200,"previous FX day eligible despite M15 origin");
    zones[1].lower=0;
    Check6(A1FillTarget(p,10000+d*10,target) && target==10000+d*200,"structural target frozen across fill and level changes");
    Check6(A1RewardOK(p,125,95) && !A1RewardOK(p,124.99,95),"net reward boundary includes costs");
