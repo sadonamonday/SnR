@@ -39,8 +39,8 @@ void Swings()
       e.threshold==3 && e.confirmed==140,"inclusive confirmation with earlier timestamp and frozen threshold");
    A1Swing saved=e;
    b=Bar(140,10,13,10,11);
-   Check(s.Advance(4,b,150,1,e) && !e.high && e.price==9 && e.extreme_open==130 &&
-      e.threshold==2 && saved.price==12,"opposite candidate starts at confirmation close");
+   Check(s.Advance(4,b,150,1,e) && !e.high && e.price==1 && e.extreme_open==130 &&
+      e.threshold==2 && saved.price==12,"opposite candidate uses confirmation low");
    Check(s.Direction(4)==A1_UNKNOWN,"insufficient confirmed swings");
    b=Bar(150,11,14,10,12); s.Advance(5,b,160,1,e);
    b=Bar(160,12,13,11,12); s.Advance(6,b,170,1,e);
@@ -54,7 +54,7 @@ bool Same(const A1FrameView &a,const A1FrameView &b)
       a.ratio==b.ratio && a.swing==b.swing && a.ema_dir==b.ema_dir && a.regression==b.regression &&
       a.regime==b.regime && a.confirmed==b.confirmed && (!a.confirmed ||
       (a.event.extreme_open==b.event.extreme_open && a.event.confirmed==b.event.confirmed &&
-       a.event.high==b.event.high && a.event.price==b.event.price && a.event.threshold==b.event.threshold));
+       a.event.afterExtreme==b.event.afterExtreme && a.event.high==b.event.high && a.event.price==b.event.price && a.event.threshold==b.event.threshold));
 }
 void Replay()
 {
@@ -72,9 +72,9 @@ void Replay()
       if(full.view.confirmed)
       {
          A1Swing e=full.view.event;
-         parity=parity && n<ArrayRange(expectedSwing,0) && (int)e.high==(int)expectedSwing[n][0] &&
-            e.extreme_open==(datetime)expectedSwing[n][1] && Near(e.price,expectedSwing[n][2]) &&
-            Near(e.threshold,expectedSwing[n][3]) && e.confirmed==(datetime)expectedSwing[n][4];
+         parity=parity && n<ArrayRange(auditSwing,0) && (int)e.high==(int)auditSwing[n][0] &&
+            e.extreme_open==(datetime)auditSwing[n][1] && Near(e.price,auditSwing[n][2]) &&
+            Near(e.threshold,auditSwing[n][3]) && e.confirmed==(datetime)auditSwing[n][4];
          n++;
       }
       if(i<33) available=available && full.view.regime==REG_UNKNOWN;
@@ -85,7 +85,7 @@ void Replay()
       causal=causal && shortRun.Advance(b,3600,b.time+3600,fixtureThresholds) && Same(prefix[i],shortRun.view);
    }
    Check(causal,"forming and duplicate bars rejected; 40-row truncated replay equals full prefix");
-   Check(parity && n==ArrayRange(expectedSwing,0),"all archived Phase 1 swing events match");
+   Check(parity && n==ArrayRange(auditSwing,0),"0.10 closed-prefix swing oracle");
    Check(available,"unknown until prior 20 ATR readings exist");
    A1FrameView v=full.view;
    Check(Near(v.atr,.001853486815982569) && Near(v.ratio,.9398128232575819),"Phase 1 ATR and preceding mean");

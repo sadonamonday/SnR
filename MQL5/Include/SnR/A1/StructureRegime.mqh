@@ -37,10 +37,12 @@ struct A1Swing
    datetime extreme_open,confirmed;
    double price,threshold,afterExtreme;
 };
+struct A1SwingBar { int index; datetime stamp; double high,low,threshold; };
 class CA1Swings
 {
 private:
-   bool started;
+   bool started,waiting,failed;
+   A1SwingBar tail[];
    A1Swing candidate,oldHigh,newHigh,oldLow,newLow;
    void Seed(bool high,int i,datetime stamp,double price,double threshold)
    {
@@ -50,9 +52,10 @@ private:
 public:
    CA1Swings()
    {
-      started=false;
+      started=false; waiting=false; failed=false;
       ZeroMemory(oldHigh); ZeroMemory(newHigh); ZeroMemory(oldLow); ZeroMemory(newLow);
    }
+   bool Failed() const { return failed; }
    bool Advance(int i,const MqlRates &b,datetime end,double threshold,A1Swing &event)
    {
       if(!SnrPositive(threshold)) return false;
@@ -62,8 +65,21 @@ public:
          Seed(high,i,b.time,high ? b.high : b.low,threshold);
          started=true;
       }
+      if(waiting)
+      {
+         Seed(candidate.high,i,b.time,candidate.high ? b.high : b.low,threshold);
+         waiting=false;
+      }
       if(candidate.high && b.high>candidate.price) Seed(true,i,b.time,b.high,threshold);
       else if(!candidate.high && b.low<candidate.price) Seed(false,i,b.time,b.low,threshold);
+      if(i==candidate.index) ArrayResize(tail,0);
+      else
+      {
+         int n=ArraySize(tail);
+         if(ArrayResize(tail,n+1,16)!=n+1) { failed=true; return false; }
+         tail[n].index=i; tail[n].stamp=b.time; tail[n].threshold=threshold;
+         tail[n].high=b.high; tail[n].low=b.low;
+      }
       if(i>candidate.index)
          candidate.afterExtreme=candidate.high ? MathMin(candidate.afterExtreme,b.low) :
                                                 MathMax(candidate.afterExtreme,b.high);
@@ -72,7 +88,21 @@ public:
       event=candidate; event.confirmed=end;
       if(event.high) { oldHigh=newHigh; newHigh=event; }
       else { oldLow=newLow; newLow=event; }
-      Seed(!event.high,i,b.time,b.close,threshold);
+      // Only strictly later bars qualify. Retain the suffix for the next turn.
+      candidate.high=!event.high;
+      waiting=ArraySize(tail)==0;
+      if(!waiting)
+      {
+         int best=0;
+         for(int j=1;j<ArraySize(tail);j++)
+            if(candidate.high ? tail[j].high>tail[best].high : tail[j].low<tail[best].low) best=j;
+         A1SwingBar origin=tail[best];
+         Seed(candidate.high,origin.index,origin.stamp,candidate.high ? origin.high : origin.low,origin.threshold);
+         if(!ArrayRemove(tail,0,best+1)) { failed=true; return false; }
+         for(int j=0;j<ArraySize(tail);j++)
+            candidate.afterExtreme=candidate.high ? MathMin(candidate.afterExtreme,tail[j].low) :
+                                                    MathMax(candidate.afterExtreme,tail[j].high);
+      }
       return true;
    }
    A1Direction Direction(int i) const
@@ -162,6 +192,7 @@ public:
       }
       view.regression=A1Sign(view.ols_atr);
       view.confirmed=count>=14 && swings.Advance(i,b,end,t.reversal*atr,view.event);
+      if(swings.Failed()) return false;
       view.swing=swings.Direction(i);
       view.regime=A1Classify(view.ratio,view.adx,view.ema_slope,t);
       return true;
