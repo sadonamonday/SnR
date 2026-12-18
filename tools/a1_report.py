@@ -6,7 +6,7 @@ from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 from pathlib import Path
-from statistics import mean
+from statistics import mean, median
 
 
 def require(ok, reason):
@@ -149,7 +149,9 @@ def sample(n):
 def audit_breakdown(meta, trades, signals, capital):
     breach = int(meta["first_peak_breach_utc"] or 0)
     observed = [e for e in capital if e["reason"] == "RESEARCH_PEAK_BREACH"]
-    require(not meta["peak_shutdown_utc"] and len(observed) == int(bool(breach)), "research peak evidence")
+    require(not meta["peak_shutdown_utc"] and bool(observed) == bool(breach) and
+            (meta.get("capital_mode") == "RESEARCH_PAST_BREACH" or len(observed) <= 1) and
+            all(number(e["equity"]) <= number(e["threshold"]) for e in observed), "research peak evidence")
     out = ["## Research only", "", "The 10% peak stop was observed without enforcement. "
            "Daily protection remained active. No protected comparison was run.", "",
            f"Tester leverage 1:{meta.get('leverage', 'unknown')}.",
@@ -197,6 +199,52 @@ def audit_breakdown(meta, trades, signals, capital):
     return out + [""]
 
 
+def feasibility_table(trades, rows):
+    groups = defaultdict(list)
+    index = unique([r for r in rows if r["stage"] == "TRADE"], "sid")
+    require(set(index) == {t["sid"] for t in trades}, "feasibility trade linkage")
+    for t in trades:
+        r = index[t["sid"]]
+        require(r["setup"] == t["setup"] and r["symbol"] == t["pair"], "feasibility identity")
+        groups[r["zone_frame"], t["setup"]].append((t, r))
+    out = ["", "## Stop and target feasibility", "",
+           "Completed trades. Medians and MFE shares use available measurements.", "",
+           "| Frame | Setup | Count | Median stop ATR | Median reach ratio | TP % | EOD % | MFE ≥1R % | ≥1.5R % | ≥2R % |",
+           "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|"]
+    for (frame, setup), group in sorted(groups.items()):
+        values = [frame, setup, str(len(group))]
+        for key in ("stop_atr", "reach_ratio"):
+            measurements = [number(r[key]) for _, r in group if r[key]]
+            values.append(fmt(median(measurements) if measurements else None))
+        for reason in ("DEAL_REASON_TP", "EOD"):
+            values.append(fmt(avg([100*(t["exit"] == reason) for t, _ in group])))
+        paths = [number(t["mfe"]) for t, _ in group if t["mfe"]]
+        values.extend(fmt(avg([100*(v+1e-10 >= k) for v in paths])) for k in (1, 1.5, 2))
+        out.append("| " + " | ".join(values) + " |")
+    return out
+
+
+def audit_tables(root, meta, trades, counts):
+    rows = read(root, "feasibility")
+    plans = unique([r for r in rows if r["stage"] == "PLAN"], "sid")
+    require(all(t["sid"] in plans for t in trades), "missing plan")
+    out = feasibility_table(trades, rows)
+    quotes = read(root, "first_quotes")
+    by_symbol = Counter("quote." + q["symbol"] + "." + q["outcome"] for q in quotes)
+    require(by_symbol == {k: v for k, v in counts.items() if k.startswith("quote.")}, "quote counts")
+    out += ["", "## First quotes", "", "| Symbol | Evaluated | Success | Superseded | Other rejection |",
+            "|---|---:|---:|---:|---:|"]
+    for symbol in meta["instruments"].split():
+        outcomes = Counter(q["outcome"] for q in quotes if q["symbol"] == symbol)
+        total = sum(outcomes.values())
+        ok, superseded = outcomes["SUCCESS"], outcomes["FIRST_QUOTE_SUPERSEDED"]
+        out.append(f"| {symbol} | {total} | {ok} | {superseded} | {total-ok-superseded} |")
+    out += ["", "## P3 evaluations", "", "| Condition | M15 | H1 |", "|---|---:|---:|"]
+    for key in sorted(k[7:] for k in meta if k.startswith("P3.M15.")):
+        out.append(f"| {key} | {meta['P3.M15.'+key]} | {meta['P3.H1.'+key]} |")
+    return out
+
+
 def report(root, mt5=None):
     meta = {k: r["value"] for k, r in unique(read(root, "run"), "key").items()}
     require(meta["valid"] == "true" and not read(root, "errors"), "invalid run, inspect errors.csv")
@@ -225,7 +273,7 @@ def report(root, mt5=None):
                 require(signal["phase"] == phase, "candidate shutdown phase")
                 observed["candidates." + phase + "." + signal["setup"]] += 1
         observed.update("event." + e["event"] for e in events)
-        require(observed == {k: n for k, n in counts.items() if not k.startswith("path.")}, "event/candidate counters")
+        require(observed == {k: n for k, n in counts.items() if not k.startswith(("path.", "quote.", "swing.", "L1."))}, "event/candidate counters")
     reconcile(meta, trades, deals)
     if mt5:
         check_html(mt5, deals)
@@ -252,12 +300,14 @@ def report(root, mt5=None):
            f"Closed-balance max drawdown from booked deals {dd:.2f}. MT5 equity max drawdown {meta.get('equity_dd', 'unavailable')}.",
            "", "## Admission", "",
            f"{meta['candidates']} candidates, {meta['admitted']} admitted, {n} completed.", ""]
-    if meta.get("capital_mode") == "RESEARCH_ONLY":
-        out[0] += " | RESEARCH ONLY"
+    if meta.get("capital_mode") in ("RESEARCH_ONLY", "RESEARCH_PAST_BREACH"):
+        out[0] += " | " + meta["capital_mode"]
         out[2:2] = audit_breakdown(meta, trades, signals if detail else None, read(root, "capital"))
     for k, v in sorted(counts.items()):
         if not k.startswith("event.") or k.endswith(("FAILED", "CANCEL", "SAFETY", "PARTIAL_RESULT", "SL_CONFIRMED")):
             out.append(f"- {k} {sample(v)}")
+    if meta.get("ea") == "SnR_A1-0.11":
+        out += audit_tables(root, meta, trades, counts)
     out += ["", "## Entry path and exits", ""]
     for key, label in [("mfe","MFE R"), ("mae","MAE R"), ("hold_s","holding seconds"), ("t05","+0.5R seconds"),
                        ("t1","+1R seconds"), ("t15","+1.5R seconds"), ("t2","+2R seconds"), ("t3","+3R seconds")]:

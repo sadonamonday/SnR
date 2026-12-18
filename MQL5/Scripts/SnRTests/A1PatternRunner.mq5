@@ -31,6 +31,21 @@ void Mirror(A1Swing &s[])
 }
 void Geometry4()
 {
+   for(int d=-1;d<=1;d+=2)
+   {
+      A1PatternOptions opt={false,true,true,true,false,false,.5};
+      CA1Patterns book; book.Init("EURUSD",900,opt);
+      double prices[4]={1,1.004,1.0018,1.0042};
+      bool ok=true;
+      for(int i=0;i<=15;i++)
+      {
+         double x=prices[i/5],mid=d>0 ? 1.0035 : 1.0065;
+         ok=ok && Step(book,i,Bar4(i,mid,mid+.001,mid-.001,mid),.001,i%5==0 ? i : -1,
+                       (i/5%2==1)==(d>0),d>0 ? x : 2.01-x);
+      }
+      Check(ok && book.Count()==1 && book.Current(0).family==P2_TRIANGLE &&
+            book.Current(0).direction==d && book.flags[NOT_ENOUGH_SWINGS]==4,"triangle excludes wedge, P3 short history");
+   }
    A1Pattern p;
    A1Swing s[4];
    s[0]=Turn(0,true,110,1); s[1]=Turn(2,false,102,3);
@@ -64,6 +79,12 @@ void Doubles4()
 {
    A1PatternOptions opt={true,false,false,false,false,false,.5};
    CA1Patterns book;
+   book.Init("EURUSD",900,opt);
+   Check(Step(book,0,Bar4(0,1,1.001,1,1),.001,0,false,1) &&
+      Step(book,1,Bar4(1,1,1.002,1,1.002),.001,1,true,1.002) &&
+      Step(book,2,Bar4(2,1.002,1.002,.9996,.9997),.001) &&
+      Step(book,3,Bar4(3,1,1.001,1,1.0001),.001) &&
+      Step(book,4,Bar4(4,1,1.001,1,1.0001),.001) && !book.Count(),"failed first turn stays abandoned");
    for(int scenario=0;scenario<4;scenario++)
    {
       book.Init("EURUSD",900,opt);

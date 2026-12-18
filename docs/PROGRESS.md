@@ -122,3 +122,5 @@ SetupRunner checks first-quote diagnostics. Admission and reason precedence rema
 ManagementRunner covers previous FX day targeting and ordinary M15 exclusion in both directions.
 
 A1 0.10 audit complete. [Single research pass and verification](../results/A1/audit-010/README.md). 267 targeted native checks plus breach reporting passed. Effective leverage 1:100 and unintended terminal history sync prevent treating this as a clean baseline.
+
+2026-12-18 | [A1 0.11 audit](A1/implementation-progress.md) · 401 native and 14 offline checks passed. Frozen [single-pass settings](../results/A1/audit-011/A1audit011.ini). No deployment.

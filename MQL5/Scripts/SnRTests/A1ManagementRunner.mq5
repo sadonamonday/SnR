@@ -1,4 +1,5 @@
 #property strict
+#define SNR_A1_PEAK_RESEARCH
 #include <SnR/A1/Broker.mqh>
 int failures=0;
 void Check6(bool pass,string label)
@@ -71,6 +72,12 @@ void Plans6(int d)
       p.target==10000+d*200,"nearest known opposing edge and H1 ATR offset");
    zones[1].frame=PERIOD_M15;
    Check6(A1Size(c,zones,100001,policy,g,10000,95,p) && p.zone=="far","ordinary M15 excluded");
+   for(int kind=L3_LONDON;kind<=L3_NEW_YORK;kind++)
+   {
+      zones[1].kind=(A1LevelKind)kind;
+      Check6(A1Size(c,zones,100001,policy,g,10000,95,p) && !p.fallback && p.target==10000+d*200,
+             "previous session structural target");
+   }
    zones[1].kind=L3_FX_DAY;
    Check6(A1Size(c,zones,100001,policy,g,10000,95,p) && p.zone=="near" &&
       p.target==10000+d*200,"previous FX day eligible despite M15 origin");

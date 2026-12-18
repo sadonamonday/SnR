@@ -63,13 +63,37 @@ private:
    {
       A1EntryState before=entry.state;
       entry.Service(at,execution.view.bars,invalid);
-      if(entry.state!=before && entry.state==ENTRY_IDLE) Verdict("REJECTED",entry.reason);
+      if(entry.state!=before && entry.state==ENTRY_IDLE)
+      {
+         if(before==WAITING_QUOTE)
+         {
+            // No usable tick by the deadline. Leave the two tick stamps and deltas empty.
+            long lag=(research.now-(long)entry.selected.signal.m15.closed)*1000;
+            long evaluation=(long)TimeTradeServer()*1000;
+            research.Quote(entry.selected,mapped,JI(evaluation-lag)+",,,"+JI(evaluation)+",0,,",entry.reason);
+         }
+         Verdict("REJECTED",entry.reason);
+      }
    }
    bool Recognize(datetime at,const datetime &due[],const MqlRates &bars[],const A1Thresholds &t,bool detail)
    {
       if(due[1]==at && !detectors[1].Advance(bars[1],higher[0].view)) return false;
       if(due[0]==at && (!execution.Advance(bars[0],900,at,t) ||
                          !detectors[0].Advance(bars[0],execution.view))) return false;
+      if(at>=testStart && research.run!="")
+      {
+         MqlDateTime dt; TimeToStruct(at,dt);
+         string key=pair+"."+JI(dt.year);
+         if(due[0]==at && execution.view.confirmed) research.Count("swing."+key+".M15");
+         for(int k=1;k<=2;k++)
+            if(due[k]==at && higher[k-1].view.confirmed)
+            {
+               string frame=k==1 ? ".H1" : ".H4";
+               research.Count("swing."+key+frame);
+               if(levelsEnabled && source==A1_LEVEL_SWING && higher[k-1].view.atr>0 && A1Measured(higher[k-1].view.atr))
+                  research.Count("L1."+key+frame);
+            }
+      }
       if(due[0]==at) trail.Observe(bars[0],execution.view);
       return true;
    }
@@ -121,6 +145,12 @@ public:
    }
    A1TrailData trail;
    double fee,slippage;
+   bool LockFill(string id,datetime utc)
+   {
+      SnrSessionResult result;
+      datetime day;
+      return A1CalendarAt(pair,utc,uk,ny,windows,result,day) && entry.RecordFill(id,day);
+   }
    bool Session(datetime utc,SnrSessionResult &result,datetime &boundary)
    {
       datetime civil;
@@ -161,12 +191,16 @@ public:
       q.version_ok=listed && A1VersionActive(entry.selected,active);
       if(!q.eligible) q.gate=!calendar ? "CALENDAR_UNAVAILABLE" : !session.eligible ? "SESSION_"+session.reason : "SESSION_DAY_CHANGED";
       else if(q.available && !q.version_ok) q.gate=listed ? "VERSION_INACTIVE" : "LEVEL_LOOKUP_FAILED";
-      if(!entry.Price(q,freshness) && entry.state==ENTRY_IDLE)
+      bool priced=entry.Price(q,freshness);
+      if(priced || entry.state==ENTRY_IDLE)
+         research.Quote(entry.selected,mapped,q.quoteFields,priced ? "SUCCESS" : entry.reason);
+      if(!priced && entry.state==ENTRY_IDLE)
       {
          entry.quote=q;
          Verdict("REJECTED",entry.reason);
       }
    }
+   long FlagCount(int frame,int reason) const { return detectors[frame].flags[reason]; }
    void EnablePatterns(const A1PatternOptions &config)
    {
       patternsEnabled=true;

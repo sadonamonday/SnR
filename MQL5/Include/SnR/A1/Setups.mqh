@@ -25,7 +25,7 @@ struct A1Candidate
    datetime contact;
    double invalidation,frozenATR;
    int mask,alignedMask,developing,confirmedMask;
-   bool geometric,candle;
+   bool geometric,candle,patternConflict;
 };
 struct A1RetestWatch
 {
@@ -63,6 +63,7 @@ bool A1Nearer(const A1Level &a,const A1Level &b,double close)
 }
 bool A1PatternGate(A1Candidate &c,const A1Pattern &patterns[],A1PatternFilter mode,double tolerance)
 {
+   c.patternConflict=false;
    c.mask=0; c.alignedMask=0; c.developing=0; c.confirmedMask=0;
    c.confirmedAligned=""; c.patterns=""; c.geometric=false; c.candle=false;
    for(int i=0;i<ArraySize(patterns);i++)
@@ -75,6 +76,29 @@ bool A1PatternGate(A1Candidate &c,const A1Pattern &patterns[],A1PatternFilter mo
       c.mask|=bit;
       if(p.state==DEVELOPING) c.developing|=bit;
       else c.confirmedMask|=bit;
+      if(InpA1PatternGateV2==ON)
+      {
+         datetime signal=c.signal.m15.closed;
+         double pad=tolerance*c.signal.m15.atr;
+         double lo=c.zone.lower-pad,hi=c.zone.upper+pad;
+         int at=p.detected+p.age;
+         double boundary=p.direction>0 ? p.upper.At(at) : p.lower.At(at);
+         if(p.family==P5_CANDLE)
+         {
+            if(!(p.pin || p.engulf || p.big_shadow) || p.candleClose>signal ||
+               (p.seconds==900 ? p.candleClose!=signal : p.seconds!=3600 || signal-p.candleClose>1800) ||
+               p.candleHigh<lo || p.candleLow>hi) continue;
+         }
+         else if(p.family==P6_INSIDE)
+         {
+            if(p.state!=BROKEN_OUT || !p.breakout || signal-p.breakout>1800 || boundary<lo || boundary>hi) continue;
+         }
+         else if((p.extreme<lo || p.extreme>hi) && (boundary<lo || boundary>hi)) continue;
+         if(p.family==P1_DOUBLE && p.state==DEVELOPING && p.firstTurn>0 &&
+            p.firstTurn==c.zone.origin && p.seconds==PeriodSeconds(c.zone.frame)) continue;
+         if(p.direction==-c.direction && (p.state==CONFIRMED || p.state==BROKEN_OUT))
+            c.patternConflict=true;
+      }
       if(p.direction!=c.direction) continue;
       bool geometric=p.family<=P4_WEDGE;
       if(geometric)
@@ -113,6 +137,7 @@ bool A1PatternGate(A1Candidate &c,const A1Pattern &patterns[],A1PatternFilter mo
       c.patterns+="|";
    }
    if(mode==A1_PATTERN_OFF) return true;
+   if(c.patternConflict) return false;
    if(mode==A1_PATTERN_GEOMETRIC_ONLY) return c.geometric;
    if(mode==A1_PATTERN_CANDLE_ONLY) return c.candle;
    return c.geometric || c.candle;
@@ -165,7 +190,7 @@ private:
       A1Regime label=c.family==BREAKOUT_RETEST ? c.breakoutContext.regime : f.h1.regime;
       bool aligned=A1PatternGate(c,patterns,config.pattern,proximity);
       if(!A1SetupRegime(c.family,c.direction,label,config.regime)) c.reason="REGIME";
-      else if(!aligned) c.reason="PATTERN";
+      else if(!aligned) c.reason=c.patternConflict ? "PATTERN_CONFLICT" : "PATTERN";
       else if(!f.warm) c.reason="WARMUP";
       else if(!f.session || f.m15.closed>=f.cutoff) c.reason="SESSION";
       int n=ArraySize(candidates);
@@ -244,6 +269,18 @@ private:
       }
       return true;
    }
+   void Contact(A1Pullback &p,const A1SetupFrame &f,const A1Level &zones[],double low,double high)
+   {
+      int d=p.direction;
+      double margin=proximity*f.m15.atr;
+      for(int j=0;j<ArraySize(zones);j++)
+      {
+         A1Level z=zones[j];
+         if(z.support!=(d>0) || z.confirmed>f.bar.time ||
+            low>z.upper+margin || high<z.lower-margin) continue;
+         if(!p.contact || A1Nearer(z,p.zone,f.bar.close)) { p.zone=z; p.contact=f.bar.time; }
+      }
+   }
    bool Continuations(const A1SetupFrame &f,const A1Level &zones[],const A1Pattern &patterns[])
    {
       for(int i=ArraySize(pulls)-1;i>=0;i--)
@@ -253,14 +290,7 @@ private:
          p.extreme=d>0 ? MathMin(p.extreme,f.bar.low) : MathMax(p.extreme,f.bar.high);
          double retrace=(p.b.price-p.extreme)/(p.b.price-p.a.price);
          if(age>12 || retrace>.60 || d*(p.extreme-p.a.price)<0) { ArrayRemove(pulls,i,1); continue; }
-         double margin=proximity*f.m15.atr;
-         for(int j=0;j<ArraySize(zones);j++)
-         {
-            A1Level z=zones[j];
-            if(z.support!=(d>0) || z.confirmed>f.bar.time ||
-               f.bar.low>z.upper+margin || f.bar.high<z.lower-margin) continue;
-            if(!p.contact || A1Nearer(z,p.zone,f.bar.close)) { p.zone=z; p.contact=f.bar.time; }
-         }
+         Contact(p,f,zones,f.bar.low,f.bar.high);
          pulls[i]=p;
          double range=f.bar.high-f.bar.low;
          bool trigger=d>0 ? f.bar.close>f.previous.high : f.bar.close<f.previous.low;
@@ -281,11 +311,16 @@ private:
       if(last.confirmed && last.high!=b.high && b.index>last.index && b.index-last.index<=12 &&
          d*(b.price-last.price)>=2*f.m15.atr)
       {
+         double extreme=b.counter_price>0 ? b.counter_price : b.price;
+         double retrace=(b.price-extreme)/(b.price-last.price);
+         if(retrace>.60 || d*(extreme-last.price)<0) { last=b; return true; }
          int n=ArraySize(pulls);
          if(ArrayResize(pulls,n+1,8)!=n+1) return false;
          ZeroMemory(pulls[n]);
          pulls[n].a=last; pulls[n].b=b; pulls[n].direction=d; pulls[n].start=f.m15.bars;
-         pulls[n].atr=f.m15.atr; pulls[n].extreme=b.afterExtreme;
+         pulls[n].atr=f.m15.atr; pulls[n].extreme=extreme;
+         if(b.counter_price>0)
+            Contact(pulls[n],f,zones,d>0 ? extreme : f.bar.low,d>0 ? f.bar.high : extreme);
       }
       last=b;
       return true;

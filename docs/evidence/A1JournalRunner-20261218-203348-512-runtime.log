@@ -1,0 +1,39 @@
+CS	0	20:33:54.087	A1JournalRunner (EURUSD,H1)	PASS script cannot override at exactly ten percent
+OH	0	20:33:54.087	A1JournalRunner (EURUSD,H1)	PASS April 2023 latch from recorded values
+CL	0	20:33:54.087	A1JournalRunner (EURUSD,H1)	PASS explicit restore retains peak latch
+OM	0	20:33:54.087	A1JournalRunner (EURUSD,H1)	PASS independent capital, prior latch intact
+OJ	0	20:33:54.087	A1JournalRunner (EURUSD,H1)	PASS confirmed instance only, H4 relative side
+NJ	0	20:33:54.087	A1JournalRunner (EURUSD,H1)	PASS pre-break context
+EL	0	20:33:54.087	A1JournalRunner (EURUSD,H1)	PASS milestones use elapsed broker time independently of UTC offset
+FQ	0	20:33:54.087	A1JournalRunner (EURUSD,H1)	PASS executable five-digit price does not add a phantom tick to 2R
+IK	0	20:33:54.089	A1JournalRunner (EURUSD,H1)	A1 CSV SnR_A1\fixture0-1797626034-3209\
+FD	0	20:33:54.094	A1JournalRunner (EURUSD,H1)	PASS unique output 0
+LP	0	20:33:54.094	A1JournalRunner (EURUSD,H1)	PASS executable path stops before exit 1
+FI	0	20:33:54.094	A1JournalRunner (EURUSD,H1)	PASS terminal deal only, no later quote 1
+EH	0	20:33:54.094	A1JournalRunner (EURUSD,H1)	PASS executable path stops before exit -1
+MM	0	20:33:54.094	A1JournalRunner (EURUSD,H1)	PASS terminal deal only, no later quote -1
+PE	0	20:33:54.100	A1JournalRunner (EURUSD,H1)	PASS one breaker observation 0
+OG	0	20:33:54.122	A1JournalRunner (EURUSD,H1)	PASS one trade per lifecycle 0
+KR	0	20:33:54.122	A1JournalRunner (EURUSD,H1)	PASS mode selection 0
+CD	0	20:33:54.122	A1JournalRunner (EURUSD,H1)	PASS debug isolation 0
+KS	0	20:33:54.122	A1JournalRunner (EURUSD,H1)	A1 CSV SnR_A1\fixture1-1797626034-37645\
+LI	0	20:33:54.127	A1JournalRunner (EURUSD,H1)	PASS unique output 1
+EM	0	20:33:54.127	A1JournalRunner (EURUSD,H1)	PASS executable path stops before exit 1
+KN	0	20:33:54.127	A1JournalRunner (EURUSD,H1)	PASS terminal deal only, no later quote 1
+EE	0	20:33:54.128	A1JournalRunner (EURUSD,H1)	PASS executable path stops before exit -1
+QF	0	20:33:54.128	A1JournalRunner (EURUSD,H1)	PASS terminal deal only, no later quote -1
+QN	0	20:33:54.133	A1JournalRunner (EURUSD,H1)	PASS one breaker observation 1
+MJ	0	20:33:54.150	A1JournalRunner (EURUSD,H1)	PASS one trade per lifecycle 1
+HO	0	20:33:54.168	A1JournalRunner (EURUSD,H1)	PASS mode selection 1
+LO	0	20:33:54.168	A1JournalRunner (EURUSD,H1)	PASS debug isolation 1
+EG	0	20:33:54.169	A1JournalRunner (EURUSD,H1)	A1 CSV SnR_A1\fixture2-1797626034-83356\
+HM	0	20:33:54.173	A1JournalRunner (EURUSD,H1)	PASS unique output 2
+PF	0	20:33:54.173	A1JournalRunner (EURUSD,H1)	PASS executable path stops before exit 1
+JS	0	20:33:54.173	A1JournalRunner (EURUSD,H1)	PASS terminal deal only, no later quote 1
+LR	0	20:33:54.174	A1JournalRunner (EURUSD,H1)	PASS executable path stops before exit -1
+DK	0	20:33:54.174	A1JournalRunner (EURUSD,H1)	PASS terminal deal only, no later quote -1
+PJ	0	20:33:54.179	A1JournalRunner (EURUSD,H1)	PASS one breaker observation 2
+JM	0	20:33:54.194	A1JournalRunner (EURUSD,H1)	PASS one trade per lifecycle 2
+DD	0	20:33:54.215	A1JournalRunner (EURUSD,H1)	PASS mode selection 2
+ER	0	20:33:54.216	A1JournalRunner (EURUSD,H1)	PASS debug isolation 2
+CD	0	20:33:54.216	A1JournalRunner (EURUSD,H1)	fixture failures: 0

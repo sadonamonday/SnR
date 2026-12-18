@@ -120,7 +120,7 @@ void Continuations5(int d)
       bool ok=engine.Advance(f,empty,p);
       f=Frame(1,105,106,104,104,d); f.m15.confirmed=true; f.m15.event.high=d>0;
       f.m15.event.index=300; f.m15.event.price=d>0 ? 106 : 114;
-      f.m15.event.afterExtreme=f.m15.event.price;
+      f.m15.event.counter_price=0;
       f.m15.atr=scenario==4 ? 5.01 : 5;
       f.m15.event.confirmed=f.m15.closed; f.m15.event.extreme_open=f.bar.time;
       ok=ok && engine.Advance(f,empty,p);
@@ -158,7 +158,7 @@ void ConfirmationLow()
    ok=ok && !swings.Advance(300,f.bar,f.m15.closed,.001,f.m15.event) && engine.Advance(f,z,p);
    f=Frame(2,1.0028,1.0029,1.001,1.002); f.m15.atr=.001;
    f.m15.confirmed=swings.Advance(301,f.bar,f.m15.closed,.001,f.m15.event);
-   ok=ok && f.m15.confirmed && f.m15.event.afterExtreme==1.001 && engine.Advance(f,z,p);
+   ok=ok && f.m15.confirmed && f.m15.event.counter_price==1.001 && engine.Advance(f,z,p);
    f=Frame(3,1.002,1.0022,1.0017,1.0019); f.m15.atr=.001;
    ok=ok && engine.Advance(f,z,p);
    f=Frame(4,1.0018,1.0027,1.0017,1.0026); f.m15.atr=.001;
@@ -180,14 +180,32 @@ void Patterns5()
    p[0].known=epoch5; p[0].id="P1"; p[0].direction=1; p[0].family=P1_DOUBLE;
    p[0].state=DEVELOPING; p[0].extreme=103.5;
    Check(A1PatternGate(c,p,A1_PATTERN_GEOMETRIC_ONLY,.5) && c.geometric,"aligned developing P1 within exact proximity");
-   p[0].extreme=103.51;
+   p[0].seconds=3600; p[0].firstTurn=epoch5; c.zone.frame=PERIOD_H1; c.zone.origin=epoch5;
+   Check(!A1PatternGate(c,p,A1_PATTERN_ALIGNED,.5),"self-origin developing P1 excluded");
+   InpA1PatternGateV2=OFF_LEGACY;
+   Check(A1PatternGate(c,p,A1_PATTERN_ALIGNED,.5),"legacy accepts same turn");
+   InpA1PatternGateV2=ON;
+   p[0].firstTurn=0; p[0].extreme=103.51;
    Check(!A1PatternGate(c,p,A1_PATTERN_ALIGNED,.5) && A1PatternGate(c,p,A1_PATTERN_OFF,.5),"far geometry excluded and pattern off bypasses gate");
    p[0].family=P5_CANDLE; p[0].pin=true; p[0].big_shadow=true; p[0].state=CONFIRMED;
+   p[0].candleLow=101; p[0].candleHigh=104; p[0].candleClose=c.signal.m15.closed-1800;
+   Check(A1PatternGate(c,p,A1_PATTERN_ALIGNED,.5),"H1 candle at 30 minutes");
+   p[0].candleClose--;
+   Check(!A1PatternGate(c,p,A1_PATTERN_ALIGNED,.5),"stale H1 candle");
+   p[0].seconds=900; p[0].candleClose=c.signal.m15.closed; p[0].candleLow=103.51;
+   Check(!A1PatternGate(c,p,A1_PATTERN_ALIGNED,.5),"distant candle");
+   p[0].candleLow=101;
+   A1Pattern conflict[2]; conflict[0]=p[0]; conflict[1]=p[0]; conflict[1].direction=-1;
+   Check(!A1PatternGate(c,conflict,A1_PATTERN_ALIGNED,.5) && c.patternConflict,"confirmed opposition veto");
+   conflict[1].state=DEVELOPING;
+   Check(A1PatternGate(c,conflict,A1_PATTERN_ALIGNED,.5),"developing opposition ignored");
    Check(A1PatternGate(c,p,A1_PATTERN_CANDLE_ONLY,.5) && StringFind(c.patterns,"BIG_SHADOW")>=0 &&
       !A1PatternGate(c,p,A1_PATTERN_GEOMETRIC_ONLY,.5),"P5 candle-only and geometry-only modes");
    p[0].family=P6_INSIDE; p[0].state=BROKEN_OUT; p[0].breakout=epoch5+901;
    c.family=BREAKOUT_RETEST;
    Check(!A1PatternGate(c,p,A1_PATTERN_ALIGNED,.5),"future inside breakout unavailable");
+   p[0].upper.price=101; p[0].breakout=epoch5-901;
+   Check(!A1PatternGate(c,p,A1_PATTERN_ALIGNED,.5),"old inside breakout");
    p[0].breakout=epoch5+900;
    Check(A1PatternGate(c,p,A1_PATTERN_ALIGNED,.5),"B confirmed inside breakout available");
    p[0].direction=-1;
@@ -218,6 +236,26 @@ A1Quote Quote5(const A1Candidate &c)
    q.tick=.25; q.point=.01; q.stops=25; q.freeze=10;
    q.available=true; q.eligible=true; q.version_ok=true;
    return q;
+}
+void AreaAudit()
+{
+   CA1Entry e;
+   CSnrPortfolioRisk risk;
+   A1Candidate c=Sample5(0);
+   c.zone.lower=1.08; c.zone.upper=1.0812; c.zone.frame=PERIOD_H1;
+   long day=(long)c.signal.day*1000;
+   A1Quote q=Quote5(c);
+   bool ok=risk.StartNew("area",10000) && risk.Observe(day,day,10000,true,true,false,false) &&
+      e.Offer(c,A1_MARKET_CONFIRMATION) && e.Price(q,30) && e.Reserve(risk,45) &&
+      e.Reconcile(risk,20,0,20,false) && e.Reconcile(risk,0,0,0,true);
+   c=Sample5(1); c.lineage="other"; c.zone.frame=PERIOD_H4; c.signal.m15.atr=.001;
+   c.zone.lower=1.0805; c.zone.upper=1.083;
+   Check(ok && !e.Offer(c,A1_MARKET_CONFIRMATION) && e.reason=="DAILY_AREA_LOCK","Monday overlapping H4 long");
+   c.signal.m15.closed+=900; c.direction=-1;
+   Check(e.Offer(c,A1_MARKET_CONFIRMATION),"Monday opposite side");
+   e.Service(c.signal.cutoff,0,false);
+   c.signal.day+=86400; c.signal.m15.closed+=86400; c.signal.cutoff+=86400; c.direction=1;
+   Check(e.Offer(c,A1_MARKET_CONFIRMATION),"Tuesday same area");
 }
 void Entry5(int d)
 {
@@ -329,10 +367,45 @@ void LastRetest5()
    Check(ok && engine.Advance(f,empty,p) && engine.chosen==0 && engine.candidates[0].invalidation==99,
          "B sixteenth bar allowed and retest wick frozen");
 }
+void PullAudit(int d)
+{
+   for(int j=0;j<3;j++)
+   {
+      CA1Setups engine; A1Config cfg=SetupConfig(); cfg.trend_continuation=true; engine.Init(cfg,.5);
+      A1Pattern p[]; A1Level z[1],empty[];
+      z[0]=Zone5(d);
+      double cp=j==0 ? 1.001 : j==1 ? 1.0019 : 1.0016;
+      double later=j==1 ? 1.0017 : 1.0018;
+      z[0].lower=d>0 ? 1.0016 : 2.01-1.0019;
+      z[0].upper=d>0 ? 1.0019 : 2.01-1.0016;
+      bool ok=true;
+      for(int i=0;i<4;i++)
+      {
+         A1SetupFrame f=Frame(i,1.0019,1.0028,i==1 ? cp : later,i==3 ? 1.0027 : j==0 ? 1.0018 : 1.002);
+         f.previous.high=1.0024; f.m15.atr=.001; f.m15.confirmed=i<2;
+         f.m15.event.price=i==0 ? 1 : 1.003;
+         f.m15.event.index=297+i; f.m15.event.confirmed=f.m15.closed;
+         f.m15.event.extreme_open=f.bar.time-1800; f.m15.event.high=(i==1)==(d>0);
+         f.h1.regime=d>0 ? REG_BULLISH_TREND : REG_BEARISH_TREND;
+         if(d<0)
+         {
+            double low=f.bar.low;
+            f.bar.low=2.01-f.bar.high; f.bar.high=2.01-low;
+            f.bar.open=2.01-f.bar.open; f.bar.close=2.01-f.bar.close;
+            f.previous.low=2.01-f.previous.high; f.m15.event.price=2.01-f.m15.event.price;
+         }
+         if(i==1) f.m15.event.counter_price=d>0 ? cp : 2.01-cp;
+         ok=ok && (i==1 ? engine.Advance(f,z,p) : engine.Advance(f,empty,p));
+      }
+      double expected=MathMin(cp,later);
+      Check(ok && (j==0 ? !ArraySize(engine.candidates) : engine.chosen==0 &&
+         engine.candidates[0].invalidation==(d>0 ? expected : 2.01-expected)),"confirmation-only contact and mirrored retrace "+JI(j));
+   }
+}
 int OnStart()
 {
    Check(A1QuoteDelays(900000,900003,900578,1000,4)=="3,578,1000,4","superseded delays and inclusive tick count");
-   ConfirmationLow();
+   AreaAudit(); PullAudit(1); PullAudit(-1); ConfirmationLow();
    for(int d=-1;d<=1;d+=2)
    {
       Reversals5(d); Retests5(d); Continuations5(d); Entry5(d);

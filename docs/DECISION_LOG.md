@@ -128,3 +128,7 @@ Owner requests independent tester state, explicit restart, scheduled warmup, cap
 Owner requests five scoped fixes and one exploratory 2023-24 A1-00 pass, forward off, fresh ID, tester-only peak observation enabled. Preserve A0, costs, parameters, other controls and holdout. No normal-protection comparison run or latch reset.
 
 A1 0.10 evidence limitation. MT5 applied 1:100 despite the requested 1000 setting. Its temporary terminal automatically downloaded later history despite proxy configuration. No holdout evaluation, protected comparison, rerun, leverage policy change or deployment authorized by this evidence.
+
+## 2026-12-18 A1 0.11 audit · Master §§3–8, 10–11
+
+Owner authorizes reconciling 0.10 against all 13 [audit rules](A1/strategy-spec.md), including renamed inputs, the tester-only non-latching peak observation and a single 2023–24 A1-00 pass. Freeze existing preset, calendar, costs and thresholds. Use a fresh ID, peak observation on, no optimization, forward split, later market data or post-result changes. No A0 policy change, deployment or reset.

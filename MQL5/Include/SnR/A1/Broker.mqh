@@ -268,7 +268,7 @@ private:
          SnrExecutionLedger ledger;
          long partial,first;
          if(!ReadLedger(feed.mapped,o,ledger,partial,first,offset) || !ledger.Locked() || ledger.OccupiesSlot()) return;
-         if(!feed.entry.RecordFill(o.id)) { Fault("FILL_LOCK"); return; }
+         if(!feed.LockFill(o.id,(datetime)(first/1000))) { Fault("FILL_LOCK"); return; }
          if(!o.validatedUnits && ledger.FilledUnits()>0)
          {
             double initial=ledger.FilledUnits()*o.plan.terms.volume_unit*
@@ -360,7 +360,9 @@ private:
       if(o.cancel && feed.entry.state!=OWNED_FILL) Cancel(symbol,o);
       if(!FindPosition(symbol,o,ticket)) { Fault("POSITION_OWNERSHIP"); return; }
       if(!ticket) { Finish(feed,o,k,offset,now); return; }
-      if(!feed.entry.RecordFill(o.id)) Fault("FILL_ID");
+      datetime fillUTC;
+      if(!feed.entry.HasFill() && (SnrConvertTime(offset,(datetime)PositionGetInteger(POSITION_TIME),true,fillUTC)!=SNR_TIME_OK ||
+         !feed.LockFill(o.id,fillUTC))) Fault("FILL_ID");
       long units;
       if(!A1Grid(PositionGetDouble(POSITION_VOLUME),o.plan.terms.volume_unit,units))
       { Fault("POSITION_VOLUME"); return; }
@@ -560,6 +562,17 @@ private:
       bool sized=A1BuildPlan(feed,policy,now,plan);
       feed.plannedSL=plan.terms.stop_points*plan.point;
       feed.plannedTP=plan.target*plan.point;
+      // Sizing can reject before target construction. Price a diagnostic copy only.
+      double diagnosticTP=feed.plannedTP;
+      if(!sized && !plan.target && plan.terms.stop_points>0 && plan.entry>0 && plan.terms.tick_points>0)
+      {
+         A1Level snapshot[];
+         A1Plan diagnostic=plan;
+         if(feed.levels.Active(snapshot) && A1Target(feed.entry.selected,snapshot,now,diagnostic))
+            diagnosticTP=diagnostic.target*diagnostic.point;
+      }
+      research.Feasibility(feed.entry.selected,"PLAN",feed.entry.price,feed.plannedSL,diagnosticTP,
+                           (session.flatten_utc-now)/60.0);
       if(!sized) { Reject(feed,plan.reason); return; }
       MqlTradeRequest r={}; MqlTradeResult result={}; MqlTradeCheckResult check={};
       bool pending=feed.entry.mode==A1_STOP_CONFIRMATION;
@@ -641,7 +654,8 @@ public:
          AccountInfoString(ACCOUNT_SERVER)!="XMGlobal-MT5 2" || AccountInfoString(ACCOUNT_CURRENCY)!="ZAR") return false;
       if(observePeak && !create) return false;
       magic=owner; deviation=allowed; policy=settings;
-      string error,manifest=SnrHash("A1/6/"+run+"/"+IntegerToString(owner)+"/"+profile);
+      string error,manifest=SnrHash("A1/0.11/"+run+"/"+IntegerToString(owner)+"/"+profile+"/"+
+         EnumToString(InpA1SwingSeed)+"/"+EnumToString(InpA1PatternGateV2)+"/"+EnumToString(InpA1LockMode)+"/"+JI(observePeak));
       string filename="SnR-foundation-"+run+".bin";
       bool legacy=FileIsExist(filename);
       bool persistent=FileIsExist("SnR_A1\\state\\"+filename,FILE_COMMON);
@@ -694,13 +708,16 @@ public:
          double observed=AccountInfoDouble(ACCOUNT_EQUITY);
          if(!risk.Observe((long)now*1000,(long)boundary*1000,observed,true,
                           !PositionsTotal() && !OrdersTotal(),overdue,false)) Fault("EQUITY_OBSERVATION");
-         if((!wasPeak && risk.PeakLatched()) || (!wasDaily && risk.DailyLatched()))
+         bool breach=research.observePeak ? observed<=.90*risk.Peak() && research.peakDay!=boundary :
+                     !wasPeak && risk.PeakLatched();
+         if(breach || (!wasDaily && risk.DailyLatched()))
          {
             string affected="";
             for(int k=0;k<7;k++) if(StringLen(owned[k].id))
                affected+=feeds[k].mapped+"/position="+JI(owned[k].position)+"/order="+JI(owned[k].order)+"|";
-            if(!wasPeak && risk.PeakLatched()) research.Meta("breach_balance",JN(AccountInfoDouble(ACCOUNT_BALANCE)));
-            if(!wasPeak && risk.PeakLatched()) research.Capital(now,true,observed,risk.Peak(),.90*risk.Peak(),affected);
+            if(breach && !research.peakStop) research.Meta("breach_balance",JN(AccountInfoDouble(ACCOUNT_BALANCE)));
+            if(breach) research.peakDay=boundary;
+            if(breach) research.Capital(now,true,observed,risk.Peak(),.90*risk.Peak(),affected);
             if(!wasDaily && risk.DailyLatched()) research.Capital(now,false,observed,risk.Peak(),.985*risk.DayReference(),affected);
          }
          if(savedPeak!=risk.Peak() || savedDay!=risk.DayReference() ||

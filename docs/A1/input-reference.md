@@ -89,3 +89,14 @@ The EA prints the unique output directory under MT5 Common/Files/SnR_A1. See the
 ## Part 8 presets
 
 [Five active experiment presets A1-00 through A1-04](../../results/A1/presets/) use the same 35 input names and fixed risk settings. Only the listed setup or filter selection and the independent TesterRunId differ. See [manual testing](tester-guide.md).
+
+## A1 0.11 controls
+
+| Input | Default | Alternative |
+|---|---|---|
+| InpA1SwingSeed | EXTREME | CLOSE_LEGACY |
+| InpA1PatternGateV2 | ON | OFF_LEGACY |
+| InpA1LockMode | LINEAGE_AND_AREA | LINEAGE_LEGACY |
+| InpA1ResearchPastPeakBreach | false | true only for a fresh tester research pass |
+
+See [audit rules](strategy-spec.md) for interaction with PatternFilterMode and capital protection. ResearchContinueAfterPeak is retired.

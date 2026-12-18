@@ -88,7 +88,7 @@ int OnStart()
            "independent capital, prior latch intact");
    A1Candidate c={}; c.direction=1; c.family=REVERSAL; c.signal.h4.swing=A1_BEARISH;
    A1Pattern list[2]={};
-   list[0].family=P5_CANDLE; list[0].direction=1; list[0].pin=true; list[0].state=CONFIRMED; list[0].id="yes";
+   list[0].family=P5_CANDLE; list[0].direction=1; list[0].pin=true; list[0].state=CONFIRMED; list[0].id="yes"; list[0].seconds=900;
    list[1]=list[0]; list[1].state=DEVELOPING; list[1].id="no";
    A1PatternGate(c,list,A1_PATTERN_OFF,.5);
    Verify7(JContext(c)=="OPPOSED,yes=P5_CANDLE/PIN|,","confirmed instance only, H4 relative side");

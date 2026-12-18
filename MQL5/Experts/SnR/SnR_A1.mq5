@@ -42,7 +42,7 @@ input double PartialTriggerR=1.0;
 input double PartialFinalR=3.0;
 input string TesterRunId=""; // Empty keeps analytical replay
 input bool CreateTesterRun=false;
-input bool ResearchContinueAfterPeak=false; // Tester only, log 10% breach and continue
+input bool InpA1ResearchPastPeakBreach=false; // Tester only, log 10% breach and continue
 input long A1Magic=511506;
 input long DeviationPoints=-1;
 CA1Broker broker;
@@ -54,7 +54,7 @@ bool journalOpen=false;
 void SnapshotInputs()
 {
    research.Meta("run",research.run);
-   research.Meta("ea","SnR_A1-0.10");
+   research.Meta("ea","SnR_A1-0.11");
    research.Meta("spec","A1-Part8");
    research.Meta("start_server",JI(TimeCurrent()));
    research.Meta("deposit",JN(initialBalance));
@@ -98,8 +98,11 @@ void SnapshotInputs()
    research.Meta("input.PartialTriggerR",JN(PartialTriggerR));
    research.Meta("input.PartialFinalR",JN(PartialFinalR));
    research.Meta("input.TesterRunId",TesterRunId);
-   research.Meta("input.ResearchContinueAfterPeak",JI(ResearchContinueAfterPeak));
-   research.Meta("capital_mode",ResearchContinueAfterPeak ? "RESEARCH_ONLY" : "PROTECTED");
+   research.Meta("input.InpA1SwingSeed",EnumToString(InpA1SwingSeed));
+   research.Meta("input.InpA1PatternGateV2",EnumToString(InpA1PatternGateV2));
+   research.Meta("input.InpA1LockMode",EnumToString(InpA1LockMode));
+   research.Meta("input.InpA1ResearchPastPeakBreach",JI(InpA1ResearchPastPeakBreach));
+   research.Meta("capital_mode",InpA1ResearchPastPeakBreach ? "RESEARCH_PAST_BREACH" : "PROTECTED");
    research.Meta("input.CreateTesterRun",JI(CreateTesterRun));
    research.Meta("input.A1Magic",JI(A1Magic));
    research.Meta("input.DeviationPoints",JI(DeviationPoints));
@@ -114,20 +117,21 @@ int OnInit()
                               DetectCandles,DetectInsideBars,PatternProximityM15ATR};
    A1Policy policy={TargetMode,PositionManagementMode,StopLossATRBuffer,MaxSpreadToStopRatio,
                     FixedTargetR,StructuralFallbackR,PartialTriggerR,PartialFinalR};
+   string runID=TesterRunId+(InpA1ResearchPastPeakBreach ? "-RESEARCH_PAST_BREACH" : "");
    string reason;
    int status=A1InitStatus(c,(bool)MQLInfoInteger(MQL_TESTER),(bool)MQLInfoInteger(MQL_OPTIMIZATION),reason);
    A1Thresholds selected={SwingReversalATR,CompressionATRRatio,TrendADX,RangeADX,EMASlopeThreshold};
    thresholds=selected;
    if(status==INIT_SUCCEEDED && (!A1ThresholdsValid(thresholds) || !A1Measured(patterns.proximity) || patterns.proximity<0 || (ContextProfileFile=="" && ExploratoryContextProfile)))
    { reason="INVALID_CONTEXT_INPUTS"; status=INIT_PARAMETERS_INCORRECT; }
-   if(status==INIT_SUCCEEDED && (!A1ValidPolicy(policy) || (ResearchContinueAfterPeak && !CreateTesterRun) || (CreateTesterRun && TesterRunId=="") ||
+   if(status==INIT_SUCCEEDED && (!A1ValidPolicy(policy) || (InpA1ResearchPastPeakBreach && !CreateTesterRun) || (CreateTesterRun && TesterRunId=="") ||
       (TesterRunId!="" && (!SnrId(TesterRunId) || A1Magic<=0 || FreshnessMs<=0 || ContextProfileFile=="" || DeviationPoints<0 ||
        (!c.reversal && !c.breakout_retest && !c.trend_continuation)))))
    { reason="INVALID_EXECUTION_INPUTS"; status=INIT_PARAMETERS_INCORRECT; }
    if(status==INIT_SUCCEEDED)
    {
       initialBalance=AccountInfoDouble(ACCOUNT_BALANCE);
-      journalOpen=research.Open(TesterRunId,ResearchJournalLevel);
+      journalOpen=research.Open(runID,ResearchJournalLevel);
       if(!journalOpen) { research.Error("CSV_OPEN"); research.Close(); return INIT_FAILED; }
       SnapshotInputs();
       research.Checkpoint();
@@ -155,7 +159,7 @@ int OnInit()
          if(status!=INIT_SUCCEEDED) { research.Error(reason); return status; }
          if((c.reversal || c.breakout_retest || c.trend_continuation) && !EventSetTimer(1))
          { reason="SETUP_TIMER"; status=INIT_FAILED; }
-         else if(TesterRunId!="" && !broker.Initialize(TesterRunId,CreateTesterRun,A1Magic,DeviationPoints,policy,ContextProfileFile,ResearchContinueAfterPeak))
+         else if(TesterRunId!="" && !broker.Initialize(runID,CreateTesterRun,A1Magic,DeviationPoints,policy,ContextProfileFile,InpA1ResearchPastPeakBreach))
          { reason="TESTER_RUN_OR_JOURNAL"; status=INIT_FAILED; }
          else { testerOrders=TesterRunId!=""; contextActive=!testerOrders || CreateTesterRun; }
       }
@@ -165,8 +169,9 @@ int OnInit()
    return status;
 }
 
-void PumpA1(bool signals)
+void PumpA1(bool signals,string caller)
 {
+   research.caller=caller;
    if(!contextActive && !testerOrders) return;
    datetime utc;
    static datetime lastKnown=0;
@@ -213,11 +218,11 @@ void PumpA1(bool signals)
    }
    broker.Pump(context,contextOffsets,utc,signals && contextActive);
 }
-void OnTick() { PumpA1(true); }
-void OnTimer() { PumpA1(true); }
+void OnTick() { PumpA1(true,"OnTick"); }
+void OnTimer() { PumpA1(true,"OnTimer"); }
 void OnTradeTransaction(const MqlTradeTransaction &transaction,const MqlTradeRequest &request,const MqlTradeResult &result)
 {
-   PumpA1(false);
+   PumpA1(false,"OnTradeTransaction");
 }
 double OnTester()
 {
@@ -234,6 +239,14 @@ void OnDeinit(const int reason)
    if(!journalOpen) return;
    for(int k=0;k<7;k++) context[k].Verdict("UNRESOLVED","RUN_END");
    broker.FinishRun();
+   if(contextActive)
+      for(int frame=0;frame<2;frame++)
+         for(int j=0;j<=FLAG_OK;j++)
+         {
+            long total=0;
+            for(int k=0;k<7;k++) total+=context[k].FlagCount(frame,j);
+            research.Meta("P3."+string(frame ? "H1." : "M15.")+EnumToString((A1FlagResult)j),JI(total));
+         }
    research.Meta("end_server",JI(TimeCurrent()));
    research.Meta("deinit",JI(reason));
    if(testerOrders) research.Account(initialBalance);

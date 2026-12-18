@@ -1,0 +1,56 @@
+ML	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS triangle excludes wedge, P3 short history
+IG	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS triangle excludes wedge, P3 short history
+PN	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS P2 ascending on actual uneven indices
+FQ	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS P2 descending mirror
+DH	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS P2 inadequate common-interval narrowing
+MR	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS P4 rising bearish
+MS	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS P4 falling bullish
+IG	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS P4 parallel lines rejected
+NS	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS P3 bull flag fitted parallel pullback
+JG	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS P3 deep and overlong pullbacks rejected
+IH	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS P3 bear flag mirror
+LQ	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS P1 double top four-bar minimum and inclusive tolerance
+OO	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS P1 excessive separation rejected
+GI	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS failed first turn stays abandoned
+FP	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS P1 observed second test before C
+QR	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS P1 frozen detection ATR and distinct later C reference
+KJ	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS duplicate bar cannot redraw
+IR	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS strict neckline buffer
+HN	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS subsequent breakout without same-bar retest
+JI	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS later retest timestamp
+RS	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS P1 observed second test before C
+ER	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS P1 frozen detection ATR and distinct later C reference
+GI	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS duplicate bar cannot redraw
+RI	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS P1 confirmed wrong-side close invalidates
+NQ	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS P1 observed second test before C
+ID	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS P1 frozen detection ATR and distinct later C reference
+CK	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS duplicate bar cannot redraw
+MN	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS 12 originating closes expire unused geometry
+RS	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS expired geometry never resurrected
+NH	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS P1 observed second test before C
+OS	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS P1 developing A breach
+ON	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS P5 native precision pin, engulf and BIG_SHADOW
+PK	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS strict outer range and independent engulf
+CE	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS P5 bearish mirror
+HS	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS zero range rejected
+GF	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS P6 neutral with frozen mother
+DS	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS P6 close chooses direction
+MK	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS P6 neutral with frozen mother
+JG	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS P6 close chooses direction
+KO	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS P6 neutral with frozen mother
+PD	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS P6 equality and timeframe-equivalent expiry
+OE	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS P6 neutral with frozen mother
+DR	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS P6 equality and timeframe-equivalent expiry
+EK	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS disabled families suppressed
+DK	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS P2 geometry precedes directional close
+IR	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS triangle break uses frozen ATR
+HE	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS P2 geometry precedes directional close
+QJ	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS projected opposite boundary breach
+DO	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS P2 geometry precedes directional close
+GQ	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS projected apex ends geometry
+RH	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS flag published from confirmed impulse and consolidation
+PH	0	20:33:06.017	A1PatternRunner (EURUSD,H1)	PASS intrabar pullback beyond half invalidates flag
+DP	0	20:33:06.018	A1PatternRunner (EURUSD,H1)	PASS conflict and inclusive M15 tolerance preserve both contexts
+GL	0	20:33:06.018	A1PatternRunner (EURUSD,H1)	PASS zone intersects breakout boundary
+LG	0	20:33:06.018	A1PatternRunner (EURUSD,H1)	PASS truncated pattern replay matches longer prefix through A1 feed
+ME	0	20:33:06.018	A1PatternRunner (EURUSD,H1)	fixture failures: 0

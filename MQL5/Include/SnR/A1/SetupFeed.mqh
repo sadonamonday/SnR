@@ -89,6 +89,11 @@ bool A1FirstQuote(string mapped,datetime now,const SnrOffsetInterval &offset[],C
    for(int i=OrdersTotal()-1;i>=0 && !StringLen(q.gate);i--)
       if(!OrderGetTicket(i)) q.gate="ORDER_LOOKUP_FAILED";
       else if(OrderGetString(ORDER_SYMBOL)==mapped) q.gate="ORDER_EXISTS";
+   double point=SymbolInfoDouble(mapped,SYMBOL_POINT);
+   q.quoteFields=StringFormat("%I64d,%I64d,%I64d,%I64d",start-1,tick.time_msc,latest.time_msc,
+      start-1+q.receipt_ms-(long)entry.selected.signal.m15.closed*1000);
+   q.quoteFields+=","+IntegerToString(n-first)+","+(point>0 ? DoubleToString((latest.bid-tick.bid)/point,0) : "")+
+      ","+(point>0 ? DoubleToString((latest.ask-tick.ask)/point,0) : "");
    q.available=!StringLen(q.gate);
    return true;
 }

@@ -1,0 +1,122 @@
+DM	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS no measured reversal-only configuration
+MG	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS measured geometry available for breakout
+LF	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS restart preserves peak latch, pending exposure and ticket identities
+QL	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS EOD waits for verified flat without duplicate close
+IR	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS adverse fill cuts risk downward on broker grid
+QP	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS structural stop outward with frozen signal ATR and no extra spread
+KN	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS cost-inclusive 0.5 percent equity and no double spread
+DD	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS fixed R recalculated from actual fill
+JJ	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS configured buffer
+NN	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS invalid clearance rejected without widening
+PH	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS over-budget minimum rejected
+QK	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS odd volume floors and falls back before entry
+HR	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS both halves must meet minimum
+GS	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS M1 sole target is 3R
+RG	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS spread cap uses executable distance
+EP	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS missing structural zone fallback
+KM	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS nearest known opposing edge and H1 ATR offset
+CI	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS ordinary M15 excluded
+IQ	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS previous session structural target
+EL	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS previous session structural target
+OI	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS previous FX day eligible despite M15 origin
+LE	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS structural target frozen across fill and level changes
+OJ	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS net reward boundary includes costs
+HM	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS invalid nearby structure never falls through
+DM	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS reversal has no measured move
+DD	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS missing breakout height rejected
+DO	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS frozen breakout height
+KK	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS impulse projected from pullback extreme
+GE	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS measured target capped by nearer structure
+ON	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS structural stop outward with frozen signal ATR and no extra spread
+MP	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS cost-inclusive 0.5 percent equity and no double spread
+FN	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS fixed R recalculated from actual fill
+DP	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS configured buffer
+LD	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS invalid clearance rejected without widening
+NR	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS over-budget minimum rejected
+KQ	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS odd volume floors and falls back before entry
+JH	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS both halves must meet minimum
+MM	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS M1 sole target is 3R
+DL	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS spread cap uses executable distance
+CJ	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS missing structural zone fallback
+MS	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS nearest known opposing edge and H1 ATR offset
+QL	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS ordinary M15 excluded
+GK	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS previous session structural target
+CF	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS previous session structural target
+QS	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS previous FX day eligible despite M15 origin
+JO	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS structural target frozen across fill and level changes
+MD	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS net reward boundary includes costs
+NG	0	20:32:33.580	A1ManagementRunner (EURUSD,H1)	PASS invalid nearby structure never falls through
+QP	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS reversal has no measured move
+EN	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS missing breakout height rejected
+EI	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS frozen breakout height
+NQ	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS impulse projected from pullback extreme
+FO	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS measured target capped by nearer structure
+QG	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS unique fill IDs, actual position identity and separate monetary/price R
+NG	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS exit side must reach trigger
+LQ	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS EOD and emergency override management
+NO	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS M0 fixed bracket
+QF	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS unique fill IDs, actual position identity and separate monetary/price R
+NF	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS exit side must reach trigger
+LP	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS EOD and emergency override management
+HL	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS exact 50 percent trigger
+IK	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS duplicate command and foreign evidence blocked
+PF	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS failed partial does not advance management
+EN	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS failed partial cannot retry below executable trigger
+GN	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS transaction-backed partial confirmed once
+MG	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS M1 unchanged original stop
+OK	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS unique fill IDs, actual position identity and separate monetary/price R
+PK	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS exit side must reach trigger
+RM	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS EOD and emergency override management
+JI	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS exact 50 percent trigger
+GF	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS duplicate command and foreign evidence blocked
+RQ	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS failed partial does not advance management
+CQ	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS failed partial cannot retry below executable trigger
+IK	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS transaction-backed partial confirmed once
+EF	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS M2 BE follows confirmed partial without TP
+CJ	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS refused stop never marked successful
+LL	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS broker stop evidence required for BE
+GE	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS M2 three-bar extreme minus mirrored ATR buffer
+QG	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS monotonic tightening rejects repeated candidate
+OG	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS never loosen after retracement
+CQ	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS unique fill IDs, actual position identity and separate monetary/price R
+LQ	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS exit side must reach trigger
+NK	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS EOD and emergency override management
+MH	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS M3 ignores pre-entry confirmed swing
+EL	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS M3 post-entry confirmed swing only
+GL	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS monotonic tightening rejects repeated candidate
+EJ	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS never loosen after retracement
+IM	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS unique fill IDs, actual position identity and separate monetary/price R
+FM	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS exit side must reach trigger
+DL	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS EOD and emergency override management
+FI	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS M0 fixed bracket
+IL	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS unique fill IDs, actual position identity and separate monetary/price R
+FL	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS exit side must reach trigger
+DO	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS EOD and emergency override management
+PJ	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS exact 50 percent trigger
+QQ	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS duplicate command and foreign evidence blocked
+HL	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS failed partial does not advance management
+MD	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS failed partial cannot retry below executable trigger
+OI	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS transaction-backed partial confirmed once
+EI	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS M1 unchanged original stop
+GQ	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS unique fill IDs, actual position identity and separate monetary/price R
+HQ	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS exit side must reach trigger
+JH	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS EOD and emergency override management
+RG	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS exact 50 percent trigger
+OL	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS duplicate command and foreign evidence blocked
+JO	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS failed partial does not advance management
+KG	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS failed partial cannot retry below executable trigger
+QF	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS transaction-backed partial confirmed once
+MS	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS M2 BE follows confirmed partial without TP
+KP	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS refused stop never marked successful
+DI	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS broker stop evidence required for BE
+OK	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS M2 three-bar extreme minus mirrored ATR buffer
+IR	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS monotonic tightening rejects repeated candidate
+GL	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS never loosen after retracement
+KD	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS unique fill IDs, actual position identity and separate monetary/price R
+DG	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS exit side must reach trigger
+FF	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS EOD and emergency override management
+EM	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS M3 ignores pre-entry confirmed swing
+MF	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS M3 post-entry confirmed swing only
+OF	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS monotonic tightening rejects repeated candidate
+MP	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	PASS never loosen after retracement
+DL	0	20:32:33.581	A1ManagementRunner (EURUSD,H1)	fixture failures: 0

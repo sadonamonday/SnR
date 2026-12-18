@@ -1,0 +1,29 @@
+QL	0	20:32:50.619	A1ContextRunner (EURUSD,H1)	PASS compression precedes trend at equality
+GF	0	20:32:50.619	A1ContextRunner (EURUSD,H1)	PASS missing precedes compression
+MP	0	20:32:50.619	A1ContextRunner (EURUSD,H1)	PASS inclusive bullish thresholds
+RJ	0	20:32:50.619	A1ContextRunner (EURUSD,H1)	PASS inclusive bearish thresholds
+RK	0	20:32:50.619	A1ContextRunner (EURUSD,H1)	PASS strict range interior
+FO	0	20:32:50.619	A1ContextRunner (EURUSD,H1)	PASS strict range edges
+MD	0	20:32:50.619	A1ContextRunner (EURUSD,H1)	PASS default thresholds
+EN	0	20:32:50.619	A1ContextRunner (EURUSD,H1)	PASS overlapping thresholds rejected
+IJ	0	20:32:50.619	A1ContextRunner (EURUSD,H1)	PASS audit swing CLOSE_LEGACY
+MH	0	20:32:50.619	A1ContextRunner (EURUSD,H1)	PASS audit swing EXTREME
+CM	0	20:32:50.619	A1ContextRunner (EURUSD,H1)	PASS same-bar reversal seeds close without reusing low
+RK	0	20:32:50.619	A1ContextRunner (EURUSD,H1)	PASS high search seeded
+RS	0	20:32:50.619	A1ContextRunner (EURUSD,H1)	PASS higher extreme refreezes
+MN	0	20:32:50.619	A1ContextRunner (EURUSD,H1)	PASS equal extreme retains threshold
+OK	0	20:32:50.619	A1ContextRunner (EURUSD,H1)	PASS inclusive confirmation with earlier timestamp and frozen threshold
+MG	0	20:32:50.619	A1ContextRunner (EURUSD,H1)	PASS opposite candidate uses confirmation low
+KM	0	20:32:50.619	A1ContextRunner (EURUSD,H1)	PASS insufficient confirmed swings
+DQ	0	20:32:50.619	A1ContextRunner (EURUSD,H1)	PASS strict rising and 100-bar extreme expiry
+OG	0	20:32:50.619	A1ContextRunner (EURUSD,H1)	PASS forming and duplicate bars rejected; 40-row truncated replay equals full prefix
+PF	0	20:32:50.619	A1ContextRunner (EURUSD,H1)	PASS 0.10 closed-prefix swing oracle
+GO	0	20:32:50.619	A1ContextRunner (EURUSD,H1)	PASS unknown until prior 20 ATR readings exist
+NO	0	20:32:50.619	A1ContextRunner (EURUSD,H1)	PASS Phase 1 ATR and preceding mean
+GI	0	20:32:50.619	A1ContextRunner (EURUSD,H1)	PASS Phase 1 ADX and revised per-bar EMA slope
+ED	0	20:32:50.619	A1ContextRunner (EURUSD,H1)	PASS Phase 1 OLS measurements
+OL	0	20:32:50.619	A1ContextRunner (EURUSD,H1)	PASS independent classifications
+PF	0	20:32:50.619	A1ContextRunner (EURUSD,H1)	PASS zero ATR remains unknown
+ES	0	20:32:50.619	A1ContextRunner (EURUSD,H1)	PASS simultaneous H4 H1 M15 boundary views
+KL	0	20:32:50.619	A1ContextRunner (EURUSD,H1)	PASS intervening M15 uses prior completed frames
+GE	0	20:32:50.619	A1ContextRunner (EURUSD,H1)	fixture failures: 0

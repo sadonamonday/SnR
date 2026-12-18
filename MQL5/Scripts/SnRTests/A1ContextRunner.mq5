@@ -26,6 +26,38 @@ void Regimes()
    A1Thresholds bad=fixtureThresholds; bad.range_adx=bad.trend_adx;
    Check(!A1ThresholdsValid(bad),"overlapping thresholds rejected");
 }
+void SeedAudit()
+{
+   MqlRates bars[5];
+   bars[0]=Bar(100,1.0001,1.0012,1,1.0011);
+   bars[1]=Bar(110,1.0011,1.003,1.001,1.0029);
+   bars[2]=Bar(120,1.0025,1.0026,1.001,1.0018);
+   bars[3]=Bar(130,1.0018,1.0022,1.0017,1.0019);
+   bars[4]=Bar(140,1.0021,1.0028,1.002,1.0027);
+   for(int mode=0;mode<2;mode++)
+   {
+      InpA1SwingSeed=(A1SwingSeed)mode;
+      CA1Swings engine;
+      A1Swing e={};
+      bool ok=true;
+      for(int i=0;i<5;i++)
+      {
+         bool hit=engine.Advance(i,bars[i],bars[i].time+10,.001,e);
+         ok=ok && hit==(i==2 || i==4);
+         if(i==2) ok=ok && e.high && e.price==1.003 && e.counter_price==1.001 &&
+                        e.counter_index==2 && e.counter_time==120;
+      }
+      Check(ok && !e.high && e.price==(mode ? 1.001 : 1.0017) && e.index==(mode ? 2 : 3),
+            "audit swing "+EnumToString(InpA1SwingSeed));
+   }
+   CA1Swings engine;
+   A1Swing e={};
+   MqlRates bar=Bar(100,1,1.003,.999,1.001);
+   bool ok=engine.Advance(0,bar,110,.001,e) && e.high && !e.counter_price;
+   bar=Bar(110,1.0015,1.003,1.0014,1.0025);
+   Check(ok && engine.Advance(1,bar,120,.001,e) && !e.high && e.index==0 && e.price==1.001,
+      "same-bar reversal seeds close without reusing low");
+}
 void Swings()
 {
    CA1Swings s;
@@ -54,7 +86,7 @@ bool Same(const A1FrameView &a,const A1FrameView &b)
       a.ratio==b.ratio && a.swing==b.swing && a.ema_dir==b.ema_dir && a.regression==b.regression &&
       a.regime==b.regime && a.confirmed==b.confirmed && (!a.confirmed ||
       (a.event.extreme_open==b.event.extreme_open && a.event.confirmed==b.event.confirmed &&
-       a.event.afterExtreme==b.event.afterExtreme && a.event.high==b.event.high && a.event.price==b.event.price && a.event.threshold==b.event.threshold));
+       a.event.counter_price==b.event.counter_price && a.event.high==b.event.high && a.event.price==b.event.price && a.event.threshold==b.event.threshold));
 }
 void Replay()
 {
@@ -125,7 +157,7 @@ void Boundaries()
 }
 int OnStart()
 {
-   Regimes(); Swings(); Replay(); Boundaries();
+   Regimes(); SeedAudit(); Swings(); Replay(); Boundaries();
    PrintFormat("fixture failures: %d",failures);
    return failures;
 }

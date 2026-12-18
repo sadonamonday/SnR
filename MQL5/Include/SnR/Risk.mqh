@@ -163,7 +163,13 @@ public:
       if(!reliable || !MathIsValidNumber(current_equity)) return false;
       equity=current_equity;
       peak=MathMax(peak,equity);
-      if(equity<=0.90*peak) peak_latch=true;
+      if(equity<=0.90*peak)
+      {
+#ifdef SNR_A1_PEAK_RESEARCH
+         if(!observeOnly)
+#endif
+            peak_latch=true;
+      }
       if(day_reference>0 && equity<=0.985*day_reference) day_latch=true;
       if(equity<=0) { day_latch=true; return true; }
       if(day_reference==0 && !day_missed && verified_flat && Slots()==0 && !cash_quarantine)

@@ -35,6 +35,8 @@ private:
    bool Publish(A1Pattern &p,bool developing=false)
    {
       p.id=prefix+EnumToString(p.family)+"/"+IntegerToString(p.direction)+"/"+p.refs;
+      p.seconds=period;
+      if(p.family==P5_CANDLE) p.candleClose=end;
       p.known=end; p.changed=end; p.detected=index;
       p.state=developing ? DEVELOPING : CONFIRMED;
       if(!developing) p.confirmed=end;
@@ -56,8 +58,8 @@ private:
       p.age=index-p.detected;
       if(p.state==DEVELOPING)
       {
-         if(swing) return true; // Resolve A/B against the newly available C below.
-         if(p.direction*(b.close-p.extreme)<-.25*p.atr) { p.state=INVALIDATED; abandoned=true; }
+         if(abandoned || p.direction*(b.close-p.extreme)<-.25*p.atr) { p.state=INVALIDATED; abandoned=true; }
+         else if(swing) return true;
          else if(index-p.first>40) { p.state=EXPIRED; abandoned=true; }
          else return true;
       }
@@ -100,13 +102,13 @@ private:
    }
    bool Develop(const MqlRates &b,double atr)
    {
-      if(!options.doubles || tested || count<2) return true;
+      if(!options.doubles || abandoned || tested || count<2) return true;
       A1Swing a=swings[count-2],middle=swings[count-1];
       int d=a.high ? -1 : 1;
       if(index-a.index<4 || index-a.index>40 || d*(middle.price-a.price)<atr ||
          b.low>a.price+.5*atr || b.high<a.price-.5*atr || d*(b.close-a.price)<-.25*atr) return true;
       A1Pattern p={};
-      p.family=P1_DOUBLE; p.direction=d; p.first=a.index; p.last=index;
+      p.family=P1_DOUBLE; p.firstTurn=a.extreme_open; p.direction=d; p.first=a.index; p.last=index;
       p.atr=atr; p.extreme=a.price; p.refs=A1SwingKey(a)+"/"+A1SwingKey(middle);
       p.upper.price=d>0 ? middle.price : a.price;
       p.lower.price=d>0 ? a.price : middle.price;
@@ -146,27 +148,46 @@ private:
          if(!Publish(p)) return false;
       }
       tested=false; abandoned=false; testID="";
-      if(options.triangles && A1Channel(swings,count,atr,P2_TRIANGLE,p) &&
-         !PublishChannel(p,b)) return false;
-      if(options.wedges && A1Channel(swings,count,atr,P4_WEDGE,p) &&
+      if(options.doubles && count>=2)
+      {
+         A1Swing first=swings[count-2];
+         abandoned=(first.high ? -1 : 1)*(b.close-first.price)<-.25*atr;
+      }
+      bool triangle=A1Channel(swings,count,atr,P2_TRIANGLE,p);
+      if(options.triangles && triangle && !PublishChannel(p,b)) return false;
+      if(!triangle && options.wedges && A1Channel(swings,count,atr,P4_WEDGE,p) &&
          !PublishChannel(p,b)) return false;
       if(options.flags)
       {
+         if(count<5) flags[NOT_ENOUGH_SWINGS]++;
          for(int j=count-5;j>=0;j--)
          {
             A1Swing pole=swings[j+1];
-            if(index-pole.index>15) break;
+            if(index-pole.index>15)
+            {
+               flags[A1FlagCheck(swings,j,count,index,atr,0,p)]++;
+               break;
+            }
             double pullback=pole.price;
             for(int k=pole.index+1;k<=index;k++)
                pullback=pole.high ? MathMin(pullback,history[k%16].low) : MathMax(pullback,history[k%16].high);
-            if(A1Flag(swings,j,count,index,atr,pullback,p) && !PublishChannel(p,b)) return false;
+            A1FlagResult result=A1FlagCheck(swings,j,count,index,atr,pullback,p);
+            if(result==FLAG_OK)
+            {
+               int before=ArraySize(live);
+               if(!PublishChannel(p,b)) return false;
+               if(before==ArraySize(live)) result=OTHER;
+            }
+            flags[result]++;
          }
       }
       return true;
    }
 public:
+   long flags[10];
    void Init(string symbol,int seconds,const A1PatternOptions &settings)
    {
+      ArrayInitialize(flags,0);
       prefix=symbol+"/"+IntegerToString(seconds)+"/";
       period=seconds; options=settings; count=0; index=-1; end=0;
       tested=false; abandoned=false; testID=""; ZeroMemory(previous); ArrayFree(live); ArrayFree(events);
@@ -180,6 +201,11 @@ public:
           swings[count-1].confirmed>=v.event.confirmed)))) return false;
       ArrayResize(events,0);
       end=v.closed; index++; history[index%16]=b;
+      if(options.doubles && count>=2 && A1Measured(v.atr) && v.atr>0)
+      {
+         A1Swing a=swings[count-2];
+         if((a.high ? -1 : 1)*(b.close-a.price)<-.25*(tested ? testATR : v.atr)) abandoned=true;
+      }
       for(int i=ArraySize(live)-1;i>=0;i--)
       {
          if(!Update(live[i],b,v.confirmed)) return false;

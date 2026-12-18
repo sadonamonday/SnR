@@ -89,6 +89,16 @@ class JournalTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "research peak evidence"):
             audit_breakdown(meta, trades, signals, [event, event])
 
+    def test_feasibility(self):
+        from a1_report import feasibility_table
+        trades = [dict(sid=str(i), pair="EURUSD", setup="REVERSAL", exit=why, mfe=mfe)
+                  for i, (why, mfe) in enumerate([("DEAL_REASON_TP", "2"), ("EOD", "1.2")])]
+        rows = [dict(sid=t["sid"], stage="TRADE", zone_frame="PERIOD_H1", symbol=t["pair"],
+                     setup=t["setup"], stop_atr=str(i+1), reach_ratio=str(i+2)) for i, t in enumerate(trades)]
+        self.assertIn("2 | 1.50 | 2.50 | 50.00 | 50.00 | 100.00 | 50.00 | 50.00", feasibility_table(trades, rows)[-1])
+        with self.assertRaisesRegex(ValueError, "linkage"):
+            feasibility_table(trades, rows[:1])
+
     def test_html(self):
         html = self.root / "tester.html"
         rows = [["Deals"]]

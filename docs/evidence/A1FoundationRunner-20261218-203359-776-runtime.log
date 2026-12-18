@@ -1,0 +1,21 @@
+ML	0	20:34:06.010	A1FoundationRunner (EURUSD,H1)	PASS configuration-only init
+RD	0	20:34:06.010	A1FoundationRunner (EURUSD,H1)	PASS outside tester
+OO	0	20:34:06.010	A1FoundationRunner (EURUSD,H1)	PASS optimizer
+CI	0	20:34:06.010	A1FoundationRunner (EURUSD,H1)	PASS independent setup mask 0
+DO	0	20:34:06.010	A1FoundationRunner (EURUSD,H1)	PASS independent setup mask 1
+EE	0	20:34:06.010	A1FoundationRunner (EURUSD,H1)	PASS independent setup mask 2
+FK	0	20:34:06.010	A1FoundationRunner (EURUSD,H1)	PASS independent setup mask 3
+GQ	0	20:34:06.010	A1FoundationRunner (EURUSD,H1)	PASS independent setup mask 4
+HG	0	20:34:06.010	A1FoundationRunner (EURUSD,H1)	PASS independent setup mask 5
+IM	0	20:34:06.010	A1FoundationRunner (EURUSD,H1)	PASS independent setup mask 6
+JS	0	20:34:06.010	A1FoundationRunner (EURUSD,H1)	PASS independent setup mask 7
+NI	0	20:34:06.010	A1FoundationRunner (EURUSD,H1)	PASS setup without levels
+KM	0	20:34:06.010	A1FoundationRunner (EURUSD,H1)	PASS empty configuration
+RI	0	20:34:06.010	A1FoundationRunner (EURUSD,H1)	PASS target without levels
+NO	0	20:34:06.010	A1FoundationRunner (EURUSD,H1)	PASS alternate selectors
+GQ	0	20:34:06.010	A1FoundationRunner (EURUSD,H1)	PASS negative buffer
+FF	0	20:34:06.010	A1FoundationRunner (EURUSD,H1)	PASS negative ratio
+JN	0	20:34:06.010	A1FoundationRunner (EURUSD,H1)	PASS ratio above one
+FK	0	20:34:06.010	A1FoundationRunner (EURUSD,H1)	PASS zero boundaries
+NS	0	20:34:06.010	A1FoundationRunner (EURUSD,H1)	PASS invalid enum
+KK	0	20:34:06.010	A1FoundationRunner (EURUSD,H1)	fixture failures: 0

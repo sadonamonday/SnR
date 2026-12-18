@@ -10,9 +10,9 @@ struct A1Quote
    double bid,ask,point,tick;
    long stops,freeze;
    bool eligible,available,version_ok;
-   string gate,diagnostics;
+   string gate,diagnostics,quoteFields;
 };
-struct A1DailyFill { string lineage; datetime day; };
+struct A1DailyFill { string lineage,symbol; datetime day; int direction; double lower,upper; };
 
 class CA1Entry
 {
@@ -44,6 +44,14 @@ public:
       {
          if(fills[i].day<c.signal.day) ArrayRemove(fills,i,1);
          else if(fills[i].lineage==c.lineage) return Reject("DAILY_LINEAGE_LOCK");
+      }
+      if(InpA1LockMode==LINEAGE_AND_AREA)
+      {
+         double pad=.25*c.signal.m15.atr;
+         for(int i=0;i<ArraySize(fills);i++)
+            if(fills[i].symbol==c.zone.symbol && fills[i].day==c.signal.day && fills[i].direction==c.direction &&
+               c.zone.lower<=fills[i].upper+pad && c.zone.upper>=fills[i].lower-pad)
+               return Reject("DAILY_AREA_LOCK");
       }
       selected=c; mode=style; filled=false; price=0; ZeroMemory(quote);
       key=SnrHash(c.id);
@@ -105,18 +113,21 @@ public:
       reason=code;
       state=state==RISK_RESERVED ? CANCEL_REQUIRED : ENTRY_IDLE;
    }
-   bool RecordFill(const string intent)
+   bool RecordFill(const string intent,datetime fillDay=0)
    {
       if(intent!=key || (state!=RISK_RESERVED && state!=CANCEL_REQUIRED && state!=OWNED_FILL)) return false;
       if(!filled)
       {
          int n=ArraySize(fills);
          if(ArrayResize(fills,n+1,16)!=n+1) return false;
-         fills[n].lineage=selected.lineage; fills[n].day=selected.signal.day;
+         fills[n].lineage=selected.lineage; fills[n].day=fillDay ? fillDay : selected.signal.day;
+         fills[n].symbol=selected.zone.symbol; fills[n].direction=selected.direction;
+         fills[n].lower=selected.zone.lower; fills[n].upper=selected.zone.upper;
          filled=true;
       }
       return true;
    }
+   bool HasFill() const { return filled; }
    string Intent() const { return key; }
    bool Reconcile(CSnrPortfolioRisk &risk,double initial,double residual,double downside,bool terminalFlat)
    {

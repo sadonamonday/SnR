@@ -34,6 +34,7 @@ struct A1Record
          life.first=first;
          datetime utc=(datetime)(first/1000);
          life.session=feed.SessionTag(utc);
+         life.minutesToFlatten=((long)flatten*1000-first)/60000.0;
          life.remaining=(int)((flatten-utc)/60);
          A1FrameView h4,h1;
          feed.Snapshot(h4,h1);

@@ -2,6 +2,19 @@
 #define SNR_A1_STRUCTURE_REGIME
 #include <SnR/Sizing.mqh>
 
+enum A1SwingSeed { CLOSE_LEGACY, EXTREME };
+enum A1GateVersion { OFF_LEGACY, ON };
+enum A1LockMode { LINEAGE_LEGACY, LINEAGE_AND_AREA };
+#ifdef SNR_A1_PEAK_RESEARCH
+input A1SwingSeed InpA1SwingSeed=EXTREME;
+input A1GateVersion InpA1PatternGateV2=ON;
+input A1LockMode InpA1LockMode=LINEAGE_AND_AREA;
+#else
+A1SwingSeed InpA1SwingSeed=EXTREME;
+A1GateVersion InpA1PatternGateV2=ON;
+A1LockMode InpA1LockMode=LINEAGE_AND_AREA;
+#endif
+
 enum A1Direction { A1_UNKNOWN, A1_NEUTRAL, A1_BULLISH, A1_BEARISH };
 enum A1Regime { REG_UNKNOWN, REG_COMPRESSION, REG_BULLISH_TREND, REG_BEARISH_TREND, REG_RANGE, REG_TRANSITIONAL };
 struct A1Thresholds { double reversal,compression,trend_adx,range_adx,slope; };
@@ -35,24 +48,42 @@ struct A1Swing
    bool high;
    int index;
    datetime extreme_open,confirmed;
-   double price,threshold,afterExtreme;
+   double price,threshold,counter_price;
+   int counter_index;
+   datetime counter_time;
 };
 struct A1SwingBar { int index; datetime stamp; double high,low,threshold; };
 class CA1Swings
 {
 private:
-   bool started,waiting,failed;
+   bool started,failed;
+   int best;
+   A1SwingBar counterAfter;
    A1SwingBar tail[];
    A1Swing candidate,oldHigh,newHigh,oldLow,newLow;
    void Seed(bool high,int i,datetime stamp,double price,double threshold)
    {
       candidate.high=high; candidate.index=i; candidate.extreme_open=stamp;
-      candidate.afterExtreme=price; candidate.price=price; candidate.threshold=threshold; candidate.confirmed=0;
+      best=-1; ZeroMemory(counterAfter);
+      candidate.counter_price=0; candidate.counter_index=-1; candidate.counter_time=0;
+      candidate.price=price; candidate.threshold=threshold; candidate.confirmed=0;
+   }
+   void Track(int j)
+   {
+      A1SwingBar bar=tail[j];
+      double price=candidate.high ? bar.low : bar.high;
+      if(best<0 || (candidate.high ? price<candidate.counter_price : price>candidate.counter_price))
+      {
+         best=j; candidate.counter_price=price; candidate.counter_index=bar.index;
+         candidate.counter_time=bar.stamp; ZeroMemory(counterAfter);
+      }
+      else if(!counterAfter.stamp || (candidate.high ? bar.high>counterAfter.high : bar.low<counterAfter.low))
+         counterAfter=bar;
    }
 public:
    CA1Swings()
    {
-      started=false; waiting=false; failed=false;
+      started=false; failed=false;
       ZeroMemory(oldHigh); ZeroMemory(newHigh); ZeroMemory(oldLow); ZeroMemory(newLow);
    }
    bool Failed() const { return failed; }
@@ -65,11 +96,6 @@ public:
          Seed(high,i,b.time,high ? b.high : b.low,threshold);
          started=true;
       }
-      if(waiting)
-      {
-         Seed(candidate.high,i,b.time,candidate.high ? b.high : b.low,threshold);
-         waiting=false;
-      }
       if(candidate.high && b.high>candidate.price) Seed(true,i,b.time,b.high,threshold);
       else if(!candidate.high && b.low<candidate.price) Seed(false,i,b.time,b.low,threshold);
       if(i==candidate.index) ArrayResize(tail,0);
@@ -79,29 +105,27 @@ public:
          if(ArrayResize(tail,n+1,16)!=n+1) { failed=true; return false; }
          tail[n].index=i; tail[n].stamp=b.time; tail[n].threshold=threshold;
          tail[n].high=b.high; tail[n].low=b.low;
+         Track(n);
       }
-      if(i>candidate.index)
-         candidate.afterExtreme=candidate.high ? MathMin(candidate.afterExtreme,b.low) :
-                                                MathMax(candidate.afterExtreme,b.high);
       if(candidate.high ? b.close>candidate.price-candidate.threshold :
                           b.close<candidate.price+candidate.threshold) return false;
       event=candidate; event.confirmed=end;
       if(event.high) { oldHigh=newHigh; newHigh=event; }
       else { oldLow=newLow; newLow=event; }
-      // Only strictly later bars qualify. Retain the suffix for the next turn.
-      candidate.high=!event.high;
-      waiting=ArraySize(tail)==0;
-      if(!waiting)
+      if(InpA1SwingSeed==CLOSE_LEGACY || best<0)
       {
-         int best=0;
-         for(int j=1;j<ArraySize(tail);j++)
-            if(candidate.high ? tail[j].high>tail[best].high : tail[j].low<tail[best].low) best=j;
-         A1SwingBar origin=tail[best];
-         Seed(candidate.high,origin.index,origin.stamp,candidate.high ? origin.high : origin.low,origin.threshold);
+         Seed(!event.high,i,b.time,b.close,threshold);
+         ArrayResize(tail,0);
+      }
+      else
+      {
+         // Preserve the origin ATR and suffix for subsequent, overlapping legs.
+         A1SwingBar origin=tail[best],next=counterAfter;
          if(!ArrayRemove(tail,0,best+1)) { failed=true; return false; }
-         for(int j=0;j<ArraySize(tail);j++)
-            candidate.afterExtreme=candidate.high ? MathMin(candidate.afterExtreme,tail[j].low) :
-                                                    MathMax(candidate.afterExtreme,tail[j].high);
+         Seed(!event.high,origin.index,origin.stamp,event.counter_price,origin.threshold);
+         if(next.stamp)
+            for(int j=0;j<ArraySize(tail);j++)
+               if(tail[j].index>=next.index) Track(j);
       }
       return true;
    }

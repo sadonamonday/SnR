@@ -75,6 +75,14 @@ void Breaks()
    CA1Levels book;
    A1Break r[];
    A1Level z[];
+   for(int end=42;end<=70;end+=28)
+   {
+      datetime limit=baseTime+16*3600;
+      bool ok=book.Init("EURUSD",A1_LEVEL_SWING,baseTime,110,false) && Hour(book,0,100);
+      for(int j=4;j<end-1;j++) ok=ok && Quarter(book,j,120,100,110,limit);
+      Check(ok && Quarter(book,end-1,112,92,92,limit) && book.Active(z) && !ArraySize(z) &&
+         book.Broken(r) && ArraySize(r)==(end==42 ? 1 : 0),"retire H1 support at 10:30 and 17:30");
+   }
    datetime cutoff=baseTime+50*900;
    for(int test=0;test<5;test++)
    {

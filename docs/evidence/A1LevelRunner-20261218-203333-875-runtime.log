@@ -1,0 +1,36 @@
+CR	0	20:33:38.994	A1LevelRunner (EURUSD,H1)	PASS L1 H1 frozen half width
+MH	0	20:33:38.994	A1LevelRunner (EURUSD,H1)	PASS ATR drift leaves bounds fixed
+NO	0	20:33:38.994	A1LevelRunner (EURUSD,H1)	PASS merge preserves immutable lineage prefix
+EG	0	20:33:38.994	A1LevelRunner (EURUSD,H1)	PASS overlapping union above cap remains separate
+PG	0	20:33:38.994	A1LevelRunner (EURUSD,H1)	PASS H4 independent width and book
+GL	0	20:33:38.994	A1LevelRunner (EURUSD,H1)	PASS oldest eligible centre wins equal distance
+IL	0	20:33:38.994	A1LevelRunner (EURUSD,H1)	PASS swing survives 99 originating closes
+GK	0	20:33:38.994	A1LevelRunner (EURUSD,H1)	PASS expiry at 100 originating closes
+JM	0	20:33:38.994	A1LevelRunner (EURUSD,H1)	PASS prior 4/8 TR compression and opposing distance
+CP	0	20:33:38.994	A1LevelRunner (EURUSD,H1)	PASS one multi-bar visit and causal bounce memory
+EK	0	20:33:38.994	A1LevelRunner (EURUSD,H1)	PASS pierced reclaim excluded from clean bounces
+GE	0	20:33:38.994	A1LevelRunner (EURUSD,H1)	PASS four touches do not retire a level
+QS	0	20:33:38.994	A1LevelRunner (EURUSD,H1)	PASS adverse exit records penetration
+RE	0	20:33:38.994	A1LevelRunner (EURUSD,H1)	PASS retire H1 support at 10:30 and 17:30
+LJ	0	20:33:38.994	A1LevelRunner (EURUSD,H1)	PASS retire H1 support at 10:30 and 17:30
+QN	0	20:33:38.994	A1LevelRunner (EURUSD,H1)	PASS inclusive break creates a separate frozen candidate
+IL	0	20:33:38.994	A1LevelRunner (EURUSD,H1)	PASS retests cannot manufacture flipped support
+ME	0	20:33:38.994	A1LevelRunner (EURUSD,H1)	PASS sixteenth completed M15 expires candidate
+CM	0	20:33:38.994	A1LevelRunner (EURUSD,H1)	PASS inclusive break creates a separate frozen candidate
+OL	0	20:33:38.994	A1LevelRunner (EURUSD,H1)	PASS wrong-side close cancels bearish break
+EE	0	20:33:38.994	A1LevelRunner (EURUSD,H1)	PASS inclusive break creates a separate frozen candidate
+FI	0	20:33:38.994	A1LevelRunner (EURUSD,H1)	PASS still pending one second before early cutoff
+MH	0	20:33:38.994	A1LevelRunner (EURUSD,H1)	PASS cutoff cancels between M15 boundaries
+LS	0	20:33:38.994	A1LevelRunner (EURUSD,H1)	PASS no break at cutoff
+EF	0	20:33:38.994	A1LevelRunner (EURUSD,H1)	PASS subthreshold close rejected
+CM	0	20:33:38.994	A1LevelRunner (EURUSD,H1)	PASS L2 waits for 24 completed hours
+IR	0	20:33:38.994	A1LevelRunner (EURUSD,H1)	PASS unchanged rolling price freezes original ATR
+EH	0	20:33:38.994	A1LevelRunner (EURUSD,H1)	PASS only changed rolling extreme replaced
+PL	0	20:33:38.994	A1LevelRunner (EURUSD,H1)	PASS sessions unpublished before final bar
+GR	0	20:33:38.994	A1LevelRunner (EURUSD,H1)	PASS New York publishes separately at 16 local
+FJ	0	20:33:38.994	A1LevelRunner (EURUSD,H1)	PASS L3 day and sessions are context by default
+EJ	0	20:33:38.994	A1LevelRunner (EURUSD,H1)	PASS skip partial origin day and gapped sessions
+NQ	0	20:33:38.994	A1LevelRunner (EURUSD,H1)	PASS completed session replacement advances version
+NS	0	20:33:38.995	A1LevelRunner (EURUSD,H1)	PASS L0 native pivot book parity across 64 H1 boundaries
+OE	0	20:33:38.999	A1LevelRunner (EURUSD,H1)	PASS A1 feed truncated 160 M15 snapshots match full prefix with no same-bar lookahead
+PF	0	20:33:38.999	A1LevelRunner (EURUSD,H1)	fixture failures: 0

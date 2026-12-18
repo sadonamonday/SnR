@@ -1,0 +1,65 @@
+
+
+C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Scripts\SnRTests\A1SetupRunner.mq5 : information: compiling C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Scripts\SnRTests\A1SetupRunner.mq5
+C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Scripts\SnRTests\A1SetupRunner.mq5 : information: including C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\A1\ContextFeed.mqh
+C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\A1\ContextFeed.mqh : information: including C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\A1\SetupFeed.mqh
+C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\A1\SetupFeed.mqh : information: including C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\A1\Entry.mqh
+C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\A1\Entry.mqh : information: including C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\A1\Setups.mqh
+C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\A1\Setups.mqh : information: including C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\A1\Patterns.mqh
+C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\A1\Patterns.mqh : information: including C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\A1\PatternGeometry.mqh
+C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\A1\PatternGeometry.mqh : information: including C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\A1\Levels.mqh
+C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\A1\Levels.mqh : information: including C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\A1\Foundation.mqh
+C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\A1\Foundation.mqh : information: including C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\Sizing.mqh
+C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\A1\Levels.mqh : information: including C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\A1\StructureRegime.mqh
+C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\A1\Levels.mqh : information: including C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\Zones.mqh
+C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\Zones.mqh : information: including C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\Structure.mqh
+C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\Structure.mqh : information: including C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\Types.mqh
+C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\A1\Levels.mqh : information: including C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\Clock.mqh
+C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\A1\Entry.mqh : information: including C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\Risk.mqh
+C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\Risk.mqh : information: including C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\Config.mqh
+C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\A1\SetupFeed.mqh : information: including C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\TesterFeed.mqh
+C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\TesterFeed.mqh : information: including C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\Analytics.mqh
+C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\Analytics.mqh : information: including C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\SignalA0.mqh
+C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\Analytics.mqh : information: including C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\MarketData.mqh
+C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\TesterFeed.mqh : information: including C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\Sessions.mqh
+C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\A1\ContextFeed.mqh : information: including C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\A1\Research.mqh
+C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\A1\Research.mqh : information: including C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\A1\Management.mqh
+C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\A1\Management.mqh : information: including C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\A1\TradePlan.mqh
+C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\A1\TradePlan.mqh : information: including C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\Execution.mqh
+C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\A1\ContextFeed.mqh : information: including C:\Users\kumal\AppData\Local\Temp\SnR-7d3ecd4567ec46b6be87d6f57b6d09f9\MQL5\Include\SnR\Exploratory.mqh
+ : information: generating code
+ : information: generating code 3%
+ : information: generating code 6%
+ : information: generating code 9%
+ : information: generating code 12%
+ : information: generating code 15%
+ : information: generating code 18%
+ : information: generating code 21%
+ : information: generating code 24%
+ : information: generating code 27%
+ : information: generating code 30%
+ : information: generating code 33%
+ : information: generating code 36%
+ : information: generating code 39%
+ : information: generating code 42%
+ : information: generating code 45%
+ : information: generating code 48%
+ : information: generating code 51%
+ : information: generating code 54%
+ : information: generating code 57%
+ : information: generating code 60%
+ : information: generating code 63%
+ : information: generating code 66%
+ : information: generating code 69%
+ : information: generating code 72%
+ : information: generating code 75%
+ : information: generating code 78%
+ : information: generating code 81%
+ : information: generating code 84%
+ : information: generating code 87%
+ : information: generating code 90%
+ : information: generating code 93%
+ : information: generating code 95%
+ : information: generating code 100%
+ : information: code generated
+Result: 0 errors, 0 warnings, 5605 ms elapsed, cpu='X64 Regular'

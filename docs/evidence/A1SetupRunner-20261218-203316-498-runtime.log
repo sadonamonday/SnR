@@ -1,0 +1,110 @@
+LP	0	20:33:22.320	A1SetupRunner (EURUSD,H1)	PASS superseded delays and inclusive tick count
+RF	0	20:33:22.320	A1SetupRunner (EURUSD,H1)	PASS Monday overlapping H4 long
+CR	0	20:33:22.320	A1SetupRunner (EURUSD,H1)	PASS Monday opposite side
+GG	0	20:33:22.320	A1SetupRunner (EURUSD,H1)	PASS Tuesday same area
+KO	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS confirmation-only contact and mirrored retrace 0
+JR	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS confirmation-only contact and mirrored retrace 1
+QF	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS confirmation-only contact and mirrored retrace 2
+MJ	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS confirmation-only contact and mirrored retrace 0
+DI	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS confirmation-only contact and mirrored retrace 1
+OM	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS confirmation-only contact and mirrored retrace 2
+IO	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS C rejects 67 percent confirmation retrace despite later 1.0017
+DG	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	strategy=A1 event=setup id=EURUSD/REVERSAL/zone/1704705300 family=REVERSAL class=BOUNCE direction=-1 decision=1704705300 reason=SELECTED zone=zone-v1 lower=118 upper=120 invalidation=120 atr=2 contact=1704704400 break_open=0 pre_break_regime=REG_UNKNOWN h4=REG_BEARISH_TREND h1=REG_RANGE patterns= break_patterns=(null)
+OI	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS A mirrored bounce and structural boundary
+PK	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS A duplicate close rejected
+GR	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS A spring at exact pre-signal penetration cap
+NK	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS A excessive penetration rejected despite larger current ATR
+QF	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS A weak close rejected
+JP	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS A future zone unavailable
+GG	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS A setup-specific range gate
+GN	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS regime off permits other known regimes
+FL	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS unknown regime fails closed
+II	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS disabled setup ignored
+EL	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS B later retest uses pre-break regime, ATR and frozen version
+KR	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS B consumed retest cannot repeat
+FE	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS B wrong edge, regime, cutoff, body, threshold or expiry 1
+KK	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS B wrong edge, regime, cutoff, body, threshold or expiry 2
+DH	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS B wrong edge, regime, cutoff, body, threshold or expiry 3
+QN	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS B wrong edge, regime, cutoff, body, threshold or expiry 4
+JS	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS B wrong edge, regime, cutoff, body, threshold or expiry 5
+OQ	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS B wrong edge, regime, cutoff, body, threshold or expiry 6
+HJ	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS C impulse at two ATR, prior contact, two-bar trigger, observed extreme
+JI	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS C A-breach, missing contact, duration, size or expiry 1
+CD	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS C A-breach, missing contact, duration, size or expiry 2
+PG	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS C A-breach, missing contact, duration, size or expiry 3
+QR	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS C A-breach, missing contact, duration, size or expiry 4
+FL	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS C A-breach, missing contact, duration, size or expiry 5
+RO	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS equal-time quote excluded
+HK	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS first executable side consumed once
+MS	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS risk rejection consumes signal without fallback
+JN	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS native tick stop and risk reservation
+RE	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS pending survives one completed M15
+KS	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS pending expiry holds risk until confirmed flat
+NP	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS freeze boundary rejection
+IJ	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS broker minimum distance rejection
+OS	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS missed stop never becomes market
+MP	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS pending invalidation
+LI	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS pending cutoff
+DL	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS single symbol capacity
+QJ	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS partial fill locks lineage
+NL	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS new FX day releases flat lineage
+HE	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	strategy=A1 event=setup id=EURUSD/REVERSAL/zone/1704705300 family=REVERSAL class=BOUNCE direction=1 decision=1704705300 reason=SELECTED zone=zone-v1 lower=100 upper=102 invalidation=100 atr=2 contact=1704704400 break_open=0 pre_break_regime=REG_UNKNOWN h4=REG_BEARISH_TREND h1=REG_RANGE patterns= break_patterns=(null)
+KI	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS A mirrored bounce and structural boundary
+LK	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS A duplicate close rejected
+CR	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS A spring at exact pre-signal penetration cap
+RK	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS A excessive penetration rejected despite larger current ATR
+EF	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS A weak close rejected
+NP	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS A future zone unavailable
+KD	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS A setup-specific range gate
+CN	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS regime off permits other known regimes
+JL	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS unknown regime fails closed
+MI	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS disabled setup ignored
+IL	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS B later retest uses pre-break regime, ATR and frozen version
+GR	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS B consumed retest cannot repeat
+JE	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS B wrong edge, regime, cutoff, body, threshold or expiry 1
+OK	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS B wrong edge, regime, cutoff, body, threshold or expiry 2
+HH	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS B wrong edge, regime, cutoff, body, threshold or expiry 3
+MN	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS B wrong edge, regime, cutoff, body, threshold or expiry 4
+FS	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS B wrong edge, regime, cutoff, body, threshold or expiry 5
+KQ	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS B wrong edge, regime, cutoff, body, threshold or expiry 6
+DJ	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS C impulse at two ATR, prior contact, two-bar trigger, observed extreme
+NJ	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS C A-breach, missing contact, duration, size or expiry 1
+GD	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS C A-breach, missing contact, duration, size or expiry 2
+DG	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS C A-breach, missing contact, duration, size or expiry 3
+MR	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS C A-breach, missing contact, duration, size or expiry 4
+RM	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS C A-breach, missing contact, duration, size or expiry 5
+NO	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS equal-time quote excluded
+DK	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS first executable side consumed once
+IS	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS risk rejection consumes signal without fallback
+FN	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS native tick stop and risk reservation
+NE	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS pending survives one completed M15
+OS	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS pending expiry holds risk until confirmed flat
+JP	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS freeze boundary rejection
+ME	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS broker minimum distance rejection
+CS	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS missed stop never becomes market
+QP	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS pending invalidation
+PI	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS pending cutoff
+HL	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS single symbol capacity
+EK	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS partial fill locks lineage
+JL	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS new FX day releases flat lineage
+OH	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS aligned developing P1 within exact proximity
+MI	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS self-origin developing P1 excluded
+EL	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS legacy accepts same turn
+JI	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS far geometry excluded and pattern off bypasses gate
+EG	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS H1 candle at 30 minutes
+MP	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS stale H1 candle
+LD	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS distant candle
+MO	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS confirmed opposition veto
+GD	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS developing opposition ignored
+MK	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS P5 candle-only and geometry-only modes
+JR	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS future inside breakout unavailable
+LE	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS old inside breakout
+EN	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS B confirmed inside breakout available
+EP	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS opposing pattern rejected
+OD	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS C aligned flag
+LP	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS B wins A and C with suppressed IDs
+EJ	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS opposite simultaneous signals reject all
+OD	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS A wins C
+QS	0	20:33:22.321	A1SetupRunner (EURUSD,H1)	PASS B sixteenth bar allowed and retest wick frozen
+QK	0	20:33:22.322	A1SetupRunner (EURUSD,H1)	PASS feed prefix preserves opening zone, prior ATR and warmup suppression
+PE	0	20:33:22.322	A1SetupRunner (EURUSD,H1)	fixture failures: 0

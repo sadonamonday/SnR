@@ -21,6 +21,9 @@ struct A1Pattern
    A1Family family;
    A1PatternState state;
    int direction,first,last,detected,age;
+   int seconds;
+   datetime firstTurn,candleClose;
+   double candleHigh,candleLow;
    datetime known,confirmed,breakout,retest,changed;
    double atr,extreme,limit;
    A1Line upper,lower;
@@ -100,23 +103,32 @@ bool A1Channel(const A1Swing &s[],int n,double atr,A1Family family,A1Pattern &p)
    for(int j=start;j<n;j++) p.refs+="/"+A1SwingKey(s[j]);
    return true;
 }
-bool A1Flag(const A1Swing &s[],int start,int n,int now,double atr,double pullback,A1Pattern &p)
+enum A1FlagResult { NOT_ENOUGH_SWINGS, IMPULSE_SIZE, IMPULSE_DURATION, CONSOLIDATION_LENGTH,
+                    PULLBACK_RANGE, SLOPE_DIRECTION, SLOPE_PARALLEL, WIDTH, OTHER, FLAG_OK };
+A1FlagResult A1FlagCheck(const A1Swing &s[],int start,int n,int now,double atr,double pullback,A1Pattern &p)
 {
-   if(n-start<5) return false;
+   if(n-start<5) return NOT_ENOUGH_SWINGS;
    A1Swing a=s[start],b=s[start+1];
    int d=a.high ? -1 : 1;
    double impulse=d*(b.price-a.price);
    int duration=b.index-a.index,consolidation=now-b.index;
-   if(duration<1 || duration>10 || impulse<2*atr || consolidation<3 || consolidation>15 ||
-      d*(b.price-pullback)<.2*impulse || d*(b.price-pullback)>.5*impulse) return false;
+   if(duration<1 || duration>10) return IMPULSE_DURATION;
+   if(impulse<2*atr) return IMPULSE_SIZE;
+   if(consolidation<3 || consolidation>15) return CONSOLIDATION_LENGTH;
+   if(d*(b.price-pullback)<.2*impulse || d*(b.price-pullback)>.5*impulse) return PULLBACK_RANGE;
    ZeroMemory(p);
    p.family=P3_FLAG; p.direction=d; p.first=a.index; p.last=s[n-1].index; p.atr=atr;
-   if(!A1Fit(s,start+1,n,true,p.upper) || !A1Fit(s,start+1,n,false,p.lower) ||
-      d*p.upper.slope>=0 || d*p.lower.slope>=0 || MathAbs(p.upper.slope-p.lower.slope)>.10*atr ||
-      p.upper.At(b.index)<=p.lower.At(b.index) || p.upper.At(now)<=p.lower.At(now)) return false;
+   if(!A1Fit(s,start+1,n,true,p.upper) || !A1Fit(s,start+1,n,false,p.lower)) return OTHER;
+   if(d*p.upper.slope>=0 || d*p.lower.slope>=0) return SLOPE_DIRECTION;
+   if(MathAbs(p.upper.slope-p.lower.slope)>.10*atr) return SLOPE_PARALLEL;
+   if(p.upper.At(b.index)<=p.lower.At(b.index) || p.upper.At(now)<=p.lower.At(now)) return WIDTH;
    p.limit=(a.price+b.price)/2; p.extreme=pullback;
    for(int j=start;j<n;j++) p.refs+="/"+A1SwingKey(s[j]);
-   return true;
+   return FLAG_OK;
+}
+bool A1Flag(const A1Swing &s[],int start,int n,int now,double atr,double pullback,A1Pattern &p)
+{
+   return A1FlagCheck(s,start,n,now,atr,pullback,p)==FLAG_OK;
 }
 
 bool A1Candle(const MqlRates &b,const MqlRates &prior,double atr,int direction,A1Pattern &p)
@@ -136,6 +148,7 @@ bool A1Candle(const MqlRates &b,const MqlRates &prior,double atr,int direction,A
       p.big_shadow=b.high>prior.high && b.low<prior.low &&
                    3*(up ? b.high-b.close : b.close-b.low)<=range;
    }
+   p.candleHigh=b.high; p.candleLow=b.low;
    p.upper.price=b.high; p.lower.price=b.low; p.extreme=up ? b.low : b.high;
    p.refs=IntegerToString(b.time);
    return p.pin || p.engulf || p.big_shadow;

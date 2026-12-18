@@ -61,17 +61,18 @@ struct A1Life
 {
    string session,regime,exitWhy;
    int remaining;
+   double minutesToFlatten;
    long first,last;
    double gross,commission,swap,part,partLots,fillSpread;
    bool trail;
    A1Excursion path;
 };
-enum A1File { J_META,J_TRADES,J_COUNTS,J_ERRORS,J_DEALS,J_SIGNALS,J_EVENTS,J_DEBUG,J_CAPITAL };
+enum A1File { J_META,J_TRADES,J_COUNTS,J_ERRORS,J_DEALS,J_SIGNALS,J_EVENTS,J_DEBUG,J_CAPITAL,J_QUOTES,J_FEASIBILITY,J_FILES };
 class CA1Research
 {
 private:
-   int h[9],location;
-   string buf[9],keys[];
+   int h[J_FILES],location;
+   string buf[J_FILES],keys[];
    long counts[];
    A1JournalLevel mode;
    bool active,invalid;
@@ -112,12 +113,13 @@ private:
       if(force || StringLen(buf[i])>=32768) Flush(i);
    }
 public:
-   string run,dir;
+   string run,dir,caller;
+   datetime peakDay;
    bool failed,completed,observePeak;
    datetime peakStop;
    int dailyStops;
    long now;
-   CA1Research() { observePeak=false; completed=false; peakStop=0; dailyStops=0; active=false; failed=false; invalid=false; candidates=0; trades=0; admitted=0; net=0; now=0; ArrayInitialize(h,INVALID_HANDLE); }
+   CA1Research() { peakDay=0; observePeak=false; completed=false; peakStop=0; dailyStops=0; active=false; failed=false; invalid=false; candidates=0; trades=0; admitted=0; net=0; now=0; ArrayInitialize(h,INVALID_HANDLE); }
    bool Open(string id,A1JournalLevel level)
    {
       mode=level; location=MQLInfoInteger(MQL_TESTER) ? FILE_COMMON : 0;
@@ -129,6 +131,8 @@ public:
       Print("A1 CSV ",dir);
       return StartFile(J_META,"run","key,value") &&
          StartFile(J_TRADES,"trades","run,sid,tid,order,pair,dir,setup,sub,in_ms,out_ms,session,reg,mask,aligned,dev,conf,src,lineage,age,bounces,fill,sl,tp,lots,risk,pr,spread,rr,gross,commission,swap,net,r,mfe,mae,t05,t1,t15,t2,t3,part_net,part_lots,exit,hold_s,left_min,model,target,trail,cut_min,fill_spread,h4_alignment,confirmed_aligned,pre_break_regime") &&
+         StartFile(J_QUOTES,"first_quotes","symbol,signal_close_ms,first_ms,latest_ms,evaluation_ms,tick_count,bid_delta_points,ask_delta_points,caller,chart_symbol,outcome,sid") &&
+         StartFile(J_FEASIBILITY,"feasibility","sid,stage,symbol,setup,level_kind,zone_frame,width_pips,width_atr,stop_pips,stop_atr,target_pips,target_r,minutes_to_flatten,reach_ratio") &&
          StartFile(J_CAPITAL,"capital","utc,reason,equity,peak,threshold,affected") &&
          StartFile(J_COUNTS,"counts","reason,n") && StartFile(J_ERRORS,"errors","utc,reason") &&
          StartFile(J_DEALS,"deals","run,deal,tid,order,symbol,side,leg,lots,price,gross,commission,swap,server_ms") &&
@@ -139,7 +143,7 @@ public:
    }
    void Checkpoint()
    {
-      for(int i=0;i<9;i++) if(h[i]!=INVALID_HANDLE) Flush(i);
+      for(int i=0;i<J_FILES;i++) if(h[i]!=INVALID_HANDLE) Flush(i);
    }
    void Meta(string key,string value) { Row(J_META,key+","+JQ(value)); }
    void Count(string key)
@@ -168,9 +172,26 @@ public:
    }
    void Capital(datetime stamp,bool peak,double equity,double high,double limit,string affected)
    {
-      if(peak) peakStop=stamp; else dailyStops++;
+      if(peak) { if(!peakStop) peakStop=stamp; } else dailyStops++;
       Row(J_CAPITAL,JI(stamp)+","+(peak ? (observePeak ? "RESEARCH_PEAK_BREACH" : "PEAK_BREAKER") : "DAILY_LOSS")+","+JN(equity)+","+
           JN(high)+","+JN(limit)+","+JQ(affected),true);
+   }
+   void Quote(const A1Candidate &c,string mapped,string fields,string outcome)
+   {
+      if(!active) return;
+      Row(J_QUOTES,mapped+","+fields+","+caller+","+JI(mapped==_Symbol)+","+outcome+","+c.id);
+      Count("quote."+c.zone.symbol+"."+outcome);
+   }
+   void Feasibility(const A1Candidate &c,string stage,double entry,double stop,double target,double minutes)
+   {
+      if(!active) return;
+      double pip=StringSubstr(c.zone.symbol,3,3)=="JPY" ? .01 : .0001;
+      double width=c.zone.upper-c.zone.lower,atr=c.signal.m15.atr;
+      double risk=stop>0 ? MathAbs(entry-stop) : 0,dist=target>0 ? MathAbs(target-entry) : 0;
+      Row(J_FEASIBILITY,c.id+","+stage+","+c.zone.symbol+","+EnumToString(c.family)+","+EnumToString(c.zone.kind)+","+
+         EnumToString(c.zone.frame)+","+JN(width/pip)+","+(atr>0 ? JN(width/atr) : "")+","+JP(risk/pip)+","+
+         (atr>0 ? JP(risk/atr) : "")+","+JP(dist/pip)+","+(risk>0 ? JP(dist/risk) : "")+","+JN(minutes)+","+
+         (minutes>0 && atr>0 ? JP(dist/(atr*MathSqrt(minutes/15.0))) : ""));
    }
    void Signal(const A1Candidate &c,A1EntryMode style,string session,string left,string suppressed,
                string outcome,string reason,double price,double spread,double stop,double target,ulong order,string diagnostics="")
@@ -212,6 +233,7 @@ public:
          JN(life.part)+","+JN(life.partLots)+","+life.exitWhy+","+JN((life.last-life.first)/1000.0)+","+JI(life.remaining)+","+
          EnumToString(p.model)+","+EnumToString(p.policy.target)+","+JI(life.trail)+","+
          (c.signal.cutoff ? JI(((long)c.signal.cutoff*1000-life.first)/60000) : "")+","+(life.fillSpread>=0 ? JN(life.fillSpread) : "");
+      Feasibility(c,"TRADE",fill,sl,tp*p.point,life.minutesToFlatten);
       Row(J_TRADES,row+","+JContext(c),true);
       Checkpoint();
       if(failed) Error("TRADE_WRITE_FAILED "+row);
@@ -249,18 +271,23 @@ public:
    void Close()
    {
       if(!active) return;
-      for(int i=0;i<ArraySize(keys);i++) Row(J_COUNTS,JQ(keys[i])+","+JI(counts[i]));
-      for(int i=1;i<9;i++) if(h[i]!=INVALID_HANDLE) Flush(i);
+      for(int i=0;i<ArraySize(keys);i++)
+      {
+         Row(J_COUNTS,JQ(keys[i])+","+JI(counts[i]));
+         if(StringFind(keys[i],"quote.")==0) Meta(keys[i],JI(counts[i]));
+      }
+      for(int i=1;i<J_FILES;i++) if(h[i]!=INVALID_HANDLE) Flush(i);
       Meta("candidates",JI(candidates)); Meta("admitted",JI(admitted)); Meta("trades",JI(trades));
       if(!completed) invalid=true;
       Meta("first_peak_breach_utc",peakStop ? JI(peakStop) : "");
       Meta("peak_shutdown_utc",peakStop && !observePeak ? JI(peakStop) : "");
       Meta("daily_shutdowns",JI(dailyStops));
+      if(observePeak) Meta("research_tag","RESEARCH_PAST_BREACH");
       Meta("status",invalid || failed ? "INVALID" : observePeak ? "COMPLETED_RESEARCH_ONLY" : peakStop ? "COMPLETED_PEAK_BREAKER" :
            dailyStops ? "COMPLETED_DAILY_PROTECTION" : "COMPLETED");
       Meta("valid",invalid || failed ? "false" : "true");
       Flush(J_META);
-      for(int i=0;i<9;i++) if(h[i]!=INVALID_HANDLE) FileClose(h[i]);
+      for(int i=0;i<J_FILES;i++) if(h[i]!=INVALID_HANDLE) FileClose(h[i]);
       active=false;
    }
 };

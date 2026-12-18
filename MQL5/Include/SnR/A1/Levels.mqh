@@ -391,15 +391,19 @@ public:
                A1Number(prior.opposing_distance),A1Number(prior.compression));
          }
          bool crossed=z.support ? b.close<=z.lower-.25*atr : b.close>=z.upper+.25*atr;
-         if(Selected(z.kind) && !slots[i].tracked && atr>0 && crossed && end<cutoff)
+         if(!slots[i].tracked && atr>0 && crossed)
          {
-            int n=ArraySize(pending);
-            if(ArrayResize(pending,n+1,16)!=n+1) return false;
-            pending[n].original=opening[i];
-            pending[n].state=BROKEN_AWAITING_RETEST; pending[n].bullish=!z.support;
-            pending[n].broken=end; pending[n].cutoff=cutoff; pending[n].elapsed=0;
-            slots[i].tracked=true;
-            Record(z,"BROKEN_AWAITING_RETEST",end);
+            if(Selected(z.kind) && end<cutoff)
+            {
+               int n=ArraySize(pending);
+               if(ArrayResize(pending,n+1,16)!=n+1) return false;
+               pending[n].original=opening[i];
+               pending[n].state=BROKEN_AWAITING_RETEST; pending[n].bullish=!z.support;
+               pending[n].broken=end; pending[n].cutoff=cutoff; pending[n].elapsed=0;
+               slots[i].tracked=true;
+               Record(z,"BROKEN_AWAITING_RETEST",end);
+            }
+            else if(z.kind!=L0_PIVOT) slots[i].tracked=true;
          }
          Visit(slots[i],b,atr);
          if(z.frame==PERIOD_M15) slots[i].level.age++;
