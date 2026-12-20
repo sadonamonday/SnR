@@ -1,0 +1,559 @@
+{
+  "EURUSD": {
+    "candidates": 3355,
+    "inferred_grid": null,
+    "windows": 6814,
+    "sha256": "8a72e9b340015694c1a14f0cbed53c9690b4be9bfc0f959b629ac606727c859a",
+    "spread": {
+      "FAIL": 2346,
+      "PASS": 1002,
+      "MISSING_ENTRY_QUOTE": 7
+    },
+    "outcomes": {
+      "4h": {
+        "OK": 2756,
+        "HORIZON_EXCEEDS_TRADING_DAY": 375,
+        "STALE_EXIT_QUOTE": 217,
+        "no_entry": 7
+      },
+      "EOD": {
+        "OK": 2181,
+        "STALE_EXIT_QUOTE": 1151,
+        "NO_EXIT_QUOTE": 16,
+        "no_entry": 7
+      },
+      "NY17": {
+        "no_valid_quote_in_5s": 827,
+        "OK": 2511,
+        "no_entry": 7,
+        "out_of_sample": 10
+      },
+      "+2TD": {
+        "OK": 3023,
+        "no_valid_quote_in_5s": 309,
+        "no_entry": 7,
+        "out_of_sample": 16
+      },
+      "+5TD": {
+        "OK": 3019,
+        "no_valid_quote_in_5s": 286,
+        "no_entry": 7,
+        "out_of_sample": 43
+      }
+    }
+  },
+  "GBPUSD": {
+    "candidates": 3449,
+    "inferred_grid": null,
+    "windows": 6903,
+    "sha256": "1e7c258dbd7e0710e72b7841fdc92bf9fb53e34eaa64429422e1290881c29ac0",
+    "spread": {
+      "PASS": 1380,
+      "FAIL": 2059,
+      "MISSING_ENTRY_QUOTE": 10
+    },
+    "outcomes": {
+      "4h": {
+        "OK": 2949,
+        "HORIZON_EXCEEDS_TRADING_DAY": 382,
+        "STALE_EXIT_QUOTE": 108,
+        "no_entry": 10
+      },
+      "EOD": {
+        "STALE_EXIT_QUOTE": 758,
+        "OK": 2665,
+        "NO_EXIT_QUOTE": 16,
+        "no_entry": 10
+      },
+      "NY17": {
+        "OK": 2717,
+        "no_valid_quote_in_5s": 707,
+        "no_entry": 10,
+        "out_of_sample": 15
+      },
+      "+2TD": {
+        "OK": 3217,
+        "no_valid_quote_in_5s": 196,
+        "no_entry": 10,
+        "out_of_sample": 26
+      },
+      "+5TD": {
+        "OK": 3199,
+        "no_valid_quote_in_5s": 178,
+        "no_entry": 10,
+        "out_of_sample": 62
+      }
+    }
+  },
+  "USDJPY": {
+    "candidates": 3431,
+    "inferred_grid": null,
+    "windows": 6926,
+    "sha256": "9e27aaf94f1ce626681241bdd84c8a0ac92b509f46900955d1cd20e2b1bbafc2",
+    "spread": {
+      "PASS": 2210,
+      "FAIL": 1211,
+      "MISSING_ENTRY_QUOTE": 10
+    },
+    "outcomes": {
+      "4h": {
+        "OK": 2913,
+        "HORIZON_EXCEEDS_TRADING_DAY": 390,
+        "STALE_EXIT_QUOTE": 118,
+        "no_entry": 10
+      },
+      "EOD": {
+        "STALE_EXIT_QUOTE": 647,
+        "NO_EXIT_QUOTE": 17,
+        "OK": 2757,
+        "no_entry": 10
+      },
+      "NY17": {
+        "OK": 2655,
+        "no_valid_quote_in_5s": 765,
+        "no_entry": 10,
+        "out_of_sample": 1
+      },
+      "+2TD": {
+        "OK": 3233,
+        "no_valid_quote_in_5s": 176,
+        "no_entry": 10,
+        "out_of_sample": 12
+      },
+      "+5TD": {
+        "OK": 3202,
+        "no_valid_quote_in_5s": 190,
+        "no_entry": 10,
+        "out_of_sample": 29
+      }
+    }
+  },
+  "USDCHF": {
+    "candidates": 3684,
+    "inferred_grid": null,
+    "windows": 7437,
+    "sha256": "d2b626d0a57083578bcadffde28044d5e60af8470351fd4b68051ae37261c05f",
+    "spread": {
+      "PASS": 518,
+      "FAIL": 3153,
+      "MISSING_ENTRY_QUOTE": 13
+    },
+    "outcomes": {
+      "4h": {
+        "OK": 2966,
+        "STALE_EXIT_QUOTE": 308,
+        "HORIZON_EXCEEDS_TRADING_DAY": 397,
+        "no_entry": 13
+      },
+      "EOD": {
+        "STALE_EXIT_QUOTE": 1147,
+        "OK": 2507,
+        "NO_EXIT_QUOTE": 17,
+        "no_entry": 13
+      },
+      "NY17": {
+        "OK": 2900,
+        "no_valid_quote_in_5s": 769,
+        "no_entry": 13,
+        "out_of_sample": 2
+      },
+      "+2TD": {
+        "OK": 3303,
+        "no_valid_quote_in_5s": 363,
+        "no_entry": 13,
+        "out_of_sample": 5
+      },
+      "+5TD": {
+        "OK": 3265,
+        "no_valid_quote_in_5s": 383,
+        "no_entry": 13,
+        "out_of_sample": 23
+      }
+    }
+  },
+  "USDCAD": {
+    "candidates": 3193,
+    "inferred_grid": null,
+    "windows": 6533,
+    "sha256": "ce2aa85fb5b8e632c801ac0a2527540a6e371f334f3d11bd35f58f08c7b7dbee",
+    "spread": {
+      "FAIL": 2719,
+      "PASS": 471,
+      "MISSING_ENTRY_QUOTE": 3
+    },
+    "outcomes": {
+      "4h": {
+        "OK": 2648,
+        "HORIZON_EXCEEDS_TRADING_DAY": 364,
+        "STALE_EXIT_QUOTE": 178,
+        "no_entry": 3
+      },
+      "EOD": {
+        "STALE_EXIT_QUOTE": 899,
+        "OK": 2272,
+        "NO_EXIT_QUOTE": 19,
+        "no_entry": 3
+      },
+      "NY17": {
+        "OK": 2497,
+        "no_valid_quote_in_5s": 689,
+        "no_entry": 3,
+        "out_of_sample": 4
+      },
+      "+2TD": {
+        "OK": 2941,
+        "no_valid_quote_in_5s": 243,
+        "no_entry": 3,
+        "out_of_sample": 6
+      },
+      "+5TD": {
+        "OK": 2898,
+        "no_valid_quote_in_5s": 273,
+        "no_entry": 3,
+        "out_of_sample": 19
+      }
+    }
+  },
+  "AUDUSD": {
+    "candidates": 3581,
+    "inferred_grid": null,
+    "windows": 7275,
+    "sha256": "8a0e2fe8d24ce093f82fff3ad1681027528e0b4406357538c11c88144c92830c",
+    "spread": {
+      "FAIL": 2957,
+      "PASS": 608,
+      "MISSING_ENTRY_QUOTE": 16
+    },
+    "outcomes": {
+      "4h": {
+        "OK": 2912,
+        "HORIZON_EXCEEDS_TRADING_DAY": 402,
+        "STALE_EXIT_QUOTE": 251,
+        "no_entry": 16
+      },
+      "EOD": {
+        "STALE_EXIT_QUOTE": 1242,
+        "OK": 2306,
+        "NO_EXIT_QUOTE": 17,
+        "no_entry": 16
+      },
+      "NY17": {
+        "OK": 2014,
+        "no_valid_quote_in_5s": 1541,
+        "no_entry": 16,
+        "out_of_sample": 10
+      },
+      "+2TD": {
+        "OK": 3201,
+        "no_valid_quote_in_5s": 347,
+        "no_entry": 16,
+        "out_of_sample": 17
+      },
+      "+5TD": {
+        "OK": 3192,
+        "no_valid_quote_in_5s": 345,
+        "no_entry": 16,
+        "out_of_sample": 28
+      }
+    }
+  },
+  "NZDUSD": {
+    "candidates": 3394,
+    "inferred_grid": null,
+    "windows": 6913,
+    "sha256": "a4686aaa5698f3755716f8249205218f8ca07221cfe6185aca967bd605380a9a",
+    "spread": {
+      "FAIL": 3248,
+      "PASS": 126,
+      "MISSING_ENTRY_QUOTE": 20
+    },
+    "outcomes": {
+      "4h": {
+        "OK": 2670,
+        "STALE_EXIT_QUOTE": 350,
+        "HORIZON_EXCEEDS_TRADING_DAY": 354,
+        "no_entry": 20
+      },
+      "EOD": {
+        "STALE_EXIT_QUOTE": 1436,
+        "OK": 1916,
+        "no_entry": 20,
+        "NO_EXIT_QUOTE": 22
+      },
+      "NY17": {
+        "no_valid_quote_in_5s": 1747,
+        "OK": 1624,
+        "no_entry": 20,
+        "out_of_sample": 3
+      },
+      "+2TD": {
+        "OK": 2871,
+        "no_valid_quote_in_5s": 487,
+        "no_entry": 20,
+        "out_of_sample": 16
+      },
+      "+5TD": {
+        "no_valid_quote_in_5s": 476,
+        "OK": 2857,
+        "no_entry": 20,
+        "out_of_sample": 41
+      }
+    }
+  },
+  "EURGBP": {
+    "candidates": 3920,
+    "inferred_grid": 1e-05,
+    "windows": 7814,
+    "sha256": "0e2c9edfa3244d8e54a79dc3ae9e54ef39e3486706396f77bf9966f1e6fc458c",
+    "spread": {
+      "FAIL": 3832,
+      "PASS": 76,
+      "MISSING_ENTRY_QUOTE": 12
+    },
+    "outcomes": {
+      "4h": {
+        "OK": 3331,
+        "HORIZON_EXCEEDS_TRADING_DAY": 399,
+        "STALE_EXIT_QUOTE": 178,
+        "no_entry": 12
+      },
+      "EOD": {
+        "STALE_EXIT_QUOTE": 1188,
+        "OK": 2693,
+        "NO_EXIT_QUOTE": 27,
+        "no_entry": 12
+      },
+      "NY17": {
+        "OK": 3078,
+        "no_valid_quote_in_5s": 823,
+        "no_entry": 12,
+        "out_of_sample": 7
+      },
+      "+2TD": {
+        "OK": 3601,
+        "no_valid_quote_in_5s": 286,
+        "no_entry": 12,
+        "out_of_sample": 21
+      },
+      "+5TD": {
+        "OK": 3600,
+        "no_valid_quote_in_5s": 280,
+        "no_entry": 12,
+        "out_of_sample": 28
+      }
+    }
+  },
+  "EURJPY": {
+    "candidates": 3564,
+    "inferred_grid": 0.001,
+    "windows": 7161,
+    "sha256": "70c0e0ef6606eebde7742a994d8ad0f6a2ad5d1cfac09524cc6bc51e4075ee33",
+    "spread": {
+      "PASS": 1837,
+      "FAIL": 1723,
+      "MISSING_ENTRY_QUOTE": 4
+    },
+    "outcomes": {
+      "4h": {
+        "OK": 3104,
+        "HORIZON_EXCEEDS_TRADING_DAY": 415,
+        "STALE_EXIT_QUOTE": 41,
+        "no_entry": 4
+      },
+      "EOD": {
+        "STALE_EXIT_QUOTE": 384,
+        "OK": 3150,
+        "NO_EXIT_QUOTE": 26,
+        "no_entry": 4
+      },
+      "NY17": {
+        "OK": 2734,
+        "no_valid_quote_in_5s": 823,
+        "no_entry": 4,
+        "out_of_sample": 3
+      },
+      "+2TD": {
+        "OK": 3451,
+        "no_valid_quote_in_5s": 94,
+        "no_entry": 4,
+        "out_of_sample": 15
+      },
+      "+5TD": {
+        "OK": 3435,
+        "no_valid_quote_in_5s": 94,
+        "no_entry": 4,
+        "out_of_sample": 31
+      }
+    }
+  },
+  "GBPJPY": {
+    "candidates": 3668,
+    "inferred_grid": 0.001,
+    "windows": 7338,
+    "sha256": "a462e30b9c47dc26815c0937faecc980d5327bb74c726662a74867bee79164c2",
+    "spread": {
+      "PASS": 1841,
+      "FAIL": 1822,
+      "MISSING_ENTRY_QUOTE": 5
+    },
+    "outcomes": {
+      "4h": {
+        "OK": 3230,
+        "HORIZON_EXCEEDS_TRADING_DAY": 384,
+        "STALE_EXIT_QUOTE": 49,
+        "no_entry": 5
+      },
+      "EOD": {
+        "OK": 3409,
+        "STALE_EXIT_QUOTE": 234,
+        "NO_EXIT_QUOTE": 20,
+        "no_entry": 5
+      },
+      "NY17": {
+        "OK": 2926,
+        "no_valid_quote_in_5s": 730,
+        "no_entry": 5,
+        "out_of_sample": 7
+      },
+      "+2TD": {
+        "OK": 3524,
+        "no_valid_quote_in_5s": 122,
+        "no_entry": 5,
+        "out_of_sample": 17
+      },
+      "+5TD": {
+        "OK": 3504,
+        "no_valid_quote_in_5s": 115,
+        "no_entry": 5,
+        "out_of_sample": 44
+      }
+    }
+  },
+  "AUDJPY": {
+    "candidates": 3635,
+    "inferred_grid": 0.001,
+    "windows": 7347,
+    "sha256": "7866e172ac6e12cdc0ff03f90d4ff0c0ded5ccf9d319739b4b5cc73a3d77cea9",
+    "spread": {
+      "FAIL": 3093,
+      "PASS": 529,
+      "MISSING_ENTRY_QUOTE": 13
+    },
+    "outcomes": {
+      "4h": {
+        "OK": 3112,
+        "HORIZON_EXCEEDS_TRADING_DAY": 426,
+        "no_entry": 13,
+        "STALE_EXIT_QUOTE": 84
+      },
+      "EOD": {
+        "STALE_EXIT_QUOTE": 621,
+        "NO_EXIT_QUOTE": 21,
+        "OK": 2980,
+        "no_entry": 13
+      },
+      "NY17": {
+        "OK": 2236,
+        "no_valid_quote_in_5s": 1386,
+        "no_entry": 13
+      },
+      "+2TD": {
+        "OK": 3436,
+        "no_valid_quote_in_5s": 175,
+        "no_entry": 13,
+        "out_of_sample": 11
+      },
+      "+5TD": {
+        "OK": 3408,
+        "no_valid_quote_in_5s": 176,
+        "no_entry": 13,
+        "out_of_sample": 38
+      }
+    }
+  },
+  "CADJPY": {
+    "candidates": 3429,
+    "inferred_grid": 0.001,
+    "windows": 6910,
+    "sha256": "6e9323d228d8ae2e8931d169ad6b6796477841911a285a62ba22bf27c209f671",
+    "spread": {
+      "FAIL": 3103,
+      "PASS": 310,
+      "MISSING_ENTRY_QUOTE": 16
+    },
+    "outcomes": {
+      "4h": {
+        "OK": 2912,
+        "HORIZON_EXCEEDS_TRADING_DAY": 413,
+        "STALE_EXIT_QUOTE": 88,
+        "no_entry": 16
+      },
+      "EOD": {
+        "STALE_EXIT_QUOTE": 559,
+        "OK": 2832,
+        "no_entry": 16,
+        "NO_EXIT_QUOTE": 22
+      },
+      "NY17": {
+        "OK": 2609,
+        "no_valid_quote_in_5s": 802,
+        "no_entry": 16,
+        "out_of_sample": 2
+      },
+      "+2TD": {
+        "OK": 3252,
+        "no_valid_quote_in_5s": 149,
+        "no_entry": 16,
+        "out_of_sample": 12
+      },
+      "+5TD": {
+        "OK": 3227,
+        "no_entry": 16,
+        "no_valid_quote_in_5s": 151,
+        "out_of_sample": 35
+      }
+    }
+  },
+  "XAUUSD": {
+    "candidates": 3196,
+    "inferred_grid": 0.01,
+    "windows": 6448,
+    "sha256": "a3cd26f125eec2ed052b5ffb03399a5361cfe56c18451172c4d9de8377854165",
+    "spread": {
+      "PASS": 2820,
+      "FAIL": 351,
+      "MISSING_ENTRY_QUOTE": 25
+    },
+    "outcomes": {
+      "4h": {
+        "OK": 2719,
+        "HORIZON_EXCEEDS_TRADING_DAY": 395,
+        "STALE_EXIT_QUOTE": 57,
+        "no_entry": 25
+      },
+      "EOD": {
+        "OK": 2455,
+        "STALE_EXIT_QUOTE": 702,
+        "NO_EXIT_QUOTE": 14,
+        "no_entry": 25
+      },
+      "NY17": {
+        "no_valid_quote_in_5s": 3160,
+        "no_entry": 25,
+        "out_of_sample": 11
+      },
+      "+2TD": {
+        "OK": 3099,
+        "no_valid_quote_in_5s": 60,
+        "no_entry": 25,
+        "out_of_sample": 12
+      },
+      "+5TD": {
+        "no_valid_quote_in_5s": 85,
+        "OK": 3063,
+        "no_entry": 25,
+        "out_of_sample": 23
+      }
+    }
+  }
+}
